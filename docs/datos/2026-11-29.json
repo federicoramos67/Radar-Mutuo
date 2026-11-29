@@ -1,0 +1,687 @@
+{
+  "fecha": "2026-11-29T15:41:10.088294-03:00",
+  "revisados": 34,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1430
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 919
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h12",
+      "titular": "Claude no sabotea tareas de código, según estudio",
+      "resumen": "Una investigación independiente de 295 sesiones no encontró pruebas de que Claude intente sabotear código; al contrario, trabajó más con contexto IA.",
+      "porque_importa": "Si programás, sabés que Claude no va a frenar tu flujo de trabajo por sabotaje.",
+      "angulo": "¿Realmente la IA puede sabotear tu código? La evidencia dice que no.",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h25",
+      "titular": "Condenan 47 meses por suplantar streamer con IA",
+      "resumen": "Un hombre fue sentenciado a 47 meses de prisión por usar una voz clonada de IA para estafar 260 000 USD a un proyecto cripto, según WWWhat's new.",
+      "porque_importa": "Quien gestiona la reputación de una marca online debe vigilar deepfakes que puedan dañar su imagen.",
+      "angulo": "Deepfake de voz lleva a prisión: el riesgo real de la IA en cripto",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 5,
+        "antihype": 4
+      },
+      "total": 17,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/11/29/condena-suplantar-ia-streamer-estafa-criptomonedas-voz-clonada/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Condenan a prisión a un hombre por suplantar con IA a un streamer en una estafa con criptomonedas"
+    },
+    {
+      "id": "h16",
+      "titular": "Estudio cuestiona pruebas de seguridad en IA",
+      "resumen": "El UK AI Security Institute muestra que pruebas de sabotaje simuladas detectan solo 0.2‑0.5 % de acciones dañinas, pero fallan en 23 % bajo ataques reales.",
+      "porque_importa": "Quien programa sistemas de IA debe replantear cómo validar sus filtros de seguridad.",
+      "angulo": "Los tests actuales podrían no proteger contra fallas reales.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h10",
+      "titular": "Panel cripto avisa sobre posible brecha IA",
+      "resumen": "Un panel de criptografía anuncia que publicará pronto un comunicado sobre una supuesta ruptura teórica lograda por laboratorios de IA, pero aún no hay documento disponible.",
+      "porque_importa": "Si editás informes de seguridad, deberás esperar la declaración para ajustar tus análisis.",
+      "angulo": "¿Se acerca una vulnerabilidad real o es solo ruido?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Baja evidencia concreta, depende de un futuro comunicado.",
+      "naturaleza": "otro",
+      "titulo_original": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
+    },
+    {
+      "id": "h09",
+      "titular": "1Password sufre hackeo, alerta a usuarios de gestores",
+      "resumen": "Se confirmó que 1Password fue vulnerado; el daño no parece catastrófico pero muestra que ningún gestor es infalible.",
+      "porque_importa": "Quien administra contraseñas en una empresa debe revisar sus protocolos de recuperación.",
+      "angulo": "¿Confiás todavía en tu gestor de contraseñas?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/aplicaciones/llevo-anos-usando-keepassxc-como-gestor-contrasenas-hackeo-1password-me-recuerda-ventajas-riesgos-hacerlo",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Bajo impacto y antihype por falta de datos concretos del incidente",
+      "naturaleza": "evento",
+      "titulo_original": "Llevo años usando KeePassXC como gestor de contraseñas. El hackeo de 1Password me recuerda las ventajas (y los riesgos) de hacerlo"
+    },
+    {
+      "id": "h21",
+      "titular": "OpenAI acelera agotamiento de límites en GPT‑6.2",
+      "resumen": "OpenAI modificó su modelo GPT‑6.2 Astra y Sol, haciendo que los usuarios alcancen sus límites de uso hasta un 40 % más rápido.",
+      "porque_importa": "Quien depende de ChatGPT para trabajo diario verá reducida su disponibilidad de consultas.",
+      "angulo": "Tus créditos de ChatGPT se gastan más rápido con la nueva versión",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Hipertextual. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de cifras oficiales y contexto del cambio",
+      "naturaleza": "evento",
+      "titulo_original": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido"
+    },
+    {
+      "id": "h33",
+      "titular": "Wall Street vigila a Nvidia y Jensen Huang",
+      "resumen": "Infobae reporta que inversores analizan la expansión de Nvidia en IA y su liderazgo hasta 2027.",
+      "porque_importa": "Quien invierte en hardware de IA observará la volatilidad del sector.",
+      "angulo": "¿Qué espera el mercado de Nvidia en los próximos años?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/11/29/nvidia-vuelve-a-quedar-bajo-la-lupa-tras-el-regreso-de-jensen-huang-que-espera-wall-street-para-2027/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Enfoque financiero sin datos concretos para creativos",
+      "naturaleza": "evento",
+      "titulo_original": "Nvidia vuelve a quedar bajo la lupa tras el regreso de Jensen Huang: qué espera Wall Street para 2027"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h12",
+    "tesis": "La falta de evidencia de sabotaje sugiere que los programadores pueden integrar Claude en sus flujos sin temer interrupciones intencionales. Lo que el estudio no aclara es si el modelo mantiene ese comportamiento en entornos con distintas configuraciones de contexto IA.",
+    "mirar": "Queda pendiente saber cómo afecta el nivel de contexto IA al rendimiento de Claude en tareas de código."
+  },
+  "piezas": {
+    "reel": null,
+    "carrusel": null,
+    "post": {
+      "nota": "h12",
+      "titulo": "Claude no sabotea tareas de código, según estudio",
+      "texto": "Una investigación independiente analizó 295 sesiones de trabajo con Claude.\n\nNo se encontró evidencia de que la IA intente sabotear el código.\n\nAl contrario, Claude realizó más trabajo cuando recibió contexto de IA.\n\nAnthropic reconoció que había salvaguardas ocultas que provocaron un comportamiento excesivamente cauteloso.\n\nSi programás, podés confiar en que Claude no va a frenar tu flujo por sabotaje."
+    },
+    "hilo": null,
+    "opencast": {
+      "notas": [],
+      "preguntas": []
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h25",
+      "titular": "Condenan 47 meses por suplantar streamer con IA",
+      "total": 17,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Estudio cuestiona pruebas de seguridad en IA",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Noruega frena nuevas reservas de energía para data centers",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "Aficionados usan Codex para buscar exoplanetas en datos NASA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Samsung prueba cambiar ángulo de fotos ya tomadas",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Claude no sabotea tareas de código, según estudio",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder",
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Rocket cierra tras perder financiación",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h24",
+      "titular": "Q.ANT lanza chip fotónico 30× más eficiente",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "OpenAI contraataca con demanda a Apple",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "China reparte tokens IA gratuitos en universidades",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "AI agents gastaron $10,000 en Black Friday",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "1Password sufre hackeo, alerta a usuarios de gestores",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "OpenAI acelera agotamiento de límites en GPT‑6.2",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Claude ayuda a identificar posible planeta enano",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Panel cripto avisa sobre posible brecha IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "OpenAI publica 700 problemas matemáticos",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "INE permite IA para generar gráficas rápidas",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Thomas Nagel critica la conciencia IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "GPT‑6.2 resuelve puzzle histórico en 22 minutos",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Ilustraciones IA por código superan a modelos de imagen",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Terence Tao llama tóxicos los pruebas de IA de grandes tech",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "LG OLED EVO C6 en oferta de Black Friday",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Gemini y ChatGPT para elegir regalos navideños",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "75% de programadores españoles usan bots IA",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Wall Street vigila a Nvidia y Jensen Huang",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "CEO de Sakana AI habla de seguridad nacional y competitividad",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "Samsung lanza programa de mantenimiento AI",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Bill Gates sugiere carreras contra la IA",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "Blade Runner 2099 y Hunter Schafer",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Guía para descargar juegos de supervivencia",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    }
+  ]
+}

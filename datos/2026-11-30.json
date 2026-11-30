@@ -1,0 +1,955 @@
+{
+  "fecha": "2026-11-30T20:22:46.445802-03:00",
+  "revisados": 87,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1433
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 922
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h22",
+      "titular": "Amazon lanza Docs, Sheets y Slides con IA integrada",
+      "resumen": "AWS anunció que los nuevos Docs, Sheets y Slides incluyen agentes de IA llamados Quick que pueden ayudar dentro de los documentos.",
+      "porque_importa": "Si editás presentaciones, Quick te sugiere texto y datos sin salir de la herramienta.",
+      "angulo": "IA dentro de la suite de oficina: ¿te ahorra tiempo o te distrae?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 4 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Ars Technica",
+            "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
+    },
+    {
+      "id": "h19",
+      "titular": "Apple firma acuerdos con medios para alimentar a Siri",
+      "resumen": "Apple está cerrando convenios con grandes editores y medios locales para que Siri use contenido noticioso.",
+      "porque_importa": "Los redactores de contenido verán a Siri como nuevo canal de distribución de sus artículos.",
+      "angulo": "Siri como curador de noticias: ¿más exposición o menos control editorial?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Apple strikes deals with news publishers to make Siri AI more useful"
+    },
+    {
+      "id": "h67",
+      "titular": "Anthropic habla de cifrado poscuántico entre rumores",
+      "resumen": "Anthropic indicó que pronto comunicará avances en cifrado poscuántico, sin detallar la tecnología.",
+      "porque_importa": "Los desarrolladores de seguridad tendrán que seguir de cerca cualquier cambio para adaptar sus sistemas.",
+      "angulo": "¿Será este anuncio una respuesta a la supuesta vulnerabilidad?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 3 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/america/mundo/2026/11/30/anthropic-anunciara-un-avance-relacionado-con-el-cifrado-poscuantico-en-medio-de-rumores-sobre-una-posible-vulnerabilidad/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos y detalle técnico.",
+      "naturaleza": "otro",
+      "titulo_original": "Anthropic anunciará un avance relacionado con el cifrado poscuántico en medio de rumores sobre una posible vulnerabilidad"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h27",
+      "titular": "Filtración de datos del SAT vinculada a uso de IA",
+      "resumen": "El College Board confirmó que un ataque, posiblemente asistido por IA, expuso nombres y correos de estudiantes y profesionales del SAT y AP.",
+      "porque_importa": "Quien gestiona datos de estudiantes debe revisar protocolos de seguridad ante herramientas de IA.",
+      "angulo": "IA como vector de brechas de datos",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 5,
+        "conversacion": 5,
+        "antihype": 4
+      },
+      "total": 18,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "The College Board says SAT test taker data was breached with help from AI"
+    },
+    {
+      "id": "h65",
+      "titular": "Amazon venderá chips IA a terceros desde 2027",
+      "resumen": "Andy Jassy anunció que los ingresos de Graviton y Trainium crecieron más de 20 veces en un año y que la venta externa inicia en 2027.",
+      "porque_importa": "Un ingeniero de infraestructura podrá comprar los chips para sus servidores.",
+      "angulo": "Los chips de Amazon ya no son solo internos",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/11/30/amazon-vendera-desde-fines-de-2027-sus-chips-de-inteligencia-artificial-a-otras-empresas/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Amazon venderá desde fines de 2027 sus chips de inteligencia artificial a otras empresas"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h01",
+      "titular": "Netomi lanza Studio digital agente con OpenAI",
+      "resumen": "Netomi presentó su Agentic Digital Experience Studio, que usa la IA de OpenAI para crear experiencias de marca personalizadas.",
+      "porque_importa": "Quien dirige la comunicación de una marca podrá generar interacciones digitales sin programar cada flujo.",
+      "angulo": "IA de OpenAI al servicio de experiencias de cliente",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/netomi-2026",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Netomi unlocks the agentic web for the enterprise"
+    },
+    {
+      "id": "h04",
+      "titular": "Google AI analiza agentes en ingeniería de software",
+      "resumen": "Google AI publicó un artículo sobre cómo los agentes de IA están modificando procesos de desarrollo de software.",
+      "porque_importa": "Los programadores pueden evaluar si integrar agentes automáticos en sus pipelines de código.",
+      "angulo": "Agentes de IA: ¿asistentes o sustitutos en la codificación?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "How agents are reshaping software engineering"
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI propone normas de seguridad compartidas",
+      "resumen": "OpenAI publicó un borrador de estándares para que la IA siga bajo control humano.",
+      "porque_importa": "Le sirve al regulador que define políticas de IA en empresas.",
+      "angulo": "¿Quién decide los límites de la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Bajo impacto y datos escasos",
+      "naturaleza": "otro",
+      "titulo_original": "People must remain in control of the future"
+    },
+    {
+      "id": "h11",
+      "titular": "Google Research lanza GenFocal para riesgos climáticos",
+      "resumen": "Google Research presentó GenFocal, una herramienta que usa IA para modelar riesgos climáticos.",
+      "porque_importa": "Los analistas de sostenibilidad podrán generar escenarios de riesgo sin programar modelos complejos.",
+      "angulo": "IA al servicio del clima: ¿una ayuda práctica o otro gadget?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 1,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google Research en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google Research",
+            "link": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Bringing climate risk into focus with GenFocal"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h64",
+      "titular": "Sam Altman pide límites a la superinteligencia",
+      "resumen": "Altman declaró que la IA debe mantenerse bajo control humano mientras la industria debate riesgos.",
+      "porque_importa": "Un desarrollador de IA debe considerar restricciones de uso en sus modelos.",
+      "angulo": "¿Hasta dónde debería regularse la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/11/30/debemos-garantizar-que-las-personas-sigan-teniendo-el-control-sam-altman-explico-por-que-pide-limites-a-la-superinteligencia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Mayor discurso que hecho concreto",
+      "naturaleza": "opinion",
+      "titulo_original": "“Debemos garantizar que las personas sigan teniendo el control”: Sam Altman explicó por qué pide límites a la superinteligencia"
+    },
+    {
+      "id": "h12",
+      "titular": "OpenAI pide límites a la superinteligencia sin proponer medidas",
+      "resumen": "Sam Altman y Greg Brockman pidieron frenar la IA superinteligente pero no detallaron rol gubernamental ni mecanismos de cumplimiento.",
+      "porque_importa": "Quien dirige proyectos de IA ahora debe considerar que la presión regulatoria no viene acompañada de guías claras.",
+      "angulo": "¿Regulación sin reglas?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco concreto, sin datos ni acciones específicas",
+      "naturaleza": "otro",
+      "titulo_original": "OpenAI echoes Anthropic’s call to pace AI, minus the details"
+    },
+    {
+      "id": "h29",
+      "titular": "CEO de Anthropic vuelve a pedir frenar el desarrollo de IA",
+      "resumen": "Dario Amodei repitió su llamado a ralentizar la IA mientras su empresa sigue lanzando modelos avanzados.",
+      "porque_importa": "Quien lidera equipos de IA debe equilibrar presión externa y ritmo interno de lanzamiento.",
+      "angulo": "Velocidad vs. seguridad en IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Repetición de un llamado sin novedades",
+      "naturaleza": "otro",
+      "titulo_original": "Anthropic’s CEO is still calling for someone to put the brakes on AI"
+    },
+    {
+      "id": "h38",
+      "titular": "Amazon apunta a competir con Nvidia en chips de IA",
+      "resumen": "El artículo señala la ambición de Amazon de entrar en el mercado de aceleradores de IA, compitiendo con Nvidia.",
+      "porque_importa": "Desarrolladores que elijan hardware deberán evaluar opciones de Amazon frente a Nvidia.",
+      "angulo": "¿Nuevo rival para los chips de IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos sobre productos o precios",
+      "naturaleza": "otro",
+      "titulo_original": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h22",
+    "tesis": "La integración de agentes de IA en Docs, Sheets y Slides permite que quien edita documentos reciba sugerencias sin salir de la herramienta, pero el anuncio no indica costos ni resultados medibles. Además, la propuesta deja fuera a usuarios que no tengan acceso a la infraestructura de AWS o a planes premium.",
+    "mirar": "Esperar la información oficial sobre precios y disponibilidad de Quick en los distintos planes de suscripción."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h22",
+      "titulo": "Amazon integra IA en Docs, Sheets y Slides",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "AWS lanzó Docs, Sheets y Slides con agentes de IA llamados Quick.",
+          "pantalla": "Logo de AWS y captura de la nueva suite"
+        },
+        {
+          "t": "0:08",
+          "texto": "Quick sugiere texto y datos mientras trabajás en el documento.",
+          "pantalla": "Ejemplo de sugerencia en tiempo real"
+        },
+        {
+          "t": "0:16",
+          "texto": "No hay que salir de la herramienta para buscar información.",
+          "pantalla": "Ventana de búsqueda integrada cerrada"
+        },
+        {
+          "t": "0:24",
+          "texto": "La función está disponible en la versión web de la suite.",
+          "pantalla": "Pantalla de la web con barra de Quick visible"
+        },
+        {
+          "t": "0:32",
+          "texto": "Queda abierto el debate: ¿ahorra tiempo o genera distracciones?",
+          "pantalla": "Pregunta en pantalla con íconos de reloj y notificación"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h19",
+      "titulo": "Apple cierra acuerdos de contenido para Siri",
+      "placas": [
+        "Apple firmó convenios con grandes editores y medios locales.",
+        "Los acuerdos permiten que Siri use artículos de noticias como fuentes.",
+        "Los redactores verán a Siri como un nuevo canal de distribución.",
+        "Apple busca que Siri ofrezca respuestas más actualizadas y precisas.",
+        "Los socios incluyen medios internacionales y locales, según la fuente."
+      ]
+    },
+    "post": {
+      "nota": "h67",
+      "titulo": "Anthropic menciona avances en cifrado poscuántico",
+      "texto": "Anthropic anunció que pronto comunicará avances en cifrado poscuántico.\n\nNo dio detalles sobre la tecnología ni fechas de publicación.\n\nLos desarrolladores de seguridad deberán seguir de cerca cualquier novedad para adaptar sus sistemas.\n\nEl anuncio surge en medio de rumores sobre una posible vulnerabilidad en esquemas de cifrado actuales."
+    },
+    "hilo": {
+      "nota": "h22",
+      "titulo": "Quick, la IA de Amazon para la oficina",
+      "partes": [
+        "AWS lanzó Docs, Sheets y Slides con agentes de IA llamados Quick.",
+        "Quick sugiere texto y datos sin que tengás que abrir otra aplicación.",
+        "La herramienta está disponible en la versión web de la suite.",
+        "Para los que editan presentaciones, la IA puede acelerar la búsqueda de información.",
+        "Queda la pregunta: ¿te ayuda a avanzar o te interrumpe?"
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h19",
+        "h67"
+      ],
+      "preguntas": [
+        "¿Cómo afecta que Siri use contenido de medios locales a la independencia editorial?",
+        "¿Qué riesgos implica confiar en una IA para distribuir noticias de forma automática?",
+        "Para los desarrolladores de seguridad, ¿qué señales deberían buscar ante un posible avance poscuántico de Anthropic?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 0,
+    "pendientes": [
+      {
+        "donde": "pieza:reel",
+        "tipo": "afirmacion",
+        "detalle": "«La función está disponible en la versión web de la suite.»: La fuente no menciona disponibilidad específica en la versión web"
+      }
+    ],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h27",
+      "titular": "Filtración de datos del SAT vinculada a uso de IA",
+      "total": 18,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h65",
+      "titular": "Amazon venderá chips IA a terceros desde 2027",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h60",
+      "titular": "Cómo evitar que la IA reescriba al corregir textos",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h66",
+      "titular": "IA británica detecta fallas estructurales en edificios tras sismos",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Amazon lanza Docs, Sheets y Slides con IA integrada",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch",
+        "The Verge",
+        "Xataka",
+        "Ars Technica"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Críptico aviso de Anthropic genera alarma en seguridad",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Cursor se integra a Grok Build y se retira la marca",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Apple firma acuerdos con medios para alimentar a Siri",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "TechCrunch",
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h67",
+      "titular": "Anthropic habla de cifrado poscuántico entre rumores",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae",
+        "The Decoder",
+        "Wired"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Netomi lanza Studio digital agente con OpenAI",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h38",
+      "titular": "Amazon apunta a competir con Nvidia en chips de IA",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Google AI analiza agentes en ingeniería de software",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI propone normas de seguridad compartidas",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h64",
+      "titular": "Sam Altman pide límites a la superinteligencia",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h56",
+      "titular": "Huawei lanza MatePad Pro 12 con IA en México",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "OpenAI pide límites a la superinteligencia sin proponer medidas",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "CEO de Anthropic vuelve a pedir frenar el desarrollo de IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h83",
+      "titular": "Herramienta Week Progress visualiza consumo de cuota Anthropic",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Google Research lanza GenFocal para riesgos climáticos",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Modelo de OpenAI identifica noble francés de 1808",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "OpenAI propone límites para la superinteligencia",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Olmicro, modelos híbridos pequeños y eficientes",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Granite Docling V2 para conversión de documentos",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Google AI habilita control de entrenamiento para búsquedas",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "AutoFA, IA dirigida a mejoras específicas",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Smart Biz iT lanza coach cibernético para pymes",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Informe de Hugging Face sobre código abierto 2026",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h57",
+      "titular": "Camioneta de juguete reproduce anuncio de fierro viejo",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h75",
+      "titular": "CrowdGPT: IA entrenada colaborativamente",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Edge AI in Wonderland, nuevo proyecto de Hugging Face",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    }
+  ]
+}

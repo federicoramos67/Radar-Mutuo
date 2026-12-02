@@ -1,0 +1,1004 @@
+{
+  "fecha": "2026-12-02T04:57:45.232819-03:00",
+  "revisados": 90,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [
+    "openai/gpt-oss-120b: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\"notas\\\":{\\\"h69\\\":{\\\"titular\\\":\\\"Claude"
+  ],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1434
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 922
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h69",
+      "titular": "Claude detecta falla en estándares poscuánticos del NIST",
+      "resumen": "Claude, modelo de Anthropic, halló una vulnerabilidad teórica en dos de los primeros estándares de criptografía poscuántica publicados por el NIST en agosto 2024.",
+      "porque_importa": "Un especialista en seguridad deberá revisar los algoritmos que protege sus sistemas antes de adoptarlos.",
+      "angulo": "La IA revela un punto débil antes de que la computación cuántica llegue",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/claude-encontro-debilidad-teorica-dos-estandares-criptografia-poscuantica-hallazgo-anthropic-que-alerta-a-expertos",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Ars Technica",
+            "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Claude encontró una debilidad teórica en dos estándares de criptografía poscuántica: el hallazgo de Anthropic que alerta a los expertos"
+    },
+    {
+      "id": "h73",
+      "titular": "Amazon presenta Ergo, IA para programar y ordenar correos",
+      "resumen": "Ergo es una IA de código abierto de Amazon que escribe código y clasifica correos sin depender de la infraestructura propia de la empresa.",
+      "porque_importa": "Un programador puede usar Ergo para generar snippets de código y limpiar su bandeja sin licencias propietarias.",
+      "angulo": "IA abierta que promete automatizar tareas de desarrollo y email",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/02/ergo-la-nueva-ia-de-amazon-que-programa-software-y-ordena-correos-sin-intervencion-humana/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Ergo, la nueva IA de Amazon que programa software y ordena correos sin intervención humana"
+    },
+    {
+      "id": "h06",
+      "titular": "AWS habilita Vera Rubin en EC2 para IA agente",
+      "resumen": "Amazon EC2 lanzó instancias P7 UltraServers con la plataforma NVIDIA Vera Rubin, disponibles para entrenamiento e inferencia de IA agente y física.",
+      "porque_importa": "Un científico de datos podrá escalar modelos de agente con hardware especializado sin montar infraestructura propia.",
+      "angulo": "Vera Rubin llega a la nube para acelerar IA agente",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: NVIDIA. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
+    },
+    {
+      "id": "h07",
+      "titular": "NVIDIA abre Aerial Sense para IA física",
+      "resumen": "NVIDIA anunció Aerial Sense, un portafolio open‑source que extrae datos de señales 5G/6G para detectar y localizar objetos.",
+      "porque_importa": "Si desarrollás sistemas de visión para robots, podés aprovechar señales de red en vez de cámaras.",
+      "angulo": "Usá la red como sensor: IA física con 5G",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: NVIDIA. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
+    },
+    {
+      "id": "h10",
+      "titular": "NVIDIA lanza Model Risk Bench",
+      "resumen": "NVIDIA introdujo Model Risk Bench, un conjunto de herramientas para evaluar riesgos de modelos IA, desarrollado con Microsoft y la comunidad.",
+      "porque_importa": "Quien gestiona riesgos de IA en una empresa podrá usar la suite para medir vulnerabilidades sin crear su propio framework.",
+      "angulo": "Evalúa riesgos de IA con la nueva suite de NVIDIA",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: NVIDIA. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h78",
+      "titular": "Demandan a Musk y xAI por imágenes de niños",
+      "resumen": "Fiscalía de Nuevo México acusa a xAI de entrenar su chatbot con fotos de niños sin permiso.",
+      "porque_importa": "Un responsable de ética en IA deberá revisar los datos de entrenamiento para evitar riesgos legales.",
+      "angulo": "¿Hasta dónde llega la responsabilidad de los creadores de IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 5,
+        "antihype": 4
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/01/demandan-a-elon-musk-y-xai-por-crear-imagenes-explicitas-de-ninos-reales-con-grok/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok"
+    },
+    {
+      "id": "h71",
+      "titular": "Cómo leer rankings de IA sin engaños",
+      "resumen": "Un estudio identifica 27 variantes privadas de Meta en Arena y OpenAI retiró SWE‑bench Verified.",
+      "porque_importa": "Un analista de modelos podrá interpretar mejor los benchmarks y evitar métricas infladas.",
+      "angulo": "Los rankings de IA están llenos de trampas, descubrí cómo evitarlas",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/02/rankings-modelos-ia-arena-artificial-analysis-benchmarks-como-leerlos/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Rankings de modelos de IA: qué miden Arena (antes LMArena), Artificial Analysis, SWE-bench o Humanity’s Last Exam, y cómo leerlos sin que te engañen"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h08",
+      "titular": "NVIDIA impulsa IA en investigación biomédica",
+      "resumen": "En GTC Washington, NVIDIA mostró colaboraciones con líderes de salud de EE. UU. para acelerar investigación y tratamientos usando IA.",
+      "porque_importa": "Quien programa modelos biomédicos verá nuevas herramientas y datos de NVIDIA para acelerar pruebas.",
+      "angulo": "IA de NVIDIA al servicio de la medicina",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
+    },
+    {
+      "id": "h09",
+      "titular": "NVIDIA Halos facilita robots industriales",
+      "resumen": "NVIDIA presentó Halos, una plataforma que integra IA física para que robots asuman tareas pesadas y peligrosas, enfocada en seguridad.",
+      "porque_importa": "Si diseñás robots de fábrica, Halos te brinda una capa de IA lista para usar en tareas de carga y seguridad.",
+      "angulo": "Robots más seguros con la plataforma Halos",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+    },
+    {
+      "id": "h05",
+      "titular": "NVIDIA anuncia modelos abiertos para robots humanoides",
+      "resumen": "En GTC, NVIDIA presentó modelos abiertos de IA física para robots, un chip certificado de seguridad y herramientas de navegación.",
+      "porque_importa": "Un ingeniero de robótica podrá probar los modelos sin licencias y acelerar prototipos de robots de servicio.",
+      "angulo": "NVIDIA abre su stack de IA física para desarrolladores",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta detalle de disponibilidad y precios",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines"
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI y AWS amplían alianza para IA empresarial",
+      "resumen": "OpenAI y AWS anunciaron una ampliación de su partnership para reforzar ciberseguridad y facilitar la puesta en producción de IA en empresas.",
+      "porque_importa": "Un responsable de TI podrá integrar modelos de OpenAI en la nube AWS con soporte de seguridad mejorado.",
+      "angulo": "Más herramientas de IA para entornos corporativos",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 1,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/openai-aws-reinvent-2026",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Anuncio sin datos concretos de producto o precios",
+      "naturaleza": "evento",
+      "titulo_original": "OpenAI and AWS expand partnership at re:Invent"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h12",
+      "titular": "NVIDIA lanza IA local para ejecutar modelos y agentes en dispositivos",
+      "resumen": "NVIDIA anuncia que sus sistemas permiten correr modelos de código abierto y agentes en hardware local, con foco en privacidad y control.",
+      "porque_importa": "Quien desarrolla apps de IA en dispositivos podrá evitar enviar datos a la nube.",
+      "angulo": "IA en el dispositivo como respuesta a preocupaciones de privacidad",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Aún sin métricas de rendimiento ni disponibilidad concreta.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device"
+    },
+    {
+      "id": "h31",
+      "titular": "Rumores sobre posible ruptura de RSA por Anthropic",
+      "resumen": "Medios comentan que un modelo interno de Anthropic habría roto cifrado RSA de 2048 bits, pero la empresa no confirmó nada.",
+      "porque_importa": "Si la afirmación fuera cierta, impactaría a quien protege datos con RSA, pero no hay evidencia.",
+      "angulo": "Miedo a que la IA pueda romper la encriptación estándar",
+      "formato": "post",
+      "puntos": {
+        "senal": 0,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 3,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin pruebas ni declaraciones oficiales; es puro rumor.",
+      "naturaleza": "opinion",
+      "titulo_original": "Anthropic seemed poised to end privacy — then its research dropped"
+    },
+    {
+      "id": "h70",
+      "titular": "Qué muestra la pantalla bloqueada de tu móvil y cómo ocultarlo",
+      "resumen": "Se describen notificaciones, atajos y respuestas automáticas que aparecen sin desbloquear iPhone, Pixel y Samsung, y se indican los ajustes para desactivarlos.",
+      "porque_importa": "Quien gestiona la comunicación de una marca podrá evitar que información sensible se muestre sin desbloquear el teléfono.",
+      "angulo": "Controlá lo que se ve antes de desbloquear el móvil",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/02/que-se-ve-movil-bloqueado-pantalla-bloqueo-iphone-android/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Información ya conocida; aporta pocos datos nuevos.",
+      "naturaleza": "otro",
+      "titulo_original": "Lo que se ve de tu móvil sin desbloquearlo: notificaciones, asistente y atajos, y cómo cerrarlo en iPhone, Pixel y Samsung"
+    },
+    {
+      "id": "h13",
+      "titular": "Cronología del escándalo Jensen Huang",
+      "resumen": "TechCrunch publica una línea de tiempo de la renuncia y reinstalación de Jensen Huang en Nvidia.",
+      "porque_importa": "Un analista de mercado observará la estabilidad del liderazgo de Nvidia.",
+      "angulo": "El revés y regreso de Nvidia en una semana",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco nuevo, sin datos concretos que afecten a profesionales",
+      "naturaleza": "opinion",
+      "titulo_original": "The unfolding Jensen Huang scandal: a timeline"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h69",
+    "tesis": "El hallazgo de Claude muestra que los primeros estándares poscuánticos del NIST pueden contener vulnerabilidades teóricas que aún no se han validado en la práctica. Eso deja en el aire cuándo y bajo qué condiciones esos algoritmos podrán considerarse seguros para su adopción masiva.",
+    "mirar": "Esperar la respuesta oficial del NIST sobre si revisará o reemplazará los estándares afectados y en qué plazo."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h69",
+      "titulo": "Claude detecta falla en estándares poscuánticos del NIST",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Claude, el modelo de Anthropic, encontró una vulnerabilidad teórica en dos estándares de criptografía poscuántica del NIST.",
+          "pantalla": "Pantalla con el logo de Claude y texto del hallazgo"
+        },
+        {
+          "t": "0:08",
+          "texto": "Los estándares fueron publicados en agosto de 2024 y están pensados para resistir ataques cuánticos.",
+          "pantalla": "Imagen del documento del NIST con fecha agosto 2024"
+        },
+        {
+          "t": "0:16",
+          "texto": "La IA reveló el punto débil antes de que exista una computadora cuántica capaz de explotarlo.",
+          "pantalla": "Animación de una computadora cuántica y un candado abierto"
+        },
+        {
+          "t": "0:24",
+          "texto": "Un especialista en seguridad deberá revisar esos algoritmos antes de adoptarlos.",
+          "pantalla": "Perfil de un analista de seguridad revisando código"
+        },
+        {
+          "t": "0:32",
+          "texto": "El hallazgo muestra que la IA puede servir como auditor de criptografía emergente.",
+          "pantalla": "Iconos de IA y escudo de seguridad"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h73",
+      "titulo": "Amazon lanza Ergo, IA abierta para código y correo",
+      "placas": [
+        "Ergo es una IA de código abierto de Amazon.",
+        "Escribe snippets de código bajo demanda.",
+        "Clasifica y ordena correos sin depender de la infraestructura de Amazon.",
+        "Los desarrolladores pueden usarla sin licencias propietarias.",
+        "Amazon la posiciona como respuesta a los modelos abiertos de China.",
+        "La IA está disponible para descargar y probar ahora."
+      ]
+    },
+    "post": {
+      "nota": "h06",
+      "titulo": "AWS pone a disposición Vera Rubin en EC2",
+      "texto": "Amazon EC2 anunció la disponibilidad general de instancias P7 UltraServers con la plataforma NVIDIA Vera Rubin.\n\nEstas instancias están diseñadas para entrenamiento e inferencia de IA agente y física.\n\nUn científico de datos podrá escalar modelos de agente sin montar infraestructura propia.\n\nEl hardware especializado incluye los sistemas Vera Rubin NVL72.\n\nLa oferta llega a través de los servicios de AWS, facilitando el acceso a la última infraestructura de NVIDIA."
+    },
+    "hilo": {
+      "nota": "h07",
+      "titulo": "Aerial Sense de NVIDIA: IA física con señales 5G/6G",
+      "partes": [
+        "NVIDIA presentó Aerial Sense, un portafolio open‑source que extrae datos de señales 5G y, en el futuro, 6G.",
+        "El objetivo es detectar, rastrear y localizar objetos sin usar radares o cámaras dedicadas.",
+        "Si desarrollás sistemas de visión para robots, podés aprovechar la red como sensor en vez de hardware costoso.",
+        "Aerial Sense incluye software, herramientas para desarrolladores y datasets para entrenar modelos.",
+        "Al usar señales de red, los sistemas pueden operar en entornos donde la visión tradicional falla."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h10",
+        "h69"
+      ],
+      "preguntas": [
+        "¿Qué riesgos específicos pueden surgir al usar modelos de IA sin una suite de evaluación como Model Risk Bench?",
+        "¿Cómo afecta que Claude haya detectado una vulnerabilidad teórica a la confianza en los estándares poscuánticos del NIST?",
+        "¿Creés que la IA debería ser una parte obligatoria del proceso de auditoría de criptografía antes de su adopción?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 3,
+    "corregidas": 0,
+    "pendientes": [
+      {
+        "donde": "pieza:reel",
+        "tipo": "afirmacion",
+        "detalle": "«La IA reveló el punto débil antes de que exista una computadora cuántica capaz de explotarlo.»: Esa afirmación no está presente en la fuente"
+      },
+      {
+        "donde": "pieza:reel",
+        "tipo": "afirmacion",
+        "detalle": "«El hallazgo muestra que la IA puede servir como auditor de criptografía emergente.»: Esa conclusión no está sustentada por la fuente"
+      },
+      {
+        "donde": "pieza:carrusel",
+        "tipo": "afirmacion",
+        "detalle": "«La IA está disponible para descargar y probar ahora.»: La disponibilidad para descargar y probar no se menciona en la fuente"
+      }
+    ],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h69",
+      "titular": "Claude detecta falla en estándares poscuánticos del NIST",
+      "total": 16,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka México",
+        "Ars Technica"
+      ]
+    },
+    {
+      "id": "h78",
+      "titular": "Demandan a Musk y xAI por imágenes de niños",
+      "total": 16,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h71",
+      "titular": "Cómo leer rankings de IA sin engaños",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h79",
+      "titular": "CellGemma busca fármacos contra el cáncer",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Google permite excluir tu actividad del entrenamiento IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h73",
+      "titular": "Amazon presenta Ergo, IA para programar y ordenar correos",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "AWS habilita Vera Rubin en EC2 para IA agente",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "NVIDIA abre Aerial Sense para IA física",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h77",
+      "titular": "Gemini genera stickers para WhatsApp",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "NVIDIA lanza Model Risk Bench",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Meta lanza Muse Charm, wearable de IA",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch",
+        "The Verge",
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "NVIDIA impulsa IA en investigación biomédica",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "NVIDIA Halos facilita robots industriales",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h76",
+      "titular": "Nvidia anuncia Nemotron 4 para 2027",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h84",
+      "titular": "Datasette publica guía de importación masiva CSV",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Claude llega al Apple Watch",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "NVIDIA anuncia modelos abiertos para robots humanoides",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h85",
+      "titular": "Datasette 1.0a46 permite importar CSV grandes",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h86",
+      "titular": "ty 1.0 recomendado para producción",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI y AWS amplían alianza para IA empresarial",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "DR Tulu 2, agente de investigación abierto",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "NVIDIA lanza IA local para ejecutar modelos y agentes en dispositivos",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h70",
+      "titular": "Qué muestra la pantalla bloqueada de tu móvil y cómo ocultarlo",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h74",
+      "titular": "Android despliega actualización de diciembre con Gemini en Auto",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "IA impulsa exportaciones de chips surcoreanos",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Cronología del escándalo Jensen Huang",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "NVIDIA muestra mejora en corrección cuántica con Groq 3 LPX",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "VAKRA muestra configuración de ingeniería",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Rumores sobre posible ruptura de RSA por Anthropic",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Informe de Hugging Face sobre código abierto en otoño 2026",
+      "total": 0,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    }
+  ]
+}

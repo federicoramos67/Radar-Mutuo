@@ -1,0 +1,901 @@
+{
+  "fecha": "2026-12-03T09:34:50.738851-03:00",
+  "revisados": 81,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1441
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 925
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h03",
+      "titular": "OpenAI y Salesforce amplían plugins para flujos de trabajo",
+      "resumen": "OpenAI y Salesforce anunciaron que su plugin actualizado lleva flujos de ventas, marketing y operaciones a ChatGPT.",
+      "porque_importa": "Un responsable de CRM podrá automatizar tareas sin salir de ChatGPT.",
+      "angulo": "Más procesos de negocio dentro de ChatGPT",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/03/chatgpt-plus-sumo-un-asistente-de-ia-que-vigila-facturas-y-precios-y-compra-con-aprobacion-del-usuario/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/dots-chatgpt-no-exclusivos-plan-pro-asi-funcionan-agentes-autonomos-openai",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI publica estudio sobre uso de modelos de frontera",
+      "resumen": "El informe de OpenAI Economic Research muestra que empresas aumentan el uso de modelos avanzados según roles y capacidades.",
+      "porque_importa": "Un analista de datos podrá comparar su adopción con tendencias del sector.",
+      "angulo": "¿Quién está sacando provecho real a los modelos más potentes?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "The demand for frontier intelligence"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h65",
+      "titular": "Amazon destina $100 M a IA para refrigerar data centers",
+      "resumen": "Amazon Discovery Labs invierte 100 millones de dólares en IA y robótica para mejorar la refrigeración de sus centros de datos, informó Infobae.",
+      "porque_importa": "Quien administra infraestructuras de servidores podrá usar herramientas más eficientes.",
+      "angulo": "IA al servicio del frío: ¿reducción de costos para tu empresa?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/03/amazon-invierte-usd-100-millones-en-ia-y-robotica-para-mejorar-la-refrigeracion-de-centros-de-datos/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Amazon invierte USD 100 millones en IA y robótica para mejorar la refrigeración de centros de datos"
+    },
+    {
+      "id": "h66",
+      "titular": "Claude llega al Apple Watch con control por voz",
+      "resumen": "Claude está disponible en Apple Watch con watchOS 26 o superior, requiere iPhone emparejado y la última actualización de iOS, según Infobae.",
+      "porque_importa": "Quien comunica desde el móvil podrá dictar mensajes sin sacar el teléfono.",
+      "angulo": "IA en la muñeca: escribe sin tocar la pantalla",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/03/claude-ya-esta-disponible-en-apple-watch-usa-la-ia-por-voz-desde-la-muneca/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Claude ya está disponible en Apple Watch: usa la IA por voz desde la muñeca"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h02",
+      "titular": "CIO de Leave a Nest detecta error de slide con su dot",
+      "resumen": "George Yoshida usó su asistente dot en Slack para identificar una diapositiva desactualizada antes de un seminario.",
+      "porque_importa": "Un organizador de eventos podrá validar contenidos en tiempo real con IA en Slack.",
+      "angulo": "Cuando la IA evita errores de última hora",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/leave-a-nest",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How Leave a Nest’s CIO caught an outdated slide with his dot"
+    },
+    {
+      "id": "h07",
+      "titular": "EVA‑Bench se vuelve multilingüe",
+      "resumen": "EVA‑Bench amplía su evaluación a varios idiomas, mostrando que los puntajes en inglés no reflejan el desempeño global.",
+      "porque_importa": "Un investigador de IA podrá medir modelos en su idioma nativo y ajustar entrenamientos.",
+      "angulo": "Los benchmarks deben hablar más de un idioma",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+    },
+    {
+      "id": "h04",
+      "titular": "Grandes tech piden acelerar criptografía post-cuántica",
+      "resumen": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración apoyando la convocatoria de EE.UU. para adoptar pronto los estándares NIST post‑cuánticos.",
+      "porque_importa": "Quien gestiona la seguridad de datos en una empresa debe seguir de cerca la presión para actualizar sus sistemas criptográficos.",
+      "angulo": "¿Están listas las infraestructuras locales para la próxima norma?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Datos genéricos sin fechas ni compromisos concretos.",
+      "naturaleza": "otro",
+      "titulo_original": "Joint statement on transition to post-quantum cryptography"
+    },
+    {
+      "id": "h05",
+      "titular": "VisionPsy2 apunta a VLMs bajo 1 billion parámetros",
+      "resumen": "VisionPsy2 se presenta como un modelo visual‑lingüístico para dispositivos con menos de mil millones de parámetros.",
+      "porque_importa": "Un desarrollador móvil podrá integrar visión AI sin requerir hardware potente.",
+      "angulo": "IA visual más ligera para apps móviles",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Datos escasos, sin métricas ni disponibilidad",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h35",
+      "titular": "CEO de Cloudflare pide acelerar cifrado por IA",
+      "resumen": "Matthew Prince, CEO de Cloudflare, urgió a la industria a reforzar el cifrado tras alertas de la NSA sobre riesgos de IA, sin ofrecer pruebas públicas.",
+      "porque_importa": "Quien gestiona la seguridad de una marca tendrá que evaluar nuevas políticas de cifrado más pronto.",
+      "angulo": "El llamado del CEO genera debate sobre la amenaza real de la IA al cifrado.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 2,
+        "conversacion": 4,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayormente opinión",
+      "naturaleza": "opinion",
+      "titulo_original": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA"
+    },
+    {
+      "id": "h34",
+      "titular": "ChatGPT edita videos en CapCut de forma intermitente",
+      "resumen": "Un usuario probó ChatGPT para editar videos en CapCut y la herramienta solo actúa cuando decide hacerlo.",
+      "porque_importa": "Si editás video, tendrás que revisar y corregir manualmente los cortes que la IA omita.",
+      "angulo": "¿Vale la pena confiar en IA que edita a su propio ritmo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Baja antihype por falta de datos verificables",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Mi ChatGPT ahora edita los vídeos en CapCut. El problema: los edita solo cuando quiere"
+    },
+    {
+      "id": "h36",
+      "titular": "NSA insta a criptografía postcuántica sin detalles",
+      "resumen": "La NSA solicitó una transición inmediata a criptografía postcuántica tras supuestos hallazgos de IA, sin especificar quién los hizo ni qué algoritmos afectan.",
+      "porque_importa": "Quien programa sistemas de pago deberá seguir de cerca posibles cambios en los algoritmos de seguridad.",
+      "angulo": "¿Qué implica una recomendación sin datos claros para la industria?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de información concreta reduce su valor",
+      "naturaleza": "otro",
+      "titulo_original": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege"
+    },
+    {
+      "id": "h26",
+      "titular": "Gigantes tech piden adopción rápida de cifrado avanzado",
+      "resumen": "Amazon, Anthropic y otros anunciaron una declaración conjunta para que organizaciones adopten estándares de cifrado avanzados, alineados con guías del gobierno de EE.UU.",
+      "porque_importa": "Quien dirige la comunicación de una marca deberá considerar actualizar sus protocolos de datos rápidamente.",
+      "angulo": "Presión del sector tech para que la industria se ponga al día con la seguridad.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos de implementación concreta",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h03",
+    "tesis": "Integrar los flujos de Salesforce en ChatGPT permite a los gestores de CRM ejecutar y supervisar procesos sin cambiar de herramienta, lo que reduce la fricción operativa.",
+    "mirar": "Obtener la información de precios y condiciones de uso del plugin para evaluar su viabilidad en equipos de ventas de tamaño medio."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h03",
+      "titulo": "ChatGPT ahora ejecuta flujos de Salesforce",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "OpenAI y Salesforce anunciaron un plugin actualizado para ChatGPT.",
+          "pantalla": "Logos de OpenAI y Salesforce"
+        },
+        {
+          "t": "0:07",
+          "texto": "El plugin lleva flujos de ventas, marketing y operaciones a la IA.",
+          "pantalla": "Ejemplo de flujo de ventas en pantalla"
+        },
+        {
+          "t": "0:14",
+          "texto": "Los “Dots” funcionan en una computadora virtual en la nube.",
+          "pantalla": "Representación de una nube con un ordenador virtual"
+        },
+        {
+          "t": "0:21",
+          "texto": "Detectan tareas relevantes y actúan sin que el usuario salga de ChatGPT.",
+          "pantalla": "ChatGPT mostrando una notificación de acción automática"
+        },
+        {
+          "t": "0:28",
+          "texto": "Un responsable de CRM puede automatizar procesos directamente desde el chat.",
+          "pantalla": "Persona frente a pantalla con ChatGPT y datos de CRM"
+        },
+        {
+          "t": "0:35",
+          "texto": "Todo sin instalar software adicional.",
+          "pantalla": "Icono de “sin instalación” y cierre del video"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h01",
+      "titulo": "Qué revela el estudio de OpenAI sobre modelos de frontera",
+      "placas": [
+        "El informe “The demand for frontier intelligence” muestra que el uso de modelos avanzados crece en empresas.",
+        "El aumento varía según el rol: analistas, desarrolladores y gerentes adoptan a ritmos distintos.",
+        "Las capacidades del modelo también influyen: generación de texto, análisis de datos y simulaciones son las más usadas.",
+        "OpenAI no publica cifras exactas, solo tendencias generales.",
+        "El estudio permite a un analista comparar su adopción con la del sector."
+      ]
+    },
+    "post": {
+      "nota": "h03",
+      "titulo": "Automatizá tu CRM con el nuevo plugin de ChatGPT",
+      "texto": "OpenAI y Salesforce lanzaron un plugin que lleva flujos de ventas, marketing y operaciones a ChatGPT.\n\nLos “Dots” de ChatGPT funcionan en una computadora virtual en la nube y actúan al detectar una tarea relevante.\n\nPara quien gestiona CRM, esto significa automatizar procesos sin salir del chat.\n\nNo se requiere instalar software adicional; todo se maneja desde la interfaz de ChatGPT."
+    },
+    "hilo": {
+      "nota": "h01",
+      "titulo": "Adopción de modelos de frontera en empresas",
+      "partes": [
+        "OpenAI publicó un informe que analiza cómo crece el uso de sus modelos más avanzados en el mundo empresarial.",
+        "El estudio indica que la adopción depende del rol: analistas, desarrolladores y gerentes usan los modelos de forma distinta.",
+        "También muestra que la capacidad del modelo influye: generación de texto, análisis de datos y simulaciones son las funciones más demandadas.",
+        "No se dieron cifras exactas, solo tendencias generales que pueden servir de referencia a los equipos de datos."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h03",
+        "h01"
+      ],
+      "preguntas": [
+        "¿Qué tareas de tu flujo de ventas podrías delegar a un Dot sin salir de ChatGPT?",
+        "¿Cómo compararías la adopción de modelos avanzados en tu equipo con la tendencia que muestra OpenAI?",
+        "¿Qué riesgos ves al depender de una computadora virtual en la nube para automatizar procesos críticos?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 1,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h65",
+      "titular": "Amazon destina $100 M a IA para refrigerar data centers",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h66",
+      "titular": "Claude llega al Apple Watch con control por voz",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h60",
+      "titular": "Australia multará a IA y redes sociales sin protección",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h63",
+      "titular": "Jeff Dean levanta USD 1.200 M para startup de IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h68",
+      "titular": "Kindle Scribe corrige escritura a mano en EE UU",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "OpenAI y Salesforce amplían plugins para flujos de trabajo",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI",
+        "Infobae",
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Agencias advierten riesgos de IA a la criptografía actual",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h64",
+      "titular": "Meta negocia alquilar chips IA de Google por miles de millones",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI publica estudio sobre uso de modelos de frontera",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h61",
+      "titular": "Intento de ataque IA a Perplexity fracasó",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "CIO de Leave a Nest detecta error de slide con su dot",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "ChatGPT edita videos en CapCut de forma intermitente",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "CEO de Cloudflare pide acelerar cifrado por IA",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Gigantes tech piden adopción rápida de cifrado avanzado",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "IA acelera adopción de criptografía postcuántica",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h38",
+      "titular": "NSA pide migrar a criptografía poscuántica, techs apoyan",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "EVA‑Bench se vuelve multilingüe",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h62",
+      "titular": "Facebook Dating integra fotos de Instagram y sugiere intereses",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Grandes tech piden acelerar criptografía post-cuántica",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Samsung rebaja secadora de 16 kg con IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "NSA insta a criptografía postcuántica sin detalles",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "OpenAI mantiene Cursor tras acuerdo con SpaceX",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h70",
+      "titular": "Publican esquema de cadena de muerte de IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h57",
+      "titular": "Anthropic y OpenAI etiquetan matemáticas como datos delicados",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "VisionPsy2 apunta a VLMs bajo 1 billion parámetros",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "MolmoWeb 2 lanza agentes visuales con refuerzo",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h56",
+      "titular": "China deja atrás el modelo inmobiliario",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "NVIDIA anuncia modelos abiertos para robots humanoides",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h79",
+      "titular": "Cita de Matthew Prince sobre urgencia poscuántica",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h49",
+      "titular": "Escándalo de Jensen Huang sin datos concretos",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

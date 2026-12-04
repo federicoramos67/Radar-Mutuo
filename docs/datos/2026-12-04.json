@@ -1,0 +1,915 @@
+{
+  "fecha": "2026-12-04T16:01:35.012632-03:00",
+  "revisados": 82,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1445
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 928
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h02",
+      "titular": "OpenAI explica su método de medición de alineación",
+      "resumen": "OpenAI describe tres formas de medir alineación: evaluaciones estáticas, monitoreo en entrenamiento y auditorías adversariales, y sus limitaciones.",
+      "porque_importa": "Un investigador de IA puede aplicar esos criterios para validar sus propios modelos.",
+      "angulo": "Cómo se evalúa la alineación de IA hoy",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/how-we-measure-alignment",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "How we measure alignment"
+    },
+    {
+      "id": "h01",
+      "titular": "ChatGPT Enterprise gratis para servidores de California",
+      "resumen": "OpenAI ofrece a agencias estatales y locales de California ChatGPT Enterprise sin cuota mensual y 50 % de descuento en uso.",
+      "porque_importa": "Si gestionás la comunicación de una entidad pública, podés usar IA sin costo fijo.",
+      "angulo": "IA pública sin tarifa mensual: ¿qué implica?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/expanding-ai-access-california-government",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Expanding AI access for California’s public servants"
+    },
+    {
+      "id": "h03",
+      "titular": "Intuit y OpenAI lanzan NightFalcon para seguridad",
+      "resumen": "NightFalcon combina datos de negocio de Intuit con la IA de OpenAI para automatizar investigaciones y guiar remediaciones.",
+      "porque_importa": "Un analista de fraude puede usar la herramienta para acelerar la detección de anomalías.",
+      "angulo": "IA que protege flujos de trabajo críticos",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/intuit",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h69",
+      "titular": "Estados EE UU bloquean venta de datos de Character.AI",
+      "resumen": "Una coalición de estados demandó al tribunal que impida la subasta de chats privados, alegando prohibición legal y riesgos de privacidad.",
+      "porque_importa": "Un creador que usa la plataforma perdería acceso a sus conversaciones si se venden sin protección.",
+      "angulo": "Privacidad de IA: ¿Quién controla tus conversaciones?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/04/characterai-sera-vendida-en-una-subasta-por-quiebra-y-los-chats-de-sus-usuarios-adultos-pasarian-al-comprador/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Character.AI será vendida en una subasta por quiebra y los chats de sus usuarios adultos pasarían al comprador"
+    },
+    {
+      "id": "h33",
+      "titular": "DoorDash sufre brecha por herramientas IA",
+      "resumen": "DoorDash confirmó que hackers usaron herramientas automatizadas de IA para robar direcciones y contactos de usuarios en noviembre.",
+      "porque_importa": "Quien gestiona la seguridad de datos de una marca debe reconsiderar el uso de IA en sus defensas.",
+      "angulo": "Cuando la IA se vuelve arma de los cibercriminales",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "DoorDash systems were hacked using ‘automated AI tools’"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h11",
+      "titular": "NVIDIA habla de agentes de IA en salud",
+      "resumen": "En la GTC, Rory Kelleher de NVIDIA dijo que los agentes de IA podrían ayudar ante la escasez de 11 millones de trabajadores de salud para 2030.",
+      "porque_importa": "Un programador de salud puede empezar a explorar APIs de IA para automatizar tareas clínicas.",
+      "angulo": "IA contra la crisis de personal sanitario",
+      "formato": "reel",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
+    },
+    {
+      "id": "h05",
+      "titular": "Instrucciones a mitad de conversación en Gemini API",
+      "resumen": "Google AI incorpora la posibilidad de enviar instrucciones durante una sesión de chat.",
+      "porque_importa": "Si programás bots conversacionales, podés modificar su comportamiento sin reiniciar.",
+      "angulo": "Control dinámico de IA en tiempo real.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "No se indican casos de uso ni métricas.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Introducing mid-conversation instructions in the Gemini API"
+    },
+    {
+      "id": "h13",
+      "titular": "MedGemma 2, modelo abierto para salud",
+      "resumen": "Google Research lanza MedGemma 2, el modelo abierto más capaz para desarrolladores de IA en salud.",
+      "porque_importa": "Si enseñás o desarrollás herramientas médicas, tenés un modelo libremente accesible.",
+      "angulo": "IA abierta para salud: ¿qué posibilidades abre?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google Research en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google Research",
+            "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "No se publican métricas comparativas.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Introducing MedGemma 2: Our most capable open model for health AI developers"
+    },
+    {
+      "id": "h12",
+      "titular": "Commitment tuning para modelos de razonamiento",
+      "resumen": "Google Research publica un método que entrena modelos sin anotaciones de razonamiento.",
+      "porque_importa": "Si programás modelos, podés reducir la necesidad de datos anotados.",
+      "angulo": "¿Vale la pena entrenar sin racionales?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google Research en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google Research",
+            "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Poco detalle sobre resultados concretos.",
+      "naturaleza": "investigacion",
+      "titulo_original": "Commitment tuning: Training reasoning models without annotated rationales"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h37",
+      "titular": "OpenAI enfrenta denuncia por impacto climático",
+      "resumen": "Un reclamo ante la ONU acusa a OpenAI de no mitigar los daños climáticos de sus centros de datos energéticamente intensivos.",
+      "porque_importa": "Un responsable de sostenibilidad en una startup de IA tendrá que justificar el uso de servicios de OpenAI.",
+      "angulo": "IA y derechos humanos: ¿Quién regula la huella de carbono?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta evidencia cuantitativa del daño, es más acusación que hecho.",
+      "naturaleza": "otro",
+      "titulo_original": "OpenAI slapped with a human rights complaint over its climate pollution"
+    },
+    {
+      "id": "h51",
+      "titular": "UE y ocho firmas impulsan IA industrial",
+      "resumen": "En el Paris Tech Creators Summit, la UE y ocho compañías anunciaron ocho proyectos de chips e IA industrial; uno espera diseños para 2028, sin detallar financiación.",
+      "porque_importa": "Ingenieros de hardware deberán seguir la pista a nuevos diseños de chips que podrían cambiar sus roadmaps.",
+      "angulo": "Europa apuesta por chips IA para cerrar la brecha con EE. UU. y China",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos sobre fondos y plazos",
+      "naturaleza": "evento",
+      "titulo_original": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China"
+    },
+    {
+      "id": "h20",
+      "titular": "Jensen Huang intensifica polémica en Capitol Hill",
+      "resumen": "El CEO de Nvidia compareció ante el Congreso para negar un rumor de contrabando de chips, pero la intervención amplificó la historia.",
+      "porque_importa": "Un ejecutivo de hardware verá que la exposición pública puede empeorar la percepción de su empresa.",
+      "angulo": "Cuando intentar silenciar una noticia la hace más grande.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos medibles, solo efecto mediático.",
+      "naturaleza": "evento",
+      "titulo_original": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
+    },
+    {
+      "id": "h70",
+      "titular": "Musk predice fin del dinero en 10 años",
+      "resumen": "Musk dice que IA y robótica cubrirán necesidades básicas y eliminarán billetes y monedas.",
+      "porque_importa": "A quien planifica estrategias financieras le obliga a pensar en nuevos modelos de negocio.",
+      "angulo": "¿Se acerca la era sin efectivo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/04/elon-musk-predice-el-fin-del-dinero-en-10-anos-por-la-abundancia-energetica-no-mas-billetes-ni-monedas/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Predicción sin datos ni respaldo, puro hype",
+      "naturaleza": "opinion",
+      "titulo_original": "Elon Musk predice el fin del dinero en 10 años por la abundancia energética: no más billetes ni monedas"
+    }
+  ],
+  "nota_dia": null,
+  "piezas": {
+    "reel": {
+      "nota": "h02",
+      "titulo": "Cómo OpenAI mide la alineación de sus modelos",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "OpenAI explica que usa tres tipos de evaluación.",
+          "pantalla": "Texto sobre fondo neutro"
+        },
+        {
+          "t": "0:07",
+          "texto": "Primero, evaluaciones estáticas con pruebas predefinidas.",
+          "pantalla": "Captura de una lista de pruebas"
+        },
+        {
+          "t": "0:14",
+          "texto": "Segundo, monitoreo continuo durante el entrenamiento y despliegue.",
+          "pantalla": "Gráfica de métricas en tiempo real"
+        },
+        {
+          "t": "0:21",
+          "texto": "Tercero, auditorías adversariales que buscan vulnerabilidades.",
+          "pantalla": "Simulación de ataque a IA"
+        },
+        {
+          "t": "0:28",
+          "texto": "Cada método muestra fortalezas y limitaciones distintas.",
+          "pantalla": "Tabla comparativa de los tres enfoques"
+        },
+        {
+          "t": "0:35",
+          "texto": "Los investigadores pueden aplicar estos criterios a sus propios modelos.",
+          "pantalla": "Persona revisando código en pantalla"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h01",
+      "titulo": "ChatGPT Enterprise sin cuota para agencias californianas",
+      "placas": [
+        "OpenAI anuncia que agencias estatales y locales de California pueden usar ChatGPT Enterprise sin pagar una tarifa mensual por usuario.",
+        "El beneficio incluye también un 50 % de descuento en el consumo de la herramienta.",
+        "Para acceder, la entidad debe solicitar una cotización a través del portal de OpenAI.",
+        "No se menciona un número máximo de usuarios ni un plazo de vigencia del programa.",
+        "Esta oferta está limitada a organismos públicos de California, según el anuncio de OpenAI."
+      ]
+    },
+    "post": {
+      "nota": "h03",
+      "titulo": "NightFalcon: IA de Intuit para detectar fraudes",
+      "texto": "Intuit y OpenAI lanzaron NightFalcon.\n\nLa herramienta combina datos de negocio de Intuit con capacidades de IA de OpenAI.\n\nUn analista de fraude puede usarla para automatizar la investigación de anomalías.\n\nNightFalcon guía la remediación.\n\nEl anuncio indica que el objetivo es proteger flujos de trabajo críticos."
+    },
+    "hilo": {
+      "nota": "h02",
+      "titulo": "Evaluar la alineación de IA: los tres pasos de OpenAI",
+      "partes": [
+        "OpenAI divide la medición de alineación en tres áreas: evaluaciones estáticas, monitoreo en entrenamiento y auditorías adversariales.",
+        "Las evaluaciones estáticas usan pruebas predefinidas para medir comportamientos esperados.",
+        "El monitoreo continuo permite detectar desviaciones mientras el modelo aprende y se despliega.",
+        "Las auditorías adversariales buscan vulnerabilidades mediante ataques simulados.",
+        "Cada método tiene limitaciones; combinarlos brinda una visión más completa."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h01",
+        "h02"
+      ],
+      "preguntas": [
+        "¿Qué riesgos visualizás al usar una IA sin tarifa fija en una entidad pública?",
+        "¿Cómo creés que las auditorías adversariales pueden mejorar la seguridad de los modelos que desarrollás?",
+        "Si tuvieras que elegir solo una de las tres métricas de alineación de OpenAI, cuál priorizarías y por qué?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 1,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h69",
+      "titular": "Estados EE UU bloquean venta de datos de Character.AI",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "DoorDash sufre brecha por herramientas IA",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "Grabadora de bolsillo con IA transcribe y resume",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI explica su método de medición de alineación",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "ChatGPT Enterprise gratis para servidores de California",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Intuit y OpenAI lanzan NightFalcon para seguridad",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h50",
+      "titular": "Qwen3.8-27B lidera en Hugging Face",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h66",
+      "titular": "Cómo borrar datos en ChatGPT, Claude, Gemini y Copilot",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h49",
+      "titular": "Black Forest Labs lanza FLUX 3.1 Image",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h51",
+      "titular": "UE y ocho firmas impulsan IA industrial",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "NVIDIA habla de agentes de IA en salud",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "OpenAI enfrenta denuncia por impacto climático",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Instrucciones a mitad de conversación en Gemini API",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "MedGemma 2, modelo abierto para salud",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h71",
+      "titular": "Muse Charm, el gadget de Meta para IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h73",
+      "titular": "NVIDIA lanza RTX Spark y DGX Spark offline",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h74",
+      "titular": "Gemini Tasks gratuito en 190 países",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Commitment tuning para modelos de razonamiento",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Pillsbury explora IA para reutilizar conocimiento legal",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h70",
+      "titular": "Musk predice fin del dinero en 10 años",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h72",
+      "titular": "Bill Gates pide reglas para regular IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Ash, modelo de IA física para edge",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Qwen 4 llega a dispositivos",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "Jensen Huang intensifica polémica en Capitol Hill",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h75",
+      "titular": "OpenAI no alcanza los 70.000 millones esperados",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Google AI publica un resumen de novedades de noviembre",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Molmo 3: modelo vision‑lenguaje 3D abierto",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Google AI sugiere tendencias festivas de Gemini",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "Mujer envía gato en paquete de Amazon",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h80",
+      "titular": "Newsletter de sponsors de Simon Willison noviembre",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    }
+  ]
+}

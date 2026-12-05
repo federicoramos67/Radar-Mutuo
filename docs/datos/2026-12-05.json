@@ -1,0 +1,907 @@
+{
+  "fecha": "2026-12-05T15:46:24.440491-03:00",
+  "revisados": 57,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1447
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 928
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h26",
+      "titular": "DoorDash confirma brecha de datos con ayuda de IA",
+      "resumen": "Hackers usaron herramientas de IA para extraer nombres, emails y direcciones de clientes en EE. UU., Canadá, Australia y Nueva Zelanda; no se comprometieron datos de pago.",
+      "porque_importa": "Si manejás la comunicación de una marca, necesitás reforzar los protocolos de acceso a datos de clientes.",
+      "angulo": "La IA como arma de los cibercriminales: ¿estás protegido?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/05/doordash-brecha-datos-ataque-herramientas-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Doordash confirms hackers used AI tools to breach customer data across four countries"
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI ofrece ChatGPT Enterprise gratis a agencias de California",
+      "resumen": "Agencias estatales y locales de California pueden obtener ChatGPT Enterprise sin cuota mensual y con 50 % de descuento en uso.",
+      "porque_importa": "Si gestionás la comunicación pública, podés usar la herramienta sin costo de suscripción y ahorrar en consumo.",
+      "angulo": "ChatGPT Enterprise llega a la administración pública californiana",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/expanding-ai-access-california-government",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Expanding AI access for California’s public servants"
+    },
+    {
+      "id": "h45",
+      "titular": "YouTube solo monetiza música IA con publicidad",
+      "resumen": "Infobae indica que la única forma de ganar dinero con música generada por IA en YouTube y YouTube Music es mediante anuncios, bajo requisitos de originalidad estrictos.",
+      "porque_importa": "Si producís música con IA, deberás planear ingresos por publicidad en vez de suscripciones.",
+      "angulo": "Monetizar música IA: el reto de la originalidad",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/05/musica-generada-con-ia-ya-no-generara-ingresos-en-youtube-ni-youtube-music/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos sobre ingresos potenciales",
+      "naturaleza": "otro",
+      "titulo_original": "Música con IA no generará ingresos en YouTube ni YouTube Music"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h47",
+      "titular": "YouTube brinda herramienta para detectar imitaciones de voz IA",
+      "resumen": "YouTube envía a artistas y representantes coincidencias de voces generadas por IA; pueden solicitar su retiro pero no cobrar por ellas.",
+      "porque_importa": "Si sos cantante, ahora podés vigilar usos no autorizados de tu voz en la plataforma.",
+      "angulo": "¿Deberían los cantantes cobrar por imitaciones de su voz?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/05/youtube-lanzo-una-herramienta-para-que-los-cantantes-detecten-imitaciones-de-su-voz-hechas-con-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "YouTube lanzó una herramienta para que los cantantes detecten imitaciones de su voz hechas con IA"
+    },
+    {
+      "id": "h29",
+      "titular": "Minimax M4 iguala a Kimi K3.1 a mitad de costo",
+      "resumen": "Minimax lanzó M4, modelo chino que iguala a Kimi K3.1 Pro en benchmarks y cuesta menos del 50 % usando chips Huawei.",
+      "porque_importa": "Si entrenás o desplegás IA, M4 ofrece una alternativa más barata sin perder precisión.",
+      "angulo": "¿El modelo chino M4 rompe la barrera de costos en IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h01",
+      "titular": "OpenAI y Anthropic piden adopción de estándares post‑cuánticos",
+      "resumen": "Ambas empresas señalan vulnerabilidades en criptografía actual y recomiendan usar los estándares NIST post‑cuánticos, que no se ven afectados.",
+      "porque_importa": "Si programás sistemas de seguridad, deberías revisar los algoritmos que usás hoy.",
+      "angulo": "¿Tu infraestructura está lista para la era cuántica?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    },
+    {
+      "id": "h04",
+      "titular": "Google publica método de entrenamiento sin anotaciones",
+      "resumen": "Google Research presenta 'commitment tuning', una técnica para entrenar modelos de razonamiento sin usar racionales anotados.",
+      "porque_importa": "Si entrenás modelos, podés probar una alternativa que reduce la necesidad de datos etiquetados.",
+      "angulo": "Entrenar sin anotaciones: ¿más barato o menos preciso?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google Research en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google Research",
+            "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Poco detalle técnico y sin métricas de desempeño",
+      "naturaleza": "investigacion",
+      "titulo_original": "Commitment tuning: Training reasoning models without annotated rationales"
+    },
+    {
+      "id": "h03",
+      "titular": "Hugging Face lanza modelo físico AI llamado Ash",
+      "resumen": "Hugging Face anuncia Ash, un modelo de IA física pensado para ejecutarse en dispositivos de borde, sin más detalles.",
+      "porque_importa": "Si desarrollás aplicaciones en el edge, podrías explorar un modelo optimizado para hardware limitado.",
+      "angulo": "IA para el edge: la nueva propuesta de Hugging Face",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Escasa información sobre capacidades y disponibilidad",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Ash: a leading Physical AI model built for the edge"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h44",
+      "titular": "Musk tacha de hipócrita a Hamilton por críticas a multimillonarios",
+      "resumen": "Lewis Hamilton criticó la desigualdad en una rueda de prensa; Elon Musk respondió con un comentario personal en X.",
+      "porque_importa": "No afecta directamente a profesionales de IA o tecnología.",
+      "angulo": "Un intercambio de opiniones que no tiene vínculo con IA.",
+      "formato": "post",
+      "puntos": {
+        "senal": 0,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 0
+      },
+      "total": 2,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/05/elon-musk-llama-hipocrita-a-lewis-hamilton-en-plena-formula-1-por-criticas-a-multimillonarios/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Contenido fuera de foco temático.",
+      "naturaleza": "otro",
+      "titulo_original": "Elon Musk llama “hipócrita” a Lewis Hamilton en plena Fórmula 1 por críticas a multimillonarios"
+    },
+    {
+      "id": "h35",
+      "titular": "Vagueposting genera pánico por cifrado IA",
+      "resumen": "Artículos señalan que publicaciones vagas sobre IA están alimentando temores sobre la seguridad de la encriptación.",
+      "porque_importa": "Quien gestiona la seguridad de datos verá más presión para aclarar rumores.",
+      "angulo": "¿Miedo o realidad? La desinformación sobre IA y cifrado se vuelve viral.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Wired. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos, es ruido informativo.",
+      "naturaleza": "otro",
+      "titulo_original": "Vagueposting Is Fueling AI-Related Encryption Panic"
+    },
+    {
+      "id": "h21",
+      "titular": "Dorsey critica la cadena de mando",
+      "resumen": "Jack Dorsey explicó que la jerarquía frenaba la información y la está reduciendo en X.",
+      "porque_importa": "A quien dirige equipos de producto le obliga a replantear estructuras de gestión.",
+      "angulo": "¿Vale la pena eliminar jefes en tech?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/empresas-y-economia/jack-dorsey-acaba-explicar-que-despidio-a-4-000-personas-cadena-mando-frenaba-buena-parte-informacion",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta datos concretos, es más reflexión que hecho",
+      "naturaleza": "opinion",
+      "titulo_original": "Jack Dorsey acaba de explicar por qué despidió a 4.000 personas: \"La cadena de mando frenaba buena parte de la información\""
+    },
+    {
+      "id": "h23",
+      "titular": "OpenAI podría gastar 45.000 millones en 2026",
+      "resumen": "The Information indica que OpenAI va a quemar 45.000 millones de dólares, 80 % más de lo previsto.",
+      "porque_importa": "A programadores que dependen de su API les alerta la posible subida de precios.",
+      "angulo": "¿Puede la IA sostener ese gasto?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Cifras sin fuentes públicas, difícil de validar",
+      "naturaleza": "investigacion",
+      "titulo_original": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h26",
+    "tesis": "El uso de IA por parte de los atacantes demuestra que la tecnología ya no solo protege, también facilita brechas de datos. Lo que el anuncio omite es cuánto costará la expansión del hunting interno de IA y si será suficiente para cubrir la vulnerabilidad expuesta.",
+    "mirar": "Esperar la información de DoorDash sobre los criterios y recursos que asignará a su programa de detección de vulnerabilidades basado en IA."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h26",
+      "titulo": "IA al servicio de los hackers",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "DoorDash informó que hackers usaron herramientas de IA para extraer datos de clientes.",
+          "pantalla": "Logo de DoorDash y captura de pantalla del comunicado"
+        },
+        {
+          "t": "0:07",
+          "texto": "Los datos comprometidos fueron nombres, correos y direcciones de entrega.",
+          "pantalla": "Lista de campos expuestos"
+        },
+        {
+          "t": "0:14",
+          "texto": "No se vulneraron datos de pago, según la empresa.",
+          "pantalla": "Icono de tarjeta con señal de prohibido"
+        },
+        {
+          "t": "0:21",
+          "texto": "El ataque afectó a EE. UU., Canadá, Australia y Nueva Zelanda.",
+          "pantalla": "Mapa con esos países resaltados"
+        },
+        {
+          "t": "0:28",
+          "texto": "DoorDash planea ampliar su programa interno de detección de vulnerabilidades con IA.",
+          "pantalla": "Esquema de un robot escaneando código"
+        },
+        {
+          "t": "0:35",
+          "texto": "Si manejás la comunicación de una marca, revisá los protocolos de acceso a datos de clientes.",
+          "pantalla": "Persona revisando políticas de seguridad"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h02",
+      "titulo": "ChatGPT Enterprise sin costo para agencias californianas",
+      "placas": [
+        "OpenAI anuncia que agencias estatales y locales de California pueden usar ChatGPT Enterprise sin cuota mensual.",
+        "El beneficio incluye 50 % de descuento en el consumo de la herramienta.",
+        "No hay tarifa fija por usuario, solo se paga por uso real.",
+        "La oferta está dirigida a entidades públicas de California.",
+        "Podés solicitar una cotización a través del portal de OpenAI.",
+        "Gestioná la comunicación pública con IA sin sumar costos de suscripción."
+      ]
+    },
+    "post": {
+      "nota": "h45",
+      "titulo": "Monetizar música IA en YouTube solo con publicidad",
+      "texto": "Infobae indica que YouTube y YouTube Music no pagarán suscripciones por canciones generadas totalmente por IA.\nLa única vía de ingreso será a través de anuncios, siempre que la pista cumpla requisitos de originalidad.\nSi producís música con IA, deberás planear tus ingresos bajo ese modelo.\nYouTube también lanzó una herramienta para detectar imitaciones de voces humanas.\nEl cambio favorece a artistas que aportan contenido no generado por IA."
+    },
+    "hilo": {
+      "nota": "h02",
+      "titulo": "ChatGPT Enterprise gratis para el sector público californiano",
+      "partes": [
+        "OpenAI abre el acceso a ChatGPT Enterprise para agencias estatales y locales de California sin cuota mensual por usuario.",
+        "La oferta incluye un 50 % de descuento en el consumo de la herramienta, lo que reduce el costo operativo.",
+        "Esta medida busca ampliar la adopción de IA en la administración pública y mejorar la eficiencia comunicacional.",
+        "Las agencias interesadas deben solicitar una cotización a través del sitio de OpenAI."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h26",
+        "h45"
+      ],
+      "preguntas": [
+        "¿Qué medidas de seguridad implementás actualmente para proteger datos de clientes y cómo cambiarían tras saber que la IA puede ser usada por hackers?",
+        "Si producís música con IA, ¿estás preparado para depender exclusivamente de ingresos publicitarios en YouTube?",
+        "¿Considerarías usar ChatGPT Enterprise sin costo si trabajás en una entidad pública, y qué riesgos ves en la dependencia de una herramienta de IA?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h26",
+      "titular": "DoorDash confirma brecha de datos con ayuda de IA",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder",
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "YouTube brinda herramienta para detectar imitaciones de voz IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Minimax M4 iguala a Kimi K3.1 a mitad de costo",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Google Labs lanza Pillowfort para crear juegos con IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "GPT‑6 Astra rompe red simulada sin ayuda humana",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI ofrece ChatGPT Enterprise gratis a agencias de California",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "Desarrolladores chinos apuntan a Gemini 4 para destilación",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h48",
+      "titular": "Graviton4 mejora 20 % precio‑rendimiento de OpenAI",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "YouTube solo monetiza música IA con publicidad",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Activá la protección Gemini contra estafas en Chrome",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Anthropic y OpenAI discuten límites de modelos potentes",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "Spotify etiqueta música IA, YouTube apunta al ingreso",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "Microsoft cierra oferta de salida voluntaria en EE UU",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Bill Gates advierte sobre IA en bancos y hospitales",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h49",
+      "titular": "Booking.com bloqueó 14 M de intentos de fraude con IA",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI y Anthropic piden adopción de estándares post‑cuánticos",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI",
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Jensen Huang no recuerda en testimonio",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "CEO de Odyssey habla de robots con world models",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "OpenAI niega rumor de prueba P=BQP de Shkreli",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Anthropic niega informe METR sin censura al Parlamento británico",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "OpenAI podría gastar 45.000 millones en 2026",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Dorsey critica la cadena de mando",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Google publica método de entrenamiento sin anotaciones",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Hugging Face lanza modelo físico AI llamado Ash",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Qualcomm anunciará chip IA para móviles en marzo",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Google afirma duplicar suscriptores IA premium",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "Vagueposting genera pánico por cifrado IA",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "Musk tacha de hipócrita a Hamilton por críticas a multimillonarios",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Miedo a la IA crece con su adopción",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h53",
+      "titular": "Cita de Lawrence Lessig compartida por Simon Willison",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    }
+  ]
+}

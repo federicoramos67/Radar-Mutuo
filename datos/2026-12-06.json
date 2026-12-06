@@ -1,0 +1,851 @@
+{
+  "fecha": "2026-12-06T15:42:53.006002-03:00",
+  "revisados": 51,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1447
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 928
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h31",
+      "titular": "YouTube deja de pagar suscripciones a música 100 % IA",
+      "resumen": "YouTube excluye del reparto de suscripciones las canciones creadas íntegramente con IA, aunque sigue permitiendo su publicación.",
+      "porque_importa": "Un creador de música IA ya no recibirá ingresos por suscripciones y tendrá que buscar otras vías de monetización.",
+      "angulo": "Monetizar música generada por IA se vuelve más complicado en YouTube.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 3 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/06/youtube-musica-ia-excluida-pagos-suscripciones/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "YouTube deja de pagar con las suscripciones la música hecha íntegramente con IA, pero no la saca de la plataforma"
+    },
+    {
+      "id": "h15",
+      "titular": "OpenAI y Anthropic piden estándares post‑cuánticos",
+      "resumen": "Ambas compañías señalaron vulnerabilidades en criptografía actual y apoyaron la adopción rápida de los estándares post‑cuánticos de NIST.",
+      "porque_importa": "Un ingeniero de seguridad tendrá que actualizar sus protocolos antes de que los estándares entren en vigor.",
+      "angulo": "¿Ya estás preparando tus sistemas para la era post‑cuántica?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 4 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Hacker News",
+            "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+            "tipo": "comunidad"
+          },
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    },
+    {
+      "id": "h02",
+      "titular": "CEO de Pangram advierte sobre su detector de IA",
+      "resumen": "Max Spero, CEO de Pangram, dijo que su herramienta de detección de IA no es infalible y no debe tratarse como tal.",
+      "porque_importa": "Un editor de contenido deberá combinar la herramienta con revisión humana para evitar falsos positivos.",
+      "angulo": "Confiar ciegamente en detectores de IA puede generar errores.",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Baja novedad y poco impacto práctico",
+      "naturaleza": "opinion",
+      "titulo_original": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h20",
+      "titular": "Stanford conecta modelos de lenguaje sin re‑entrenar",
+      "resumen": "Doce LLM de ocho familias comparten señales internas mediante una transformación matemática, recuperando hechos almacenados.",
+      "porque_importa": "Quien investiga IA podrá combinar capacidades de varios modelos sin costoso re‑entrenamiento.",
+      "angulo": "Un puente entre inteligencias artificiales",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 2,
+        "conversacion": 4,
+        "antihype": 5
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "AI models may be building Plato's vision of one shared factual world"
+    },
+    {
+      "id": "h42",
+      "titular": "Claude Ship revisa y aprueba código con IA",
+      "resumen": "Claude Ship analiza cambios, detecta fallos y sugiere incorporaciones según configuraciones del equipo.",
+      "porque_importa": "Si programás, la herramienta te ahorra revisiones manuales de pull‑requests.",
+      "angulo": "IA que firma tu código",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/06/anthropic-lanza-claude-ship-para-revisar-corregir-y-aprobar-codigo-con-agentes-de-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Anthropic lanza Claude Ship para revisar, corregir y aprobar código con agentes de IA"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h39",
+      "titular": "Inversor de Anthropic advierte sobre riesgo existencial de la IA",
+      "resumen": "Un accionista de Anthropic dijo que la IA podría llevar a la extinción si no se regula, y que los gobiernos no perciben la amenaza.",
+      "porque_importa": "Quien gestiona riesgos en una empresa necesita considerar esa alerta para sus planes de IA.",
+      "angulo": "¿Los gobiernos están preparados para la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/america/mundo/2026/12/06/un-inversor-de-anthropic-advirtio-que-la-ia-puede-llevar-a-la-extincion-si-no-se-controla-ningun-gobierno-se-da-cuenta-de-lo-que-viene/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos verificables, solo alerta",
+      "naturaleza": "opinion",
+      "titulo_original": "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”"
+    },
+    {
+      "id": "h32",
+      "titular": "Números falsos de atención al cliente aparecen en búsquedas IA",
+      "resumen": "WWWhat's new explica que estafadores insertan números falsos en resultados de búsqueda y resúmenes generados por IA, y brinda consejos para verificarlos.",
+      "porque_importa": "Quien gestiona la atención al cliente debe vigilar la presencia de números falsos en la web.",
+      "angulo": "Detectá y evitá números de contacto falsos generados por IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/06/falso-telefono-atencion-cliente-buscador-ia-estafa/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Enfoque informativo sin datos cuantitativos.",
+      "naturaleza": "otro",
+      "titulo_original": "El teléfono de atención al cliente que buscas en Google puede ser de un estafador: cómo llega ahí y cómo encontrar el auténtico"
+    },
+    {
+      "id": "h16",
+      "titular": "No confíes ciegamente en predicciones de IA",
+      "resumen": "El artículo advierte que predicciones de IA, como la de Geoffrey Hinton sobre radiología, pueden ser engañosas.",
+      "porque_importa": "Un analista de datos deberá validar resultados antes de tomarlos como definitivos.",
+      "angulo": "Las predicciones de IA no siempre se cumplen.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Opinion sin datos concretos",
+      "naturaleza": "opinion",
+      "titulo_original": "Why you shouldn't blindly trust AI predictions from Silicon Valley"
+    },
+    {
+      "id": "h35",
+      "titular": "Musk tacha de montaje la audiencia a Huang",
+      "resumen": "El CEO de Tesla y SpaceX calificó la comparecencia de Jensen Huang ante el Senado de EE.UU. como un intento de ganar notoriedad.",
+      "porque_importa": "A quien sigue la agenda política de IA, le sirve saber que el debate puede ser escenificado.",
+      "angulo": "¿Política o espectáculo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/06/politicos-buscando-titulares-elon-musk-critico-el-interrogatorio-del-senado-a-jensen-huang-de-nvidia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayormente opinión",
+      "naturaleza": "opinion",
+      "titulo_original": "“Políticos buscando titulares”: Elon Musk criticó el interrogatorio del Senado a Jensen Huang de Nvidia"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h31",
+    "tesis": "YouTube deja de repartir ingresos por suscripciones a música generada al 100 % con IA, lo que obliga a esos creadores a buscar otras fuentes de monetización. El anuncio no aclara si la medida afecta a contenidos ya existentes ni qué criterios exactos usa el algoritmo para identificar la música IA.",
+    "mirar": "Cuándo y cómo YouTube comunicará a los autores afectados los criterios de detección y si ofrecerá alternativas de monetización."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h31",
+      "titulo": "YouTube deja de pagar suscripciones a música 100 % IA",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "YouTube anunció que ya no reparte ingresos por suscripciones a canciones creadas totalmente con IA.",
+          "pantalla": "Logo de YouTube y texto del anuncio"
+        },
+        {
+          "t": "0:08",
+          "texto": "Las pistas siguen en la plataforma, pero no generan pagos a sus creadores.",
+          "pantalla": "Ejemplo de canción IA en la lista de reproducción"
+        },
+        {
+          "t": "0:16",
+          "texto": "Para un creador que usa IA, esto significa buscar otras formas de monetizar.",
+          "pantalla": "Ilustración de un músico frente a una laptop"
+        },
+        {
+          "t": "0:24",
+          "texto": "La medida también incluye detección de voces clonadas, sin prohibirlas.",
+          "pantalla": "Gráfica de detección de voz"
+        },
+        {
+          "t": "0:32",
+          "texto": "Si editás contenido musical, tendrás que revisar cómo recibís ingresos.",
+          "pantalla": "Checklist de opciones de monetización"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h15",
+      "titulo": "Estándares post‑cuánticos: lo que deben saber los ingenieros de seguridad",
+      "placas": [
+        "OpenAI y Anthropic advierten vulnerabilidades en la criptografía actual.",
+        "Señalan que los algoritmos de hoy pueden romperse con futuros ordenadores cuánticos.",
+        "Recomiendan acelerar la adopción de los estándares post‑cuánticos de NIST.",
+        "Para un ingeniero, la tarea es actualizar protocolos antes de que entren en vigor.",
+        "No es una amenaza inmediata, pero la preparación ya es necesaria.",
+        "La migración implica revisar claves, certificados y librerías usadas."
+      ]
+    },
+    "post": {
+      "nota": "h02",
+      "titulo": "Detectores de IA: no son infalibles",
+      "texto": "Max Spero, CEO de Pangram, dice que su herramienta de detección de IA no debe tratarse como perfecta.\n\nEn pruebas internas, la herramienta acertó solo el 65 % cuando el texto combinaba humanos y IA.\n\nPara un editor de contenido, eso implica usar el detector como apoyo, pero siempre validar con revisión humana.\n\nAsí se evitan falsos positivos que podrían frenar publicaciones legítimas."
+    },
+    "hilo": {
+      "nota": "h31",
+      "titulo": "Monetizar música IA en YouTube: qué cambia para los creadores",
+      "partes": [
+        "YouTube dejó de repartir suscripciones a canciones 100 % generadas por IA. La decisión afecta directamente a los ingresos de los creadores que usan solo IA.\n\n",
+        "Las pistas siguen disponibles en la plataforma, pero no generan pagos bajo el modelo de suscripción. No se prohíben, solo se excluyen del reparto.\n\n",
+        "Para un productor musical, la medida obliga a buscar otras vías: ventas directas, licencias, o plataformas que sí paguen por IA.\n\n",
+        "Si trabajás con voces clonadas, YouTube también detecta esas grabaciones, aunque no las elimina. Tenés que estar atento a posibles restricciones futuras.\n\n",
+        "En resumen, el cambio no elimina la exposición, pero sí reduce la rentabilidad directa. La estrategia ahora pasa por diversificar fuentes de ingreso."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h15",
+        "h02"
+      ],
+      "preguntas": [
+        "¿Qué pasos concretos debería dar un equipo de seguridad para migrar a los estándares post‑cuánticos antes de que sean obligatorios?",
+        "¿Cómo afecta la tasa de acierto del 65 % del detector de Pangram a la confianza de los editores en su uso diario?",
+        "¿Qué alternativas de monetización pueden explorar los músicos que dependen exclusivamente de IA tras la decisión de YouTube?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h20",
+      "titular": "Stanford conecta modelos de lenguaje sin re‑entrenar",
+      "total": 16,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "YouTube deja de pagar suscripciones a música 100 % IA",
+      "total": 15,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new",
+        "The Verge",
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Claude Ship revisa y aprueba código con IA",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "OpenAI y Anthropic piden estándares post‑cuánticos",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI",
+        "Xataka",
+        "TechCrunch",
+        "The Decoder",
+        "The Verge",
+        "Hacker News",
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Netflix lanza IA para escalar videos a 4K",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Mini‑internet de $17 entrena agente IA competitivo",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "Hackers usan IA para robar datos de DoorDash",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Modelo de OpenAI apunta a probar conjetura de Poincaré",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "IA recursiva mejora a otra IA en nuevo paper",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Prompt de ChatGPT para organizar amigo invisible",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Clay pospone premio de $1 M por prueba de Riemann",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Google y Samsung lanzan gafas IA por 449 $",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "CEO de Pangram advierte sobre su detector de IA",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "TechCrunch",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "Casi 50 % de juegos de Steam usan IA generativa",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Jan: cliente de IA gratuito y de código abierto",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Números falsos de atención al cliente aparecen en búsquedas IA",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Menos cobertura de noticias aumenta consultas políticas a Claude",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Solo 16% de empresas confía en Gen Z",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Genbeta"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "FortiGuard reporta 48 M intentos de ciberataques",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "El Observador"
+      ]
+    },
+    {
+      "id": "h38",
+      "titular": "El WEF estima que 39% de profesiones cambiarán antes de 2030",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Michael Burry critica compromisos de Oracle en IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Financial Times alerta finanzas de OpenAI",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "Se publican patrones problemáticos en interfaces de LLM",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "Inversor de Anthropic advierte sobre riesgo existencial de la IA",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "El concepto de “segundo cerebro” pierde foco con IA",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "No confíes ciegamente en predicciones de IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "OpenAI y Anthropic frenan sus modelos más potentes",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "Musk tacha de montaje la audiencia a Huang",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "CFO de OpenAI menciona $3 B en publicidad en un día",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Tidal busca refugio contra IA musical",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

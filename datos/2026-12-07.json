@@ -1,0 +1,868 @@
+{
+  "fecha": "2026-12-07T20:48:44.912579-03:00",
+  "revisados": 57,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1447
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 929
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h42",
+      "titular": "Mercado Libre bloquea IA para comprar",
+      "resumen": "Mercado Libre impide que agentes de IA y bots de OpenAI, Anthropic, Perplexity y Amazonbot busquen ofertas y realicen compras en su plataforma.",
+      "porque_importa": "Quien desarrolla bots de compra tendrá que replantear la lógica de automatización para usuarios de Mercado Libre.",
+      "angulo": "La e‑commerce más grande de la región cierra la puerta a los compradores automáticos",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/empresas-y-economia/mercado-libre-bloquea-a-agentes-inteligencia-artificial-que-realizan-compras-usuarios",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Mercado Libre bloquea a los agentes de inteligencia artificial que realizan compras por los usuarios"
+    },
+    {
+      "id": "h55",
+      "titular": "Cohere lanza Transcribe 2 y Nano",
+      "resumen": "Cohere publicó dos modelos open‑weight de reconocimiento de voz, Transcribe 2 y Transcribe 2 Nano, que superan los benchmarks públicos.",
+      "porque_importa": "Si editás audio, podés usar los modelos para generar subtítulos sin depender de servicios externos.",
+      "angulo": "Modelos de voz abiertos que ya batieron los mejores puntajes públicos",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 4
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks"
+    },
+    {
+      "id": "h03",
+      "titular": "NVIDIA abre modelos para investigadores",
+      "resumen": "En NeurIPS, NVIDIA anunció que pondrá a disposición modelos abiertos que los investigadores pueden descargar y adaptar.",
+      "porque_importa": "Los científicos que entrenan modelos podrán usar versiones libres sin licencias propietarias.",
+      "angulo": "Modelos libres de NVIDIA para acelerar la investigación en IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: NVIDIA. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h23",
+      "titular": "Infosys defiende la contratación de juniors frente a IA",
+      "resumen": "Narayana Murthy, fundador de Infosys, asegura que reemplazar a graduados recién egresados por IA sería un error para el negocio.",
+      "porque_importa": "Si enseñás programación, podés argumentar la necesidad de seguir formando talento junior.",
+      "angulo": "El debate sobre IA y empleo junior en tecnología",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "opinion",
+      "titulo_original": "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\""
+    },
+    {
+      "id": "h18",
+      "titular": "Odyssey muestra robots controlados por IA en re:Invent",
+      "resumen": "Oliver Cameron, CEO de Odyssey, presentó en AWS re:Invent modelos de mundo que permiten a IA controlar robots y dispositivos mecánicos.",
+      "porque_importa": "Si programás robótica, podés explorar estos modelos para reducir la necesidad de codificar cada movimiento.",
+      "angulo": "Modelos de mundo: la nueva forma de entrenar robots",
+      "formato": "hilo",
+      "puntos": {
+        "senal": 3,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "How to train your robot, with Odyssey CEO Oliver Cameron"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h01",
+      "titular": "Google y Kaggle lanzan AI Evaluation Intensive",
+      "resumen": "Google AI y Kaggle anunciaron un programa intensivo de evaluación de IA, sin detallar contenidos ni fechas.",
+      "porque_importa": "Quien enseña IA podrá inscribirse en el curso, pero no hay información concreta sobre el temario.",
+      "angulo": "Un nuevo intensivo de Google y Kaggle, pero sin datos claros",
+      "formato": "agenda",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 2
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos sobre el programa",
+      "naturaleza": "evento",
+      "titulo_original": "Join Google and Kaggle’s new AI Evaluation Intensive"
+    },
+    {
+      "id": "h02",
+      "titular": "Hugging Face promociona adapters",
+      "resumen": "Hugging Face publicó un anuncio llamado “Harness Adapters for All, Now!” sin especificar versiones ni fechas.",
+      "porque_importa": "Los desarrolladores que usan transformers no obtienen información útil para aplicar adapters ahora mismo.",
+      "angulo": "Anuncio de adapters sin datos técnicos",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es una pieza de promoción. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/harness-adapters-for-all",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Solo marketing, sin cifras ni detalles",
+      "naturaleza": "promocion",
+      "titulo_original": "Harness Adapters for All, Now!"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h33",
+      "titular": "Emaar usa agentes de IA para entrevistas y auditorías",
+      "resumen": "El fundador de Emaar, Mohamed Ali Alabbar, emplea agentes de IA para entrevistar candidatos y revisar renovaciones de hoteles, y advierte sobre posibles demandas a laboratorios de IA.",
+      "porque_importa": "Si gestionás recursos humanos, podés evaluar si usar IA para pre‑selección de candidatos vale la pena.",
+      "angulo": "IA en reclutamiento: ¿eficiencia o riesgo legal?",
+      "formato": "carrusel",
+      "puntos": {
+        "senal": 1,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos y métricas",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check"
+    },
+    {
+      "id": "h48",
+      "titular": "Riesgo cuántico para el cifrado digital",
+      "resumen": "Gabriel Zurdo, especialista en ciberseguridad, explicó en Infobae cómo la computación cuántica podría romper los algoritmos de cifrado actuales.",
+      "porque_importa": "Quien protege datos en una empresa debe considerar la posible obsolescencia de los esquemas de cifrado actuales.",
+      "angulo": "La amenaza cuántica que podría dejar vulnerables los sistemas de seguridad",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/07/la-amenaza-de-la-computacion-cuantica-por-que-google-apple-microsoft-y-openai-quieren-blindar-internet/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Opinión sin datos empíricos ni propuestas concretas",
+      "naturaleza": "opinion",
+      "titulo_original": "La amenaza de la computación cuántica: por qué Google, Apple, Microsoft y OpenAI quieren blindar Internet"
+    },
+    {
+      "id": "h04",
+      "titular": "Instinct y DoorDash prueban entregas con IA",
+      "resumen": "Instinct y DoorDash anunciaron una prueba para que agentes de IA gestionen pedidos de comida automáticamente.",
+      "porque_importa": "Si gestionás pedidos en una app de delivery, la IA podría reducir el tiempo de asignación.",
+      "angulo": "¿Te imaginas que una IA elija tu burrito?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "poco detalle y sin datos concretos de resultados",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Instinct and DoorDash team up for agent-led deliveries"
+    },
+    {
+      "id": "h41",
+      "titular": "China regula microdramas generados por IA",
+      "resumen": "El gobierno chino estudia limitar los microdramas creados con IA tras su auge en la población.",
+      "porque_importa": "Los creadores de contenido en plataformas chinas podrían ver censura de sus guiones automatizados.",
+      "angulo": "¿Hasta dónde llega la censura de historias IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/legislacion-y-derechos/ia-multiplico-microdramas-china-ahora-gobierno-quiere-decidir-que-historias-pueden-contar",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "falta de datos concretos y foco regional limitado",
+      "naturaleza": "evento",
+      "titulo_original": "La IA multiplicó los microdramas en China y ahora el Gobierno quiere decidir qué historias pueden contar"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h42",
+    "tesis": "Bloquear a los agentes de IA y bots de compra cierra la puerta a la automatización de búsquedas y compras en Mercado Libre, pero no aclara qué alternativas tendrán los desarrolladores ni qué impacto tendrá en los usuarios que ya usan esos bots. La medida muestra la tensión entre la protección de la plataforma y la innovación de herramientas de IA que operan sin supervisión humana.",
+    "mirar": "Seguir si Mercado Libre publica criterios técnicos o legales para permitir nuevos bots, o si aparecen respuestas de los proveedores de IA sobre cómo sortear el bloqueo."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h42",
+      "titulo": "Mercado Libre bloquea IA para comprar",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Mercado Libre anunció que bloquea a los agentes de IA de OpenAI, Anthropic, Perplexity y Amazonbot.",
+          "pantalla": "Logo de Mercado Libre y lista de bots bloqueados"
+        },
+        {
+          "t": "0:07",
+          "texto": "Los bots ya no pueden buscar ofertas ni comprar productos automáticamente.",
+          "pantalla": "Captura de búsqueda sin resultados en la plataforma"
+        },
+        {
+          "t": "0:14",
+          "texto": "La medida afecta a quienes programan bots de compra para usuarios.",
+          "pantalla": "Código de un bot con señal de prohibición"
+        },
+        {
+          "t": "0:21",
+          "texto": "Se busca evitar que la automatización impacte el negocio sin intervención humana.",
+          "pantalla": "Gráfica de ventas vs. compras automatizadas"
+        },
+        {
+          "t": "0:28",
+          "texto": "Si editás contenido de e‑commerce, ahora tenés que diseñar flujos sin IA de compra.",
+          "pantalla": "Editor de video mostrando un checkout manual"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h55",
+      "titulo": "Cohere lanza Transcribe 2 y Nano",
+      "placas": [
+        "Cohere publica dos modelos open‑weight de reconocimiento de voz.",
+        "Transcribe 2 supera los benchmarks públicos de ASR.",
+        "Transcribe 2 Nano es una versión ligera para dispositivos con menos recursos.",
+        "Los modelos son abiertos: podés descargarlos y adaptarlos.",
+        "Ideal para generar subtítulos sin depender de servicios externos.",
+        "Si editás audio, podés integrar estos modelos en tu flujo de trabajo."
+      ]
+    },
+    "post": {
+      "nota": "h03",
+      "titulo": "NVIDIA abre modelos para investigadores",
+      "texto": "NVIDIA anunció en NeurIPS que pondrá a disposición modelos abiertos para la comunidad investigadora.\n\nLos científicos podrán descargar y adaptar los modelos.\n\nEsto brinda la posibilidad de trabajar con versiones libres que pueden modificarse según las necesidades del proyecto.\n\nSi programás IA en un entorno académico, ahora tenés acceso a versiones que podés adaptar a tu investigación."
+    },
+    "hilo": {
+      "nota": "",
+      "titulo": "",
+      "partes": []
+    },
+    "opencast": {
+      "notas": [],
+      "preguntas": [],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 2,
+    "corregidas": 1,
+    "pendientes": [
+      {
+        "donde": "pieza:post",
+        "tipo": "afirmacion",
+        "detalle": "«sin licencias propietarias»: la fuente no menciona que los modelos sean sin licencias propietarias"
+      }
+    ],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h42",
+      "titular": "Mercado Libre bloquea IA para comprar",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México",
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "Infosys defiende la contratación de juniors frente a IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Odyssey muestra robots controlados por IA en re:Invent",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h55",
+      "titular": "Cohere lanza Transcribe 2 y Nano",
+      "total": 13,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder",
+        "TechCrunch",
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "ChatGPT y Google Health ofrecen planes de ejercicio",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "OpenAI, Nvidia y Microsoft impulsan interoperabilidad de agentes IA",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "NVIDIA abre modelos para investigadores",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Fuente Sans AI oculta texto de bots en la web",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "FBI advierte IA en ciberataques a gobiernos",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h52",
+      "titular": "NSA pide control de IA para investigación criptográfica",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h48",
+      "titular": "Riesgo cuántico para el cifrado digital",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Nvidia y reguladores chinos facilitan entrenamiento de LLM",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "EE.UU. culpa a la IA de 21.000 despidos en noviembre",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "China regula microdramas IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Huawei supera 100 M de dispositivos sin Android ni iOS",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Instinct y DoorDash prueban entregas con IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Suno lanza etiqueta para música con IA mínima",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h49",
+      "titular": "Bill Gates advierte riesgos de IA autónoma",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "OpenAI intenta descartar demandas por tiroteo escolar",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Emaar usa agentes de IA para entrevistas y auditorías",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Google y Kaggle lanzan AI Evaluation Intensive",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Hugging Face promociona adapters",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "DeepSeek retiene pesos de sus modelos más potentes",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "China regula microdramas generados por IA",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Problema de comunicación en criptografía IA",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "MIT Technology Review"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "CEO de Anthropic denuncia amenazas de inversor",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Conducir moto beneficia al cerebro como meditar",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h50",
+      "titular": "Computación cuántica y alarma en IA",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Tesla y SpaceX abortan fusión",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "Jesús Redondo, 111 años, sigue trabajando",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka México"
+      ]
+    }
+  ]
+}

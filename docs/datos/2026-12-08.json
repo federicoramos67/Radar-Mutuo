@@ -1,0 +1,1012 @@
+{
+  "fecha": "2026-12-08T18:55:58.766351-03:00",
+  "revisados": 83,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1450
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 930
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h39",
+      "titular": "DOJ vincula a Megaspeed con contrabando de chips Nvidia",
+      "resumen": "El Departamento de Justicia de EE. UU. presentó una acusación que indica que un ejecutivo chino trabajó para Megaspeed desviando chips de IA de Nvidia a China.",
+      "porque_importa": "Los proveedores de hardware deberán reforzar sus controles, lo que afecta a quienes gestionan cadenas de suministro de IA.",
+      "angulo": "El tráfico ilegal de chips de IA llega a los tribunales",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 4
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "DOJ links Megaspeed to alleged Nvidia chip smuggling"
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI muestra cómo usa Codex para responder vulnerabilidades",
+      "resumen": "OpenAI describió su proceso interno con Codex para coordinar respuestas a vulnerabilidades, evaluar riesgos y probar defensas antes de lanzar parches.",
+      "porque_importa": "Un responsable de seguridad podrá replicar parte del flujo de trabajo para anticipar fallas en sus propios productos.",
+      "angulo": "Usar IA para adelantarse a los bugs antes de que salgan al mercado",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/vulnerability-response-with-ai",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Scaling a coordinated response to critical vulnerabilities"
+    },
+    {
+      "id": "h42",
+      "titular": "Google lanza Nano Banana 3 para crear y editar imágenes en Search",
+      "resumen": "Google AI anunció Nano Banana 3, su modelo de imágenes más avanzado, integrado en Search para generar y editar fotos al instante.",
+      "porque_importa": "Le permite a quien diseña contenido visual crear imágenes sin salir de la herramienta de búsqueda.",
+      "angulo": "Crear imágenes al vuelo desde la barra de búsqueda",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 3 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "Google DeepMind",
+            "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Create and edit images in Search with Nano Banana 3, our best image model yet."
+    },
+    {
+      "id": "h56",
+      "titular": "Anthropic prohíbe usar Claude en criptografía y teoría de números",
+      "resumen": "Anthropic impuso una restricción a Claude tras detectar que el modelo podía descubrir vulnerabilidades en cifrados y bloquear investigaciones de teoría de números.",
+      "porque_importa": "Un investigador de seguridad ya no podrá usar Claude para probar algoritmos de cifrado rápidamente.",
+      "angulo": "Cuando la IA se vuelve demasiado buena para la seguridad",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 3 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos escasos y sin cifras concretas",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+    },
+    {
+      "id": "h11",
+      "titular": "NVIDIA abre modelos para investigadores en NeurIPS",
+      "resumen": "NVIDIA presentó modelos abiertos en NeurIPS para que investigadores los adapten a sus problemas.",
+      "porque_importa": "Un investigador podrá descargar y modificar un modelo sin licencias restrictivas.",
+      "angulo": "Modelos abiertos: más libertad académica",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: NVIDIA. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h48",
+      "titular": "Niantic muestra Vega, modelo 3D impulsado por IA",
+      "resumen": "Niantic Spatial presentó Vega, un modelo que convierte fotos y sensores en mapas 3D precisos y rápidos, según MIT Technology Review.",
+      "porque_importa": "Desarrolladores de AR podrán crear entornos virtuales con menos tiempo de captura y procesamiento.",
+      "angulo": "Mapas 3D en minutos, no horas, gracias a la IA de Niantic.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó MIT Technology Review. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "MIT Technology Review",
+            "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "The creator of Pokémon Go has built an AI model that mirrors the real world"
+    },
+    {
+      "id": "h72",
+      "titular": "OpenAI muestra herramienta de ayuda tras sismo en Colombia",
+      "resumen": "Angélica Viña‑Albarracín creó ColombiaAyuda con ChatGPT y Codex en 48 horas para centralizar datos de necesidades y organizaciones tras el terremoto de 7,4.",
+      "porque_importa": "Quien coordina ayuda humanitaria gana una plataforma lista para usar en emergencias.",
+      "angulo": "Una solución de IA lista en dos días para gestionar crisis reales",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/08/openai-pone-como-ejemplo-a-colombia-y-el-buen-uso-de-la-ia-tras-el-terremoto-de-74/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "OpenAI pone como ejemplo a Colombia y el buen uso de la IA tras el terremoto de 7.4"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h03",
+      "titular": "Millennium accede a ChatGPT y Codex",
+      "resumen": "Millennium firmó un acuerdo multianual para usar ChatGPT y Codex, con ingenieros de OpenAI apoyando al equipo.",
+      "porque_importa": "Un analista financiero podrá usar Codex para automatizar scripts, aunque no se indica cómo.",
+      "angulo": "Finanzas y IA: un vínculo oficial",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 1,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/millennium-expands-openai-access",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta detalle de uso práctico",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Millennium expands access to OpenAI models and expertise"
+    },
+    {
+      "id": "h10",
+      "titular": "Perplexity lleva IA a PCs con NVIDIA",
+      "resumen": "Perplexity lanzó Perplexity Computer, que usa aceleración NVIDIA y modelos Nemotron en máquinas locales.",
+      "porque_importa": "Un programador podrá entrenar o ejecutar agentes sin depender de la nube.",
+      "angulo": "IA local: menos latencia, más control para desarrolladores",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Datos escasos, sin métricas de rendimiento",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+    },
+    {
+      "id": "h05",
+      "titular": "Google anuncia Ask Advisor en Analytics para planear 2027",
+      "resumen": "Google AI presentó Ask Advisor, una función de Google Analytics que muestra tendencias de 2026 para ayudar a planificar el año siguiente.",
+      "porque_importa": "Un marketero podrá consultar datos de 2026 sin exportar informes, pero la herramienta aún no tiene métricas públicas.",
+      "angulo": "Planificar el próximo año con una vista previa de datos históricos",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos y métricas verificables",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+    },
+    {
+      "id": "h02",
+      "titular": "Perplexity muestra búsquedas con GPT‑6",
+      "resumen": "Perplexity anunció que sus usuarios pueden usar GPT‑6 Astra y Sol para tareas complejas, apoyados por Codex y Daybreak.",
+      "porque_importa": "Un creador de contenido podría delegar redacciones largas a esos modelos, pero no hay pruebas de calidad.",
+      "angulo": "Nuevos modelos GPT‑6 en pruebas públicas",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Sin datos concretos ni disponibilidad",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Perplexity builds and secures AI search with Codex and Daybreak"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h73",
+      "titular": "Bill Gates insta a acelerar seguridad en IA",
+      "resumen": "Gates pide medidas urgentes mientras Microsoft sugiere límites legales y pruebas gubernamentales para IA avanzada.",
+      "porque_importa": "Quien regula proyectos de IA debe considerar esas propuestas, aunque son solo opiniones públicas.",
+      "angulo": "El llamado de Gates genera debate sobre regulación de IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/08/tenemos-que-actuar-ahora-bill-gates-pide-acelerar-las-medidas-de-seguridad-de-la-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos, solo opinión",
+      "naturaleza": "opinion",
+      "titulo_original": "“Tenemos que actuar ahora”: Bill Gates pide acelerar las medidas de seguridad de la IA"
+    },
+    {
+      "id": "h52",
+      "titular": "Microsoft pide ley contra usos peligrosos de IA",
+      "resumen": "Microsoft solicitó que se prohíban por ley los usos de IA considerados de alto riesgo. No se citan datos concretos ni plazos.",
+      "porque_importa": "Afecta a quien regula productos de IA en empresas tecnológicas.",
+      "angulo": "¿Debería el Estado regular la IA antes de que haya una crisis?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco concreto, sin datos verificables.",
+      "naturaleza": "opinion",
+      "titulo_original": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis"
+    },
+    {
+      "id": "h40",
+      "titular": "Microsoft advierte pérdida de control sobre la IA",
+      "resumen": "Brad Smith, presidente de Microsoft, dijo en Washington que la humanidad ha perdido el control de la IA y pidió acción legislativa rápida.",
+      "porque_importa": "A quien asesora a gobiernos le toca considerar nuevas regulaciones para proyectos de IA.",
+      "angulo": "¿Quién decide los límites de la IA cuando ya la controla la industria?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayormente discurso político.",
+      "naturaleza": "opinion",
+      "titulo_original": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it"
+    },
+    {
+      "id": "h74",
+      "titular": "Altman predice vida sin IA en 20‑30 años",
+      "resumen": "El CEO de OpenAI dijo que la gente no creerá lo difícil que era vivir antes de la IA. No se aportan cifras ni ejemplos.",
+      "porque_importa": "No cambia la práctica de programadores ni creativos hoy.",
+      "angulo": "Una visión futurista que suena a marketing personal.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/08/dentro-de-20-o-30-anos-la-gente-no-va-a-creer-lo-mal-que-viviamos-antes-de-la-ia-sam-altman-ceo-de-openai/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Solo opinión sin respaldo factual.",
+      "naturaleza": "opinion",
+      "titulo_original": "“Dentro de 20 o 30 años, la gente no va a creer lo mal que vivíamos antes de la IA”: Sam Altman, CEO de OpenAI"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h39",
+    "tesis": "El caso expone que los controles de la cadena de suministro de hardware de IA son insuficientes para impedir el desvío de chips críticos. Lo que no dice el anuncio es cuánto material se perdió ni qué sanciones enfrentarán los proveedores que no refuercen sus procesos.",
+    "mirar": "Esperar la respuesta oficial de los fabricantes sobre nuevas políticas de auditoría y trazabilidad de componentes."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h42",
+      "titulo": "Google integra Nano Banana 3 en Search",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Google AI anunció Nano Banana 3, su modelo de imágenes más avanzado.",
+          "pantalla": "Logo de Google AI y texto del anuncio"
+        },
+        {
+          "t": "0:07",
+          "texto": "Ahora podés generar y editar fotos directamente desde la barra de búsqueda.",
+          "pantalla": "Captura de la barra de búsqueda con una imagen generada"
+        },
+        {
+          "t": "0:14",
+          "texto": "El modelo permite crear estilos personalizados sin abrir Photoshop o Canva.",
+          "pantalla": "Ejemplo de estilo personalizado aplicado a una foto"
+        },
+        {
+          "t": "0:22",
+          "texto": "Diseñadores de contenido visual pueden producir imágenes al instante mientras trabajan.",
+          "pantalla": "Diseñador trabajando en una laptop con Search abierto"
+        },
+        {
+          "t": "0:30",
+          "texto": "Google lo presentó hoy en el blog de Google AI y en The Verge.",
+          "pantalla": "Captura del artículo de The Verge con el título del modelo"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h56",
+      "titulo": "Claude ya no sirve para cripto ni teoría de números",
+      "placas": [
+        "Anthropic anunció que Claude está prohibido para criptografía y teoría de números.",
+        "El cambio responde a hallazgos de vulnerabilidades en cifrados ampliamente usados.",
+        "Los filtros del modelo ahora bloquean consultas sobre cripto‑análisis.",
+        "Un investigador de seguridad ya no podrá usar Claude para probar algoritmos rápidamente.",
+        "Anthropic advierte que la restricción también afecta investigaciones de teoría de números.",
+        "La medida muestra cómo la IA puede superar a la propia seguridad."
+      ]
+    },
+    "post": {
+      "nota": "h01",
+      "titulo": "OpenAI usa Codex para anticipar vulnerabilidades",
+      "texto": "OpenAI publicó un artículo donde explica cómo emplea Codex en su flujo interno.\n\nEl equipo coordina respuestas a vulnerabilidades, evalúa riesgos y prueba defensas antes de lanzar parches.\n\nUn responsable de seguridad puede replicar parte de ese proceso para anticipar fallas en sus propios productos.\n\nEl equipo busca acelerar la respuesta a vulnerabilidades."
+    },
+    "hilo": {
+      "nota": "h39",
+      "titulo": "Caso DOJ contra Megaspeed y el contrabando de chips Nvidia",
+      "partes": [
+        "El Departamento de Justicia de EE. UU. presentó una acusación contra Megaspeed.\nSegún The Verge, un ejecutivo chino trabajó para la empresa desviando chips de IA de Nvidia a China.",
+        "La denuncia se basa en un acta desellada hoy, que amplía un caso previo contra otros individuos, incluido el cofundador de Super Micro.\nEl documento menciona violaciones al Export Control Reform Act y conspiración para contrabandear bienes."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h11",
+        "h42"
+      ],
+      "preguntas": [
+        "¿Cómo afecta que NVIDIA abra sus modelos a la investigación académica en términos de competitividad industrial?",
+        "¿Qué limitaciones prácticas encuentran los usuarios al crear imágenes en Search con Nano Banana 3?",
+        "¿De qué forma la disponibilidad de modelos abiertos podría cambiar la forma de enseñar IA en universidades uruguayas?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 1,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h48",
+      "titular": "Niantic muestra Vega, modelo 3D impulsado por IA",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "MIT Technology Review"
+      ]
+    },
+    {
+      "id": "h72",
+      "titular": "OpenAI muestra herramienta de ayuda tras sismo en Colombia",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h80",
+      "titular": "Anthropic prohíbe usar Claude para romper criptografía",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h69",
+      "titular": "Meta lanza Muse, agente IA, en la UE",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h75",
+      "titular": "Anthropic paga 8,6 M € por uso no autorizado de textos",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h51",
+      "titular": "Meta lanza Muse, agente IA gratuito en España",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "DOJ vincula a Megaspeed con contrabando de chips Nvidia",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Verge",
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI muestra cómo usa Codex para responder vulnerabilidades",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Concept levanta US$18 M para entrenar agentes IA colaborativos",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Quiver lanza lector de noticias con IA on‑device",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Canva amplía Cora a toda la plataforma",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Google lanza Nano Banana 3 para crear y editar imágenes en Search",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI",
+        "Google DeepMind",
+        "The Verge",
+        "The Decoder",
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h56",
+      "titular": "Anthropic prohíbe usar Claude en criptografía y teoría de números",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder",
+        "The Verge",
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "NVIDIA abre modelos para investigadores en NeurIPS",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Hugging Face publica SPECTER3 para búsqueda científica",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h52",
+      "titular": "Microsoft pide ley contra usos peligrosos de IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Microsoft advierte pérdida de control sobre la IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Canva presenta a Cora, asistente de IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Ear Note: auriculares que graban reuniones con IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Millennium accede a ChatGPT y Codex",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Perplexity lleva IA a PCs con NVIDIA",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h73",
+      "titular": "Bill Gates insta a acelerar seguridad en IA",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h74",
+      "titular": "Altman predice vida sin IA en 20‑30 años",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "Microsoft dice que IA habla en lenguaje incomprensible",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Google anuncia Ask Advisor en Analytics para planear 2027",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Perplexity muestra búsquedas con GPT‑6",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h67",
+      "titular": "Atleta de 97 años habla de su rutina diaria",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Nvidia entra al S&P 500 sustituyendo a Enron",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "SSH post‑cuántico en Hugging Face",
+      "total": 0,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Google y Kaggle lanzan AI Evaluation Intensive",
+      "total": 0,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Google AI"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+{
+  "fecha": "2026-12-09T21:52:39.395092-03:00",
+  "revisados": 105,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1453
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 932
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h01",
+      "titular": "OpenAI y Moonshot añaden alertas contra violencia en ChatGPT",
+      "resumen": "OpenAI y Moonshot incorporan advertencias en el chat y pausas temporales de cuentas para reducir daños por violencia.",
+      "porque_importa": "Quien modera conversaciones en una comunidad online podrá usar esas alertas para actuar antes de que escale.",
+      "angulo": "¿Son suficientes los avisos en tiempo real para frenar el abuso?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria (OpenAI) con cobertura independiente.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h100",
+      "titular": "Nuevo plugin permite LLM locales en Datasette",
+      "resumen": "datasette‑llama‑server usa llama.cpp para servir modelos como Qwen dentro de Datasette y crear apps personalizadas.",
+      "porque_importa": "Quien desarrolla apps de datos podrá integrar IA sin depender de la nube.",
+      "angulo": "LLM en tu propio servidor de datos",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 5
+      },
+      "total": 17,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Simon Willison, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
+    },
+    {
+      "id": "h78",
+      "titular": "Galaxy AI traduce llamadas en tiempo real",
+      "resumen": "Xataka México describió la función Traducción simultánea de Galaxy AI, que entiende conversaciones telefónicas en otros idiomas sin apps externas.",
+      "porque_importa": "Quien atiende clientes internacionales por teléfono podrá comunicarse sin barreras lingüísticas.",
+      "angulo": "Llamadas multilingües sin traductores externos",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-tiene-funcion-para-entender-llamadas-otros-idiomas-recurrir-a-traductores-externos",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Samsung tiene una función para entender llamadas en otros idiomas sin recurrir a traductores externos"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h02",
+      "titular": "Mazda y OpenAI prueban agentes IA en diseño automotriz",
+      "resumen": "Mazda colabora con OpenAI para usar agentes que simulan pruebas de choques y optimizan aerodinámica mediante IA.",
+      "porque_importa": "Un diseñador de automóviles podrá validar conceptos rápidamente con simulaciones IA.",
+      "angulo": "¿Los agentes IA reemplazarán a los ingenieros en la fase de prototipo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How Mazda and OpenAI are rethinking automotive design with Astra"
+    },
+    {
+      "id": "h03",
+      "titular": "Estudio estima consumo de IA",
+      "resumen": "OpenAI publica cifras de energía, agua y emisiones para consultas a ChatGPT y Codex.",
+      "porque_importa": "Un desarrollador que despliega modelos verá cuánto cuesta operar sus servicios.",
+      "angulo": "¿Cuánto paga tu infraestructura en recursos ocultos?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "How much water and electricity does AI use?"
+    },
+    {
+      "id": "h04",
+      "titular": "OpenAI usa Codex para vulnerabilidades críticas",
+      "resumen": "OpenAI describe cómo coordina respuesta a vulnerabilidades usando Codex antes de lanzar parches.",
+      "porque_importa": "Un responsable de seguridad podrá anticipar riesgos usando IA para pruebas internas.",
+      "angulo": "IA como primera línea contra bugs",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/vulnerability-response-with-ai",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Scaling a coordinated response to critical vulnerabilities"
+    },
+    {
+      "id": "h13",
+      "titular": "Perplexity lleva su IA a PCs con NVIDIA",
+      "resumen": "Perplexity Computer usa aceleración NVIDIA y modelos Nemotron para ejecutar agentes localmente.",
+      "porque_importa": "Quien programa asistentes IA podrá probarlos sin depender de la nube.",
+      "angulo": "IA de escritorio con potencia NVIDIA",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h05",
+      "titular": "Google abre prueba de plan AI Ultra para agentes de código",
+      "resumen": "Google AI anuncia una prueba del plan AI Ultra dirigida a agentes de programación, sin detallar condiciones.",
+      "porque_importa": "Un programador que use agentes de código podrá probar funciones avanzadas sin costo inicial.",
+      "angulo": "¿Vale la pena probar una oferta sin datos claros?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos y detalle del plan",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Try your Google AI Ultra plan in eligible coding agents"
+    },
+    {
+      "id": "h11",
+      "titular": "Nuevo benchmark de memoria para agentes",
+      "resumen": "Hugging Face lanza recall‑eval para medir capacidad de recuerdo de agentes.",
+      "porque_importa": "Quien entrena chatbots podrá comparar su rendimiento con una métrica pública.",
+      "angulo": "¿Tu agente realmente recuerda lo que le pedís?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/recall-eval",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta datos concretos de resultados",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+    },
+    {
+      "id": "h74",
+      "titular": "IA lidera ranking de apps en iPhone 2026",
+      "resumen": "Según un artículo, ChatGPT y Gemini superaron a WhatsApp y TikTok en descargas en la App Store de 2026.",
+      "porque_importa": "Quien desarrolla apps móviles verá mayor competencia de asistentes de IA en visibilidad.",
+      "angulo": "¿Las IA están desplazando a las apps tradicionales?",
+      "formato": "post",
+      "puntos": {
+        "senal": 0,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 3,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Hipertextual. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin cifras ni fuente verificable, solo afirmación genérica.",
+      "naturaleza": "otro",
+      "titulo_original": "ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone"
+    },
+    {
+      "id": "h81",
+      "titular": "Desarrolladores de IA buscan PCs gamer",
+      "resumen": "Se indica que la potencia de PCs gamer atrae a equipos que entrenan modelos de IA, sin datos concretos.",
+      "porque_importa": "Quien compra hardware para IA puede considerar equipos gamer como alternativa de alto rendimiento.",
+      "angulo": "¿Son las PCs gamer la nueva estación de trabajo para IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/ordenadores/pc-gamer-viven-renacimiento-no-videojuegos-ahora-desarrolladores-ia-quieren-comprarlas",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos verificables y tono especulativo",
+      "naturaleza": "opinion",
+      "titulo_original": "Las PC gamer viven un renacimiento, pero no por los videojuegos: ahora los desarrolladores de IA quieren comprarlas"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h01",
+    "tesis": "Las nuevas alertas y pausas temporales introducidas en ChatGPT añaden una capa de intervención antes de que una conversación se vuelva violenta, pero el anuncio no revela cómo se medirán su efectividad ni qué margen de error tendrán. Esa ausencia genera incertidumbre sobre el balance entre prevención y posibles interrupciones indebidas para usuarios que no representan riesgo.",
+    "mirar": "En los próximos días convendrá buscar datos de OpenAI sobre la tasa de falsos positivos y los criterios exactos que activan las pausas de cuenta."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h01",
+      "titulo": "Alertas contra violencia en ChatGPT",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "OpenAI y Moonshot añaden advertencias dentro del chat de ChatGPT.",
+          "pantalla": "Pantalla del chat con mensaje de alerta emergente"
+        },
+        {
+          "t": "0:08",
+          "texto": "Si la conversación muestra interés persistente en violencia, el sistema avisa al usuario.",
+          "pantalla": "Texto de advertencia resaltado en rojo"
+        },
+        {
+          "t": "0:16",
+          "texto": "En casos graves, la cuenta se pausa temporalmente.",
+          "pantalla": "Icono de cuenta bloqueada y temporizador"
+        },
+        {
+          "t": "0:24",
+          "texto": "Los moderadores de comunidades pueden usar esas alertas para intervenir antes de que escale.",
+          "pantalla": "Moderador recibiendo notificación en su panel"
+        },
+        {
+          "t": "0:32",
+          "texto": "OpenAI y Moonshot dicen que la medida busca reducir daños por violencia.",
+          "pantalla": "Logos de OpenAI y Moonshot con texto “Nueva intervención”"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h01",
+      "titulo": "Nuevas salvaguardas en ChatGPT",
+      "placas": [
+        "OpenAI y Moonshot incorporan advertencias en tiempo real",
+        "Se activan cuando la conversación muestra interés persistente en violencia",
+        "El usuario recibe un aviso dentro del chat",
+        "Si el riesgo persiste, la cuenta se pausa temporalmente",
+        "Los moderadores pueden actuar antes de que el abuso escale",
+        "Objetivo: reducir daños por violencia"
+      ]
+    },
+    "post": {
+      "nota": "h01",
+      "titulo": "Alertas contra violencia en ChatGPT",
+      "texto": "OpenAI y Moonshot anunciaron que ChatGPT ahora muestra advertencias dentro del chat cuando detecta conversaciones con riesgo de violencia.\n\nSi el interés en violencia persiste, el sistema termina la conversación y pausa la cuenta del usuario de forma temporal.\n\nLa medida busca reducir daños relacionados con la violencia, según los comunicados de ambas organizaciones."
+    },
+    "hilo": {
+      "nota": "h01",
+      "titulo": "¿Basta una alerta para frenar el abuso en ChatGPT?",
+      "partes": [
+        "OpenAI y Moonshot añadieron advertencias en tiempo real dentro de ChatGPT. La idea es avisar al usuario cuando la conversación muestra interés persistente en violencia.",
+        "Si la alerta no basta, el sistema termina la conversación y pausa la cuenta temporalmente. Es una intervención automática.",
+        "Los moderadores de comunidades pueden usar esas señales para actuar antes de que el abuso escale. ¿Es suficiente para prevenir daños?",
+        "Quedan preguntas sobre la efectividad de los avisos y la gestión de cuentas pausadas. ¿Cómo medir el impacto real?"
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h01"
+      ],
+      "preguntas": [
+        "¿Qué tan efectivas son las advertencias en tiempo real para detener conversaciones violentas?",
+        "¿Cómo perciben los usuarios la pausa temporal de sus cuentas?",
+        "¿Qué criterios usa el algoritmo para identificar un \"interés persistente\" en violencia?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 1,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h100",
+      "titular": "Nuevo plugin permite LLM locales en Datasette",
+      "total": 17,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h78",
+      "titular": "Galaxy AI traduce llamadas en tiempo real",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h83",
+      "titular": "ChatGPT lideró descargas en iPhone 2026",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h85",
+      "titular": "Grupo Silver Fox extiende ataques IA a Latinoamérica",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h80",
+      "titular": "Samsung compra Modexus por 14.5 mil millones",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "Valkai alcanza valoración de 1.5 mil millones",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Mazda y OpenAI prueban agentes IA en diseño automotriz",
+      "total": 12,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h84",
+      "titular": "Meta AI permite borrar historial con comando",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "World Mechanics lanza proyecto con $30 M",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h24",
+      "titular": "Nvidia reduce salario de Jensen Huang a $1",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI y Moonshot añaden alertas contra violencia en ChatGPT",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI",
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Estudio estima consumo de IA",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "OpenAI usa Codex para vulnerabilidades críticas",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Nvidia publica advertencias en su 10‑Q",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Perplexity lleva su IA a PCs con NVIDIA",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Google co‑diseña asistente de IA para políticos",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Piloto de pronóstico de inundaciones con IA",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Google AI lanza Nano Banana 3 en Search",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Foil, startup de confianza en bots, se lanza al mercado",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h81",
+      "titular": "Desarrolladores de IA buscan PCs gamer",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Google abre prueba de plan AI Ultra para agentes de código",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Nuevo benchmark de memoria para agentes",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Google lanza Ask Advisor en Analytics",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "SPECTER3 para búsqueda científica",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h69",
+      "titular": "Power Users de OpenAI aumentan consumo de energía",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h79",
+      "titular": "Kodak relanza microfilmes como respaldo digital",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h74",
+      "titular": "IA lidera ranking de apps en iPhone 2026",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Ejemplos de proyectos con modelos pequeños en Lenovo ThinkStation",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "CUGA presenta agentes que escuchan y reportan",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h68",
+      "titular": "Nvidia advierte sobre escándalo interno",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

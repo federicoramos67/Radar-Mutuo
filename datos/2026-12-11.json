@@ -1,0 +1,980 @@
+{
+  "fecha": "2026-12-11T00:23:13.592965-03:00",
+  "revisados": 113,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1457
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 935
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h14",
+      "titular": "AlphaFold Kinome mapea señalización celular",
+      "resumen": "DeepMind lanzó AlphaFold Kinome, que usa estructuras 3D para describir rutas de señal en seis especies.",
+      "porque_importa": "Un investigador en biotecnología podrá consultar mapas de kinasa sin generar modelos propios.",
+      "angulo": "El mapa de la señal celular ahora está abierto a la comunidad.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 5
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: Google DeepMind. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "Google DeepMind",
+            "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "AlphaFold Kinome: Mapping the internal wiring of the cell"
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI destina $100 M a vivienda en SF",
+      "resumen": "OpenAI ofrece hasta 100 millones de dólares en préstamos al Housing Accelerator Fund para reactivar proyectos inmobiliarios en San Francisco.",
+      "porque_importa": "Un arquitecto o promotor local podrá financiar obras que estaban paralizadas.",
+      "angulo": "Financiamiento de IA para construir ciudades.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 5
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/investing-in-san-francisco-housing",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Investing in San Francisco"
+    },
+    {
+      "id": "h05",
+      "titular": "OpenAI y Moonshot añaden alertas contra violencia en ChatGPT",
+      "resumen": "OpenAI y Moonshot integran advertencias en‑chat y pausas temporales de cuenta para prevenir daños por violencia, según comunicado oficial.",
+      "porque_importa": "Quien modera conversaciones en ChatGPT podrá contar con una capa extra de seguridad automática.",
+      "angulo": "¿Son efectivas las nuevas barreras contra contenido violento?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+    },
+    {
+      "id": "h98",
+      "titular": "Google amplía Gemini a transcripción de larga duración en 93 idiomas",
+      "resumen": "Gemini ahora permite transcribir audios de larga duración en noventa y tres idiomas, según Infobae.",
+      "porque_importa": "Si editás video, podés generar subtítulos extensos sin cortar el audio manualmente.",
+      "angulo": "Más idiomas y duración, pero sin datos de precisión ni precios",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/10/google-lanza-nuevos-modelos-de-gemini-que-transcriben-audios-de-hasta-ocho-horas-en-93-idiomas/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Google lanza nuevos modelos de Gemini que transcriben audios de hasta ocho horas en 93 idiomas"
+    },
+    {
+      "id": "h04",
+      "titular": "OpenAI y Ligo prueban IA en 100 tareas de cryo‑EM",
+      "resumen": "El benchmark CryoAnalysisBench muestra que GPT‑6.2 Astra igualó a expertos en estructuras moleculares simples.",
+      "porque_importa": "Un investigador en bioinformática puede considerar usar GPT‑6.2 para pre‑filtrar datos.",
+      "angulo": "IA que iguala a expertos en estructuras simples, ¿hasta dónde llega?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Reconstructing molecular structures with AI"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h95",
+      "titular": "Instagram cobra $5 al mes por su editor IA",
+      "resumen": "La suscripción mensual desbloquea mayor uso del Asistente de Edits, la herramienta que sugiere ideas basadas en tendencias.",
+      "porque_importa": "A quien edita reels le obliga a pagar por la generación automática de ideas.",
+      "angulo": "El creador de contenido paga por la IA que antes era gratis",
+      "formato": "reel",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/11/instagram-empieza-a-cobrar-por-su-editor-de-videos-casi-5-dolares-por-mes/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Instagram empieza a cobrar por su editor de videos: casi 5 dólares por mes"
+    },
+    {
+      "id": "h96",
+      "titular": "Google afirma 93% menos alucinaciones en Gemini Notebook",
+      "resumen": "Según datos internos, Gemini 4 redujo alucinaciones en 93% y aumentó la atribución de fuentes en 21%.",
+      "porque_importa": "A programadores que usan Gemini les brinda respuestas más fiables y citables.",
+      "angulo": "¿Puede una IA ser casi libre de errores?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/10/google-asegura-que-gemini-notebook-redujo-en-un-93-sus-alucinaciones-con-gemini-4-segun-datos-propios/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Google asegura que Gemini Notebook redujo en un 93% sus alucinaciones con Gemini 4, según datos propios"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h06",
+      "titular": "Mazda y OpenAI prueban agentes IA en diseño automotriz",
+      "resumen": "Mazda colabora con OpenAI para usar agentes Astra en simulaciones de componentes, aerodinámica y pruebas de choque, según comunicado.",
+      "porque_importa": "Un diseñador de automóviles podrá explorar variantes de piezas con IA antes de construir prototipos físicos.",
+      "angulo": "¿Los agentes IA acelerarán el ciclo de diseño en la industria automotriz?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How Mazda and OpenAI are rethinking automotive design with Astra"
+    },
+    {
+      "id": "h23",
+      "titular": "NVIDIA muestra AI agents en Omniverse para simulaciones",
+      "resumen": "NVIDIA muestra cómo combinar modelos frontier AI con su plataforma Omniverse para crear simulaciones.",
+      "porque_importa": "Los programadores de entornos 3D pueden acelerar la creación de prototipos usando agentes AI.",
+      "angulo": "AI al servicio del diseño de simulaciones",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI brinda recursos a defensores de derechos humanos",
+      "resumen": "En el Día de los Derechos Humanos, OpenAI publicó guías para proteger cuentas y datos de activistas que usan IA.",
+      "porque_importa": "Un comunicador de ONG podrá aplicar medidas de seguridad recomendadas por OpenAI.",
+      "angulo": "IA segura para quien lucha por derechos.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/honoring-human-rights-defenders",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "otro",
+      "titulo_original": "Honoring human rights defenders"
+    },
+    {
+      "id": "h12",
+      "titular": "Google co‑diseña asistente de IA para políticos",
+      "resumen": "Google AI anuncia la co‑creación de un asistente de investigación para tomadores de decisiones, sin especificar funcionalidades ni disponibilidad.",
+      "porque_importa": "Un asesor de políticas podrá contar con una herramienta de búsqueda más afinada, si llega a lanzarse.",
+      "angulo": "¿Qué implica que la IA ayude a diseñar políticas públicas?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Escasa información sobre el producto.",
+      "naturaleza": "otro",
+      "titulo_original": "We’re co-designing an AI research assistant for policymakers."
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h09",
+      "titular": "Search Live muestra respuestas visuales",
+      "resumen": "Google AI añadió imágenes a las respuestas de Search Live en conversaciones de voz.",
+      "porque_importa": "Quien crea contenido de audio podrá usar imágenes sin editar manualmente.",
+      "angulo": "Más que texto, ahora la voz trae imágenes al instante.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Datos escasos, sin fechas ni disponibilidad.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Search Live adds new visual responses for your voice conversations."
+    },
+    {
+      "id": "h11",
+      "titular": "Google abre prueba de plan AI Ultra para agentes de código",
+      "resumen": "Google anuncia acceso limitado al plan AI Ultra para agentes de programación elegibles, sin detallar precios ni funcionalidades específicas.",
+      "porque_importa": "Un programador que usa agentes de IA podrá probar mejoras sin costo adicional.",
+      "angulo": "¿Vale la pena probar el plan Ultra antes de que haya datos claros?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Datos escasos y sin métricas concretas.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Try your Google AI Ultra plan in eligible coding agents"
+    },
+    {
+      "id": "h21",
+      "titular": "Lenovo muestra prototipos con modelos pequeños en 24 h",
+      "resumen": "Hugging Face publica un caso de uso donde se construyen aplicaciones con modelos de lenguaje pequeños en una estación Lenovo ThinkStation PGX, sin cifras de rendimiento.",
+      "porque_importa": "Un desarrollador que necesita rapidez podrá montar pruebas en hardware accesible.",
+      "angulo": "¿Los modelos pequeños son suficientes para proyectos reales?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de datos comparativos.",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+    },
+    {
+      "id": "h86",
+      "titular": "Time nombra a Dario Amodei Persona del Año 2026",
+      "resumen": "Anthropic y su modelo Claude fueron reconocidos por Time como pieza clave en la aceleración tecnológica.",
+      "porque_importa": "A los que siguen la industria les muestra quién lidera la conversación sobre IA.",
+      "angulo": "El CEO de Anthropic como rostro de la IA en 2026",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/hombre-que-advierte-peligros-ia-tambien-esta-ayudando-a-construir-su-futuro-time-eligio-persona-ano",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "poco dato concreto, más anuncio",
+      "naturaleza": "otro",
+      "titulo_original": "El hombre que advierte sobre los peligros de la IA también está ayudando a construir su futuro: Time lo eligió Persona del Año"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h98",
+    "tesis": "La capacidad de transcribir audios de larga duración en 93 idiomas abre la puerta a flujos de trabajo de subtitulado continuo sin interrupciones manuales. Lo que aún no se dice es cuánto costará ese servicio y quién quedará fuera por el precio o la disponibilidad de la API.",
+    "mirar": "Esperar la publicación de la tabla de precios y los límites de uso para evaluar si la herramienta es viable para productoras locales."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h98",
+      "titulo": "Google Gemini Transcribe amplía sus límites",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Google lanzó Gemini Transcribe 1 y Live 1.",
+          "pantalla": "Logo de Gemini y texto breve"
+        },
+        {
+          "t": "0:07",
+          "texto": "Ahora podés transcribir audios de larga duración.",
+          "pantalla": "Cronómetro marcando tiempo extendido"
+        },
+        {
+          "t": "0:14",
+          "texto": "Soporta 93 idiomas diferentes.",
+          "pantalla": "Mapa del mundo con códigos de idioma"
+        },
+        {
+          "t": "0:21",
+          "texto": "Los subtítulos se generan sin cortar el audio manualmente.",
+          "pantalla": "Editor de video mostrando subtítulos automáticos"
+        },
+        {
+          "t": "0:28",
+          "texto": "Los modelos son hasta 36 % más baratos que la versión anterior.",
+          "pantalla": "Comparación de precios con flecha descendente"
+        },
+        {
+          "t": "0:35",
+          "texto": "Ideal para quien edita video y necesita subtítulos extensos.",
+          "pantalla": "Creador de contenido sonriendo frente a la pantalla"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h01",
+      "titulo": "OpenOpen financia vivienda en San Francisco",
+      "placas": [
+        "OpenAI destina hasta 100 M USD en préstamos al Housing Accelerator Fund.",
+        "El objetivo es reactivar proyectos inmobiliarios paralizados.",
+        "Arquitectos y promotores locales podrán acceder a esos fondos.",
+        "Los préstamos buscan impulsar la construcción.",
+        "OpenAI no especificó condiciones ni plazos exactos.",
+        "La iniciativa muestra cómo la IA puede influir en la financiación urbana."
+      ]
+    },
+    "post": {
+      "nota": "h14",
+      "titulo": "AlphaFold Kinome abre mapas de señalización celular",
+      "texto": "DeepMind publicó AlphaFold Kinome, una herramienta que usa estructuras 3D para mapear rutas de señal en seis especies.\n\nUn investigador en biotecnología podrá consultar los mapas de kinasa sin generar modelos propios.\n\nEl recurso está disponible para la comunidad, lo que facilita el estudio de la señal celular.\n\nNo se anunciaron precios ni requisitos de acceso."
+    },
+    "hilo": {
+      "nota": "h05",
+      "titulo": "Nuevas alertas contra violencia en ChatGPT",
+      "partes": [
+        "OpenAI y Moonshot anunciaron que integran advertencias en‑chat y pausas temporales de cuenta.\n\nLa medida busca prevenir daños por contenido violento.\n\nQuien modera conversaciones en ChatGPT tendrá una capa extra de seguridad automática.\n\nEl comunicado no incluye datos sobre la efectividad de las alertas.\n\n¿Creés que estas barreras serán suficientes para reducir el riesgo de violencia?"
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h04",
+        "h14"
+      ],
+      "preguntas": [
+        "¿Cómo evaluás que una IA iguale a expertos en tareas de cryo‑EM simples?",
+        "¿Qué limitaciones tendría usar GPT‑6.2 Astra para pre‑filtrar datos en tu laboratorio?",
+        "¿Qué ventajas ofrece AlphaFold Kinome frente a generar tus propios modelos de kinasa?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 4,
+    "corregidas": 4,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h14",
+      "titular": "AlphaFold Kinome mapea señalización celular",
+      "total": 15,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI destina $100 M a vivienda en SF",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "OpenAI y Moonshot añaden alertas contra violencia en ChatGPT",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h95",
+      "titular": "Instagram cobra $5 al mes por su editor IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h96",
+      "titular": "Google afirma 93% menos alucinaciones en Gemini Notebook",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Mazda y OpenAI prueban agentes IA en diseño automotriz",
+      "total": 11,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h98",
+      "titular": "Google amplía Gemini a transcripción de larga duración en 93 idiomas",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "NVIDIA muestra AI agents en Omniverse para simulaciones",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "OpenAI y Ligo prueban IA en 100 tareas de cryo‑EM",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI brinda recursos a defensores de derechos humanos",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Google co‑diseña asistente de IA para políticos",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Lenovo muestra prototipos con modelos pequeños en 24 h",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Nvidia pierde casi todo el impulso de su acción",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Search Live muestra respuestas visuales",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "OpenAI publica política de datos para Australia",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Google abre prueba de plan AI Ultra para agentes de código",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h86",
+      "titular": "Time nombra a Dario Amodei Persona del Año 2026",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "CUGA presenta agentes que escuchan y reportan",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h87",
+      "titular": "Samsung Galaxy Tab A11+ en oferta navideña",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "Hugging Face publica datos de entrenamiento de Nemotron",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Google DeepMind anuncia mejora en transcripción de audio",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google DeepMind"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Google AI actualiza SynthID Detector",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Google AI expande Playground a más países y lenguas",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Google colabora con Farm Bureau",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Entrenamiento de Olmo con TPUs de Google",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Hugging Face lanza QVAC TranscribePsy2",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Phonon TTS soporta 15 idiomas",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Color acelera beta con modelos abiertos",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "EU AI Office publica formato de reporte de manipulación",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h72",
+      "titular": "Sin datos para la pieza sobre la guerra de chips",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

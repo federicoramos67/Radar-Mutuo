@@ -1,0 +1,815 @@
+{
+  "fecha": "2026-12-12T00:20:43.702394-03:00",
+  "revisados": 82,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1459
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 937
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h01",
+      "titular": "OpenAI lanza modelo GPT‑6.3 Astra",
+      "resumen": "OpenAI anunció el modelo GPT‑6.3 Astra como su nuevo flagship. No se dieron métricas ni precios.",
+      "porque_importa": "Si programás aplicaciones que usan IA, tendrás que evaluar si el nuevo modelo vale la inversión.",
+      "angulo": "Un nuevo modelo sin datos concretos: ¿vale la pena probarlo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 3 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/12/openai-gpt-6-3-astra-audio-video-modo-persistente/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "poco detalle, sin cifras verificables",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Introducing GPT‑6.3 Astra"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h69",
+      "titular": "OpenAI retira GPT‑5 y o3 de la API",
+      "resumen": "OpenAI dejó de ofrecer GPT‑5 y o3, obligando a migrar a GPT‑6.2 y anunciando más retiros hasta 2027.",
+      "porque_importa": "Si desarrollás con la API, tendrás que actualizar tus integraciones pronto.",
+      "angulo": "Fin de GPT‑5: los usuarios deben pasar a GPT‑6.2",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/11/openai-apago-gpt-5-y-o3-en-su-api-y-pide-pasar-a-gpt-62-sol/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI apagó GPT-5 y o3 en su API y pide pasar a GPT-6.2 Sol"
+    },
+    {
+      "id": "h72",
+      "titular": "IA para predecir complicaciones en embarazo",
+      "resumen": "MIT y Kaiser Permanente estudiaron IA que anticipa riesgos obstétricos usando datos clínicos rutinarios.",
+      "porque_importa": "Quien atiende embarazos podrá contar con alertas tempranas para derivar pacientes de riesgo.",
+      "angulo": "¿Puede la IA salvar vidas antes del parto?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/11/puede-la-inteligencia-artificial-ser-clave-durante-el-embarazo-un-estudio-analizo-su-posible-rol/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "¿Puede la inteligencia artificial ser clave durante el embarazo? Un estudio analizó su posible rol"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h02",
+      "titular": "Mozilla detectó 146 bugs de Firefox con GPT‑6 Cyber",
+      "resumen": "Mozilla usó GPT‑6 Cyber y encontró 146 errores en tres semanas; los ingenieros revisan los hallazgos antes de publicar.",
+      "porque_importa": "Los desarrolladores de navegadores pueden considerar IA para acelerar la detección de fallas.",
+      "angulo": "IA como asistente de QA: ¿es el futuro del testing?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+    },
+    {
+      "id": "h11",
+      "titular": "Google Research celebra 10 años de IA en detección ocular",
+      "resumen": "Google Research reportó que su IA ha participado en un millón de exámenes de detección ocular en la última década.",
+      "porque_importa": "Quien enseña salud digital podrá citar este alcance para validar proyectos de IA médica.",
+      "angulo": "Un millón de screenings: ¿qué implica para la salud pública?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google Research en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google Research",
+            "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "10 years: From a landmark paper to one million AI eye screenings"
+    },
+    {
+      "id": "h10",
+      "titular": "NVIDIA integra agentes IA en Omniverse",
+      "resumen": "NVIDIA anunció que sus bibliotecas de Omniverse pueden combinarse con modelos de IA de frontera para montar simulaciones más rápido.",
+      "porque_importa": "Un programador de simulaciones gana tiempo al delegar montaje de assets a la IA.",
+      "angulo": "¿Dejarás que la IA arme tu escena o lo harás a mano?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+    },
+    {
+      "id": "h05",
+      "titular": "Search Live muestra respuestas visuales en voz",
+      "resumen": "Google AI añadió respuestas visuales a las conversaciones de voz en Search Live, sin describir ejemplos.",
+      "porque_importa": "Un creador de experiencias de voz podrá enriquecer su flujo con imágenes automáticas.",
+      "angulo": "¿Tu asistente de voz ya te muestra imágenes?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 2,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Detalles escasos",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Search Live adds new visual responses for your voice conversations."
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h47",
+      "titular": "Estudio de Anthropic advierte explosión de IA para 2029",
+      "resumen": "Economistas de Anthropic y un profesor de Stanford modelaron que, sin medidas, los modelos de IA podrían superar a expertos humanos antes de 2029.",
+      "porque_importa": "Quien planifica políticas de IA deberá considerar regulaciones antes de que los modelos alcancen ese nivel.",
+      "angulo": "¿Es realista la predicción de una explosión de IA en cinco años?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Predicción sin datos empíricos claros, tono alarmista.",
+      "naturaleza": "investigacion",
+      "titulo_original": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
+    },
+    {
+      "id": "h70",
+      "titular": "Meta crea IA que lee la mente visual y auditiva",
+      "resumen": "Meta, con la École Normale Supérieure y Paris‑Saclay, desarrolló un sistema que reconstruye lo que una persona ve y oye a partir de resonancia cerebral.",
+      "porque_importa": "Investigadores de neuro‑IA podrían usarlo para nuevas interfaces cerebro‑computadora.",
+      "angulo": "Una IA que traduce ondas cerebrales en imágenes y sonido",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/11/meta-creo-una-ia-que-reconstruye-lo-que-alguien-ve-y-oye-a-partir-de-su-resonancia-cerebral/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta información de disponibilidad o aplicación práctica",
+      "naturaleza": "investigacion",
+      "titulo_original": "Meta creó una IA que reconstruye lo que alguien ve y oye a partir de su resonancia cerebral"
+    },
+    {
+      "id": "h18",
+      "titular": "Robot de entregas que cambia de forma",
+      "resumen": "Hyprlabs anuncia un robot que se adapta para eliminar tarifas de envío.",
+      "porque_importa": "Si gestionás envíos, el robot podría reducir costos de entrega.",
+      "angulo": "Un robot que se transforma para ahorrar en tarifas de envío",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos vagos, sin cifras ni disponibilidad concreta",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+    },
+    {
+      "id": "h63",
+      "titular": "Bill Gates advierte ciberataques semanales en 2027",
+      "resumen": "Gates dijo en CNBC que los ataques a empresas podrían ocurrir cada semana para 2027.",
+      "porque_importa": "Quien protege infraestructuras debe planear respuestas más frecuentes.",
+      "angulo": "Una predicción alarmante de Bill Gates sobre ciberseguridad",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos ni estudio que respalde la cifra",
+      "naturaleza": "opinion",
+      "titulo_original": "Bill Gates advierte que en 2027 los ciberataques a empresas y organizaciones podrían ocurrir \"cada semana\""
+    }
+  ],
+  "nota_dia": {
+    "nota": "h01",
+    "tesis": "El anuncio de GPT‑6.3 Astra abre la discusión sobre cómo los desarrolladores deberán valorar la inversión sin datos de precio ni métricas de rendimiento. Además, la capacidad de procesar audio y vídeo sin transcripción cambia los criterios de selección de modelo para aplicaciones multimodales.",
+    "mirar": "Esperar la publicación de precios y benchmarks oficiales para comparar el costo‑beneficio frente a modelos anteriores."
+  },
+  "piezas": {
+    "post": {
+      "nota": "h01",
+      "titulo": "OpenAI lanza modelo GPT‑6.3 Astra",
+      "texto": "OpenAI anunció GPT‑6.3 Astra como su nuevo modelo flagship.\nNo publicaron métricas ni precios.\nEl modelo afirma entender vídeo y audio sin necesidad de transcripciones y puede operar de forma autónoma durante horas.\nSi programás aplicaciones que usan IA, tenés que decidir si el modelo justifica la inversión sin datos concretos.\n¿Probás una herramienta sin saber cuánto cuesta o qué rendimiento ofrece?"
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h69",
+      "titular": "OpenAI retira GPT‑5 y o3 de la API",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Mozilla detectó 146 bugs de Firefox con GPT‑6 Cyber",
+      "total": 14,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h72",
+      "titular": "IA para predecir complicaciones en embarazo",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h75",
+      "titular": "IA predice supervivencia de aves en riesgo",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h62",
+      "titular": "OpenAI estima consumo de agua por pregunta",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h77",
+      "titular": "Datasette agrega soporte GraphQL",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "SynthID de Google detecta metadatos C2PA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h79",
+      "titular": "Lanzan datasette-graphql 3.2a0 con agente IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h71",
+      "titular": "ChatGPT cerrará chats y pausará cuentas 24h",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h74",
+      "titular": "Navegador Arc se cierra en 2026",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Google Research celebra 10 años de IA en detección ocular",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h70",
+      "titular": "Meta crea IA que lee la mente visual y auditiva",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "Midjourney lanza modelo V9 con edición y tipografía",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI lanza modelo GPT‑6.3 Astra",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI",
+        "WWWhat's new",
+        "The Verge",
+        "The Decoder",
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h73",
+      "titular": "Apple paga $95 a usuarios sin IA en Siri",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "NVIDIA integra agentes IA en Omniverse",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "Estudio de Anthropic advierte explosión de IA para 2029",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Robot de entregas que cambia de forma",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "SpaceX construye muro de 20 metros en su centro de datos",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Search Live muestra respuestas visuales en voz",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h63",
+      "titular": "Bill Gates advierte ciberataques semanales en 2027",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Google actualiza SynthID Detector",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Playground se expande a más países",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Google colabora con Farm Bureau",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h64",
+      "titular": "Amazon México oferta audífonos Sony INZONE E9",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Hugging Face publica estudio sobre swarms y artefactos",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Hugging Face anuncia copia de datos petabyte a S3",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Open Data de los modelos Nemotron publicado",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h65",
+      "titular": "HONOR Magic8 Lite con 8 GB y descuento en Mercado Libre",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Proponen fábricas de software “dim” como futuro",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "MIT Technology Review"
+      ]
+    }
+  ]
+}

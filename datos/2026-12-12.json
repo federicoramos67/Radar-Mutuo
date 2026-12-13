@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-12T00:20:43.702394-03:00",
-  "revisados": 82,
+  "fecha": "2026-12-12T22:59:13.168840-03:00",
+  "revisados": 51,
   "con_modelo": true,
   "modelos": [
     "openai/gpt-oss-120b (Groq)"
@@ -72,7 +72,7 @@
       "nombre": "Hacker News",
       "tipo": "comunidad",
       "ok": false,
-      "error": "HTTPError"
+      "error": "URLError"
     },
     {
       "nombre": "The Decoder",
@@ -143,11 +143,45 @@
   ],
   "publicables": [
     {
-      "id": "h01",
-      "titular": "OpenAI lanza modelo GPT‑6.3 Astra",
-      "resumen": "OpenAI anunció el modelo GPT‑6.3 Astra como su nuevo flagship. No se dieron métricas ni precios.",
-      "porque_importa": "Si programás aplicaciones que usan IA, tendrás que evaluar si el nuevo modelo vale la inversión.",
-      "angulo": "Un nuevo modelo sin datos concretos: ¿vale la pena probarlo?",
+      "id": "h15",
+      "titular": "GPT‑6.3 Astra percibe audio y video",
+      "resumen": "The Verge anuncia que el nuevo modelo GPT‑6.3 Astra procesa directamente audio y video, sin convertirlos a texto.",
+      "porque_importa": "Programadores podrán integrar análisis multimedia sin pasos intermedios.",
+      "angulo": "Un modelo que “ve” y “escucha” directamente.",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Afirmaciones sin datos técnicos verificables.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
+    },
+    {
+      "id": "h05",
+      "titular": "OpenAI reporta caída de ingresos en noviembre",
+      "resumen": "TechCrunch indica que OpenAI no alcanzó la mayor parte de sus metas de facturación en noviembre.",
+      "porque_importa": "A quien gestiona presupuestos de IA le obliga a replantear inversiones.",
+      "angulo": "¿Qué implica la desaceleración de OpenAI para el ecosistema de IA?",
       "formato": "post",
       "puntos": {
         "senal": 3,
@@ -158,144 +192,129 @@
       "total": 9,
       "verificacion": {
         "estado": "verificada",
-        "motivo": "Corroborada por 3 medios independientes.",
+        "motivo": "Corroborada por 2 medios independientes.",
         "fuentes": [
           {
-            "nombre": "OpenAI",
-            "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-            "tipo": "oficial"
-          },
-          {
-            "nombre": "WWWhat's new",
-            "link": "https://wwwhatsnew.com/2026/12/12/openai-gpt-6-3-astra-audio-video-modo-persistente/",
-            "tipo": "medio"
-          },
-          {
-            "nombre": "The Verge",
-            "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
             "tipo": "medio"
           },
           {
             "nombre": "The Decoder",
-            "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+            "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
             "tipo": "medio"
-          },
-          {
-            "nombre": "Simon Willison",
-            "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-            "tipo": "comunidad"
           }
         ]
       },
-      "descarte": "poco detalle, sin cifras verificables",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "Introducing GPT‑6.3 Astra"
+      "descarte": "Datos vagos, sin cifras concretas.",
+      "naturaleza": "otro",
+      "titulo_original": "OpenAI reportedly sees major revenue slowdown"
     }
   ],
   "sin_confirmar": [
     {
-      "id": "h69",
-      "titular": "OpenAI retira GPT‑5 y o3 de la API",
-      "resumen": "OpenAI dejó de ofrecer GPT‑5 y o3, obligando a migrar a GPT‑6.2 y anunciando más retiros hasta 2027.",
-      "porque_importa": "Si desarrollás con la API, tendrás que actualizar tus integraciones pronto.",
-      "angulo": "Fin de GPT‑5: los usuarios deben pasar a GPT‑6.2",
-      "formato": "post",
-      "puntos": {
-        "senal": 4,
-        "impacto": 4,
-        "conversacion": 3,
-        "antihype": 4
-      },
-      "total": 15,
-      "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
-        "fuentes": [
-          {
-            "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/11/openai-apago-gpt-5-y-o3-en-su-api-y-pide-pasar-a-gpt-62-sol/",
-            "tipo": "medio"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "OpenAI apagó GPT-5 y o3 en su API y pide pasar a GPT-6.2 Sol"
-    },
-    {
-      "id": "h72",
-      "titular": "IA para predecir complicaciones en embarazo",
-      "resumen": "MIT y Kaiser Permanente estudiaron IA que anticipa riesgos obstétricos usando datos clínicos rutinarios.",
-      "porque_importa": "Quien atiende embarazos podrá contar con alertas tempranas para derivar pacientes de riesgo.",
-      "angulo": "¿Puede la IA salvar vidas antes del parto?",
+      "id": "h23",
+      "titular": "Prueba real muestra que agentes IA no generan ganancias",
+      "resumen": "Andon Labs financió con $1 000 a 15 startups basadas en GPT‑6.2, Claude Fable 5.2 y Gemini 4; ninguna alcanzó rentabilidad, aunque Claude vendió más.",
+      "porque_importa": "Quien lanza un producto con IA verá que la rentabilidad no está garantizada solo por el modelo.",
+      "angulo": "¿Vale la pena apostar por agentes IA en negocios?",
       "formato": "post",
       "puntos": {
         "senal": 4,
         "impacto": 3,
-        "conversacion": 3,
-        "antihype": 4
-      },
-      "total": 14,
-      "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
-        "fuentes": [
-          {
-            "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/11/puede-la-inteligencia-artificial-ser-clave-durante-el-embarazo-un-estudio-analizo-su-posible-rol/",
-            "tipo": "medio"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "investigacion",
-      "titulo_original": "¿Puede la inteligencia artificial ser clave durante el embarazo? Un estudio analizó su posible rol"
-    }
-  ],
-  "comunicados": [
-    {
-      "id": "h02",
-      "titular": "Mozilla detectó 146 bugs de Firefox con GPT‑6 Cyber",
-      "resumen": "Mozilla usó GPT‑6 Cyber y encontró 146 errores en tres semanas; los ingenieros revisan los hallazgos antes de publicar.",
-      "porque_importa": "Los desarrolladores de navegadores pueden considerar IA para acelerar la detección de fallas.",
-      "angulo": "IA como asistente de QA: ¿es el futuro del testing?",
-      "formato": "post",
-      "puntos": {
-        "senal": 4,
-        "impacto": 4,
-        "conversacion": 3,
+        "conversacion": 4,
         "antihype": 3
       },
       "total": 14,
       "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
         "fuentes": [
           {
-            "nombre": "OpenAI",
-            "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-            "tipo": "oficial"
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+            "tipo": "medio"
           }
         ]
       },
       "descarte": "",
       "naturaleza": "caso_cliente",
-      "titulo_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+      "titulo_original": "Real-world business test shows leading AI agents still cannot turn a profit"
     },
     {
-      "id": "h11",
-      "titular": "Google Research celebra 10 años de IA en detección ocular",
-      "resumen": "Google Research reportó que su IA ha participado en un millón de exámenes de detección ocular en la última década.",
-      "porque_importa": "Quien enseña salud digital podrá citar este alcance para validar proyectos de IA médica.",
-      "angulo": "Un millón de screenings: ¿qué implica para la salud pública?",
+      "id": "h20",
+      "titular": "UK publica guía técnica para modelos frontera",
+      "resumen": "El AI Security Institute del Reino Unido lanzó tres lineamientos para que desarrolladores de IA monitoricen sistemas, reporten investigaciones y documenten riesgos.",
+      "porque_importa": "Un ingeniero de IA tendrá que adaptar sus pipelines a esas normas para evitar sanciones.",
+      "angulo": "¿Cómo afectarán estas reglas a los proyectos de IA en desarrollo?",
       "formato": "post",
       "puntos": {
-        "senal": 3,
+        "senal": 4,
         "impacto": 2,
         "conversacion": 3,
-        "antihype": 2
+        "antihype": 4
       },
-      "total": 10,
+      "total": 13,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Britain's AI safety watchdog laid out its first playbook for frontier models"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h01",
+      "titular": "OpenAI lanza GPT‑6.3 Astra",
+      "resumen": "OpenAI presenta su nuevo modelo insignia para tareas complejas.",
+      "porque_importa": "Quien entrena IA tendrá una herramienta más potente para proyectos exigentes.",
+      "angulo": "Otro modelo más en la línea de OpenAI.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta información concreta sobre capacidades.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Introducing GPT‑6.3 Astra"
+    },
+    {
+      "id": "h02",
+      "titular": "Un millón de exámenes oculares con IA en 10 años",
+      "resumen": "Google Research menciona un hito de un millón de screenings oculares impulsados por IA.",
+      "porque_importa": "Especialistas en salud visual podrían escalar diagnósticos.",
+      "angulo": "La IA llega a la detección masiva de problemas oculares.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 0
+      },
+      "total": 3,
       "verificacion": {
         "estado": "comunicado",
         "motivo": "Lo dijo Google Research en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
@@ -307,134 +326,47 @@
           }
         ]
       },
-      "descarte": "",
+      "descarte": "Sin datos ni estudio publicado.",
       "naturaleza": "investigacion",
       "titulo_original": "10 years: From a landmark paper to one million AI eye screenings"
-    },
-    {
-      "id": "h10",
-      "titular": "NVIDIA integra agentes IA en Omniverse",
-      "resumen": "NVIDIA anunció que sus bibliotecas de Omniverse pueden combinarse con modelos de IA de frontera para montar simulaciones más rápido.",
-      "porque_importa": "Un programador de simulaciones gana tiempo al delegar montaje de assets a la IA.",
-      "angulo": "¿Dejarás que la IA arme tu escena o lo harás a mano?",
-      "formato": "post",
-      "puntos": {
-        "senal": 2,
-        "impacto": 2,
-        "conversacion": 2,
-        "antihype": 1
-      },
-      "total": 7,
-      "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
-        "fuentes": [
-          {
-            "nombre": "NVIDIA",
-            "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-            "tipo": "oficial"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
-    },
-    {
-      "id": "h05",
-      "titular": "Search Live muestra respuestas visuales en voz",
-      "resumen": "Google AI añadió respuestas visuales a las conversaciones de voz en Search Live, sin describir ejemplos.",
-      "porque_importa": "Un creador de experiencias de voz podrá enriquecer su flujo con imágenes automáticas.",
-      "angulo": "¿Tu asistente de voz ya te muestra imágenes?",
-      "formato": "post",
-      "puntos": {
-        "senal": 1,
-        "impacto": 2,
-        "conversacion": 1,
-        "antihype": 1
-      },
-      "total": 5,
-      "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
-        "fuentes": [
-          {
-            "nombre": "Google AI",
-            "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-            "tipo": "oficial"
-          }
-        ]
-      },
-      "descarte": "Detalles escasos",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "Search Live adds new visual responses for your voice conversations."
     }
   ],
   "descartados": [
     {
-      "id": "h47",
-      "titular": "Estudio de Anthropic advierte explosión de IA para 2029",
-      "resumen": "Economistas de Anthropic y un profesor de Stanford modelaron que, sin medidas, los modelos de IA podrían superar a expertos humanos antes de 2029.",
-      "porque_importa": "Quien planifica políticas de IA deberá considerar regulaciones antes de que los modelos alcancen ese nivel.",
-      "angulo": "¿Es realista la predicción de una explosión de IA en cinco años?",
+      "id": "h41",
+      "titular": "Ashton Kutcher se une a Sound Ventures y apoya a Anthropic",
+      "resumen": "El actor, a través de Sound Ventures, invirtió en la empresa creadora de Claude en 2023.",
+      "porque_importa": "Un emprendedor de IA verá que figuras del espectáculo siguen apostando por startups del sector.",
+      "angulo": "Inversores de Hollywood en la IA: ¿moda o señal?",
       "formato": "post",
       "puntos": {
-        "senal": 2,
-        "impacto": 1,
-        "conversacion": 3,
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
         "antihype": 1
       },
-      "total": 7,
-      "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
-        "fuentes": [
-          {
-            "nombre": "The Decoder",
-            "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-            "tipo": "medio"
-          }
-        ]
-      },
-      "descarte": "Predicción sin datos empíricos claros, tono alarmista.",
-      "naturaleza": "investigacion",
-      "titulo_original": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029"
-    },
-    {
-      "id": "h70",
-      "titular": "Meta crea IA que lee la mente visual y auditiva",
-      "resumen": "Meta, con la École Normale Supérieure y Paris‑Saclay, desarrolló un sistema que reconstruye lo que una persona ve y oye a partir de resonancia cerebral.",
-      "porque_importa": "Investigadores de neuro‑IA podrían usarlo para nuevas interfaces cerebro‑computadora.",
-      "angulo": "Una IA que traduce ondas cerebrales en imágenes y sonido",
-      "formato": "post",
-      "puntos": {
-        "senal": 3,
-        "impacto": 2,
-        "conversacion": 3,
-        "antihype": 2
-      },
-      "total": 10,
+      "total": 4,
       "verificacion": {
         "estado": "sin_confirmar",
         "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
         "fuentes": [
           {
             "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/11/meta-creo-una-ia-que-reconstruye-lo-que-alguien-ve-y-oye-a-partir-de-su-resonancia-cerebral/",
+            "link": "https://www.infobae.com/tecno/2026/12/12/ashton-kutcher-paso-de-two-and-a-half-men-a-ser-inversionista-de-anthropic-uber-y-mas-big-tech/",
             "tipo": "medio"
           }
         ]
       },
-      "descarte": "Falta información de disponibilidad o aplicación práctica",
-      "naturaleza": "investigacion",
-      "titulo_original": "Meta creó una IA que reconstruye lo que alguien ve y oye a partir de su resonancia cerebral"
+      "descarte": "Dato de inversión sin datos concretos ni repercusión directa",
+      "naturaleza": "otro",
+      "titulo_original": "Ashton Kutcher pasó de Two and a Half Men a ser inversionista de Anthropic, Uber y más Big Tech"
     },
     {
-      "id": "h18",
-      "titular": "Robot de entregas que cambia de forma",
-      "resumen": "Hyprlabs anuncia un robot que se adapta para eliminar tarifas de envío.",
-      "porque_importa": "Si gestionás envíos, el robot podría reducir costos de entrega.",
-      "angulo": "Un robot que se transforma para ahorrar en tarifas de envío",
+      "id": "h43",
+      "titular": "Ask Maps permite planear rutas con IA",
+      "resumen": "El asistente de Google Maps responde preguntas, arma itinerarios con paradas y guarda el historial de chats.",
+      "porque_importa": "Quien organiza viajes ahorra tiempo al no armar rutas manualmente.",
+      "angulo": "¿Te imaginás que la IA haga tu itinerario mientras tomás el café?",
       "formato": "post",
       "puntos": {
         "senal": 2,
@@ -445,59 +377,138 @@
       "total": 6,
       "verificacion": {
         "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
         "fuentes": [
           {
-            "nombre": "TechCrunch",
-            "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/12/como-usar-ask-maps-en-google-maps-para-planear-rutas-y-escapadas-con-ia/",
             "tipo": "medio"
           }
         ]
       },
-      "descarte": "Datos vagos, sin cifras ni disponibilidad concreta",
+      "descarte": "Datos vagos, sin métricas ni pruebas de uso.",
       "naturaleza": "lanzamiento",
-      "titulo_original": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+      "titulo_original": "Cómo usar Ask Maps en Google Maps para planear rutas y escapadas con IA"
     },
     {
-      "id": "h63",
-      "titular": "Bill Gates advierte ciberataques semanales en 2027",
-      "resumen": "Gates dijo en CNBC que los ataques a empresas podrían ocurrir cada semana para 2027.",
-      "porque_importa": "Quien protege infraestructuras debe planear respuestas más frecuentes.",
-      "angulo": "Una predicción alarmante de Bill Gates sobre ciberseguridad",
+      "id": "h31",
+      "titular": "Escasez de chips podría encarecer autos en 2027",
+      "resumen": "Según Hipertextual, la falta de memoria por la IA elevaría los precios de los vehículos en 2027, sin cifras concretas.",
+      "porque_importa": "Un diseñador de automóviles deberá considerar mayores costos de componentes en sus presupuestos.",
+      "angulo": "¿Vale la pena apostar a la electrificación ahora?",
       "formato": "post",
       "puntos": {
-        "senal": 1,
+        "senal": 2,
         "impacto": 1,
         "conversacion": 2,
         "antihype": 1
       },
-      "total": 5,
+      "total": 6,
       "verificacion": {
         "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "motivo": "Solo lo publicó Hipertextual. Falta una segunda fuente independiente o el anuncio oficial.",
         "fuentes": [
           {
-            "nombre": "Xataka México",
-            "link": "https://www.xataka.com.mx/robotica-e-ia/bill-gates-advierte-que-2027-ciberataques-a-empresas-organizaciones-podrian-ocurrir-cada-semana",
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/movilidad/crisis-memoria-encarece-coches-2027/",
             "tipo": "medio"
           }
         ]
       },
-      "descarte": "Sin datos ni estudio que respalde la cifra",
+      "descarte": "Falta de datos duros y fuentes verificables.",
       "naturaleza": "opinion",
-      "titulo_original": "Bill Gates advierte que en 2027 los ciberataques a empresas y organizaciones podrían ocurrir \"cada semana\""
+      "titulo_original": "La escasez de chips amenaza con subir el precio de los coches en 2027"
+    },
+    {
+      "id": "h38",
+      "titular": "DeepMind muestra IA para aliviar congestión eléctrica",
+      "resumen": "DeepMind presentó CANOS‑PST y CANOS‑Switch, modelos que en simulación reducen cuellos de botella de la red en milisegundos.",
+      "porque_importa": "Quien administra infraestructuras eléctricas podría evaluar estas simulaciones para futuros sistemas de control.",
+      "angulo": "IA en la red eléctrica: ¿próxima realidad?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/12/deepmind-canos-ia-congestion-red-electrica/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "solo simulación, sin datos de campo",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Google DeepMind presenta dos modelos de IA que podrían desatascar la red eléctrica en milisegundos"
     }
   ],
   "nota_dia": {
-    "nota": "h01",
-    "tesis": "El anuncio de GPT‑6.3 Astra abre la discusión sobre cómo los desarrolladores deberán valorar la inversión sin datos de precio ni métricas de rendimiento. Además, la capacidad de procesar audio y vídeo sin transcripción cambia los criterios de selección de modelo para aplicaciones multimodales.",
-    "mirar": "Esperar la publicación de precios y benchmarks oficiales para comparar el costo‑beneficio frente a modelos anteriores."
+    "nota": "h15",
+    "tesis": "Procesar audio y video directamente en el modelo elimina la capa de conversión que hoy obliga a programadores a usar herramientas extra. Lo que aún no se sabe es a qué precio llega esa capacidad y cuándo estará disponible para integraciones externas.",
+    "mirar": "Obtener datos sobre el costo del modelo y su calendario de despliegue para evaluar si es viable adoptarlo en proyectos productivos."
   },
   "piezas": {
+    "reel": {
+      "nota": "h05",
+      "titulo": "OpenAI reporta caída de ingresos en noviembre",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "TechCrunch indica que OpenAI no alcanzó la mayor parte de sus metas de facturación en noviembre.",
+          "pantalla": "Titular y logo de TechCrunch"
+        },
+        {
+          "t": "0:07",
+          "texto": "La empresa perdió un 42 % en su negocio empresarial, según informó The Wall Street Journal.",
+          "pantalla": "Gráfica de caída del 42 %"
+        },
+        {
+          "t": "0:14",
+          "texto": "El motivo principal fue un lanzamiento débil de GPT‑6.2 Astra.",
+          "pantalla": "Imagen de GPT‑6.2 Astra"
+        },
+        {
+          "t": "0:21",
+          "texto": "OpenAI mantiene la intención de salir a bolsa en la primera mitad de 2027.",
+          "pantalla": "Calendario con 2027 resaltado"
+        },
+        {
+          "t": "0:28",
+          "texto": "Esta desaceleración obliga a los gestores de presupuestos de IA a replantear inversiones.",
+          "pantalla": "Persona revisando hoja de cálculo"
+        },
+        {
+          "t": "0:35",
+          "texto": "¿Qué implica para el ecosistema de IA la caída de ingresos de OpenAI?",
+          "pantalla": "Pregunta en pantalla"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "",
+      "titulo": "",
+      "placas": []
+    },
     "post": {
-      "nota": "h01",
-      "titulo": "OpenAI lanza modelo GPT‑6.3 Astra",
-      "texto": "OpenAI anunció GPT‑6.3 Astra como su nuevo modelo flagship.\nNo publicaron métricas ni precios.\nEl modelo afirma entender vídeo y audio sin necesidad de transcripciones y puede operar de forma autónoma durante horas.\nSi programás aplicaciones que usan IA, tenés que decidir si el modelo justifica la inversión sin datos concretos.\n¿Probás una herramienta sin saber cuánto cuesta o qué rendimiento ofrece?"
+      "nota": "h15",
+      "titulo": "GPT‑6.3 Astra percibe audio y video de forma nativa",
+      "texto": "The Verge anuncia que GPT‑6.3 Astra procesa audio y video sin convertirlos a texto.\n\nLos programadores ya no necesitan dividir el contenido en imágenes o transcripciones.\n\nEl modelo entiende directamente el sonido y la imagen, lo que simplifica la integración de análisis multimedia.\n\nPara quien desarrolla aplicaciones de IA, esto significa menos pasos y menos latencia en los pipelines.\n\n¿Te imaginás crear una herramienta que analice una reunión completa en tiempo real sin pre‑procesar los datos?"
+    },
+    "hilo": {
+      "nota": "",
+      "titulo": "",
+      "partes": []
+    },
+    "opencast": {
+      "notas": [],
+      "preguntas": []
     }
   },
   "fidelidad": {
@@ -508,9 +519,29 @@
   },
   "todo_lo_revisado": [
     {
-      "id": "h69",
-      "titular": "OpenAI retira GPT‑5 y o3 de la API",
-      "total": 15,
+      "id": "h23",
+      "titular": "Prueba real muestra que agentes IA no generan ganancias",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "UK publica guía técnica para modelos frontera",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "ChatGPT permite correos propios a asistentes IA",
+      "total": 12,
       "estado": "sin_confirmar",
       "naturaleza": "lanzamiento",
       "fuentes": [
@@ -518,79 +549,70 @@
       ]
     },
     {
-      "id": "h02",
-      "titular": "Mozilla detectó 146 bugs de Firefox con GPT‑6 Cyber",
-      "total": 14,
-      "estado": "comunicado",
+      "id": "h44",
+      "titular": "Mozilla detectó 146 fallas en Firefox con IA",
+      "total": 12,
+      "estado": "sin_confirmar",
       "naturaleza": "caso_cliente",
       "fuentes": [
-        "OpenAI"
+        "Infobae"
       ]
     },
     {
-      "id": "h72",
-      "titular": "IA para predecir complicaciones en embarazo",
-      "total": 14,
+      "id": "h15",
+      "titular": "GPT‑6.3 Astra percibe audio y video",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "myQ elimina derechos perpetuos sobre videos para IA",
+      "total": 11,
       "estado": "sin_confirmar",
-      "naturaleza": "investigacion",
+      "naturaleza": "caso_cliente",
       "fuentes": [
         "Infobae"
       ]
     },
     {
-      "id": "h75",
-      "titular": "IA predice supervivencia de aves en riesgo",
-      "total": 14,
+      "id": "h04",
+      "titular": "Ex‑empleados de OpenAI y Anthropic presionan a legisladores",
+      "total": 11,
       "estado": "sin_confirmar",
-      "naturaleza": "investigacion",
+      "naturaleza": "evento",
       "fuentes": [
-        "Infobae"
+        "TechCrunch"
       ]
     },
     {
-      "id": "h62",
-      "titular": "OpenAI estima consumo de agua por pregunta",
-      "total": 13,
+      "id": "h34",
+      "titular": "Banxico alerta sobre retiros masivos por IA",
+      "total": 11,
       "estado": "sin_confirmar",
-      "naturaleza": "investigacion",
+      "naturaleza": "caso_cliente",
       "fuentes": [
         "Xataka México"
       ]
     },
     {
-      "id": "h77",
-      "titular": "Datasette agrega soporte GraphQL",
-      "total": 13,
+      "id": "h21",
+      "titular": "Molmo 3 abre visión 3D en modelos compactos",
+      "total": 11,
       "estado": "sin_confirmar",
       "naturaleza": "lanzamiento",
       "fuentes": [
-        "Simon Willison"
+        "The Decoder"
       ]
     },
     {
-      "id": "h30",
-      "titular": "SynthID de Google detecta metadatos C2PA",
-      "total": 13,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "The Verge"
-      ]
-    },
-    {
-      "id": "h79",
-      "titular": "Lanzan datasette-graphql 3.2a0 con agente IA",
-      "total": 13,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Simon Willison"
-      ]
-    },
-    {
-      "id": "h71",
-      "titular": "ChatGPT cerrará chats y pausará cuentas 24h",
-      "total": 12,
+      "id": "h40",
+      "titular": "OpenAI pospone dispositivo a 2027 y avanza en patentes",
+      "total": 10,
       "estado": "sin_confirmar",
       "naturaleza": "otro",
       "fuentes": [
@@ -598,9 +620,100 @@
       ]
     },
     {
-      "id": "h74",
-      "titular": "Navegador Arc se cierra en 2026",
-      "total": 12,
+      "id": "h18",
+      "titular": "Estudiante usa Claude y descubre posible planeta enano",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "OpenAI reporta caída de ingresos en noviembre",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Estudio revela proveedores de datos comunes en IA",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI lanza GPT‑6.3 Astra",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "Nuevo plugin permite entrar a Datasette con Bluesky",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h48",
+      "titular": "Datasette‑auth‑atproto 0.1 disponible",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Google pausa colaboración con startup de etiquetado Mercur",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Videojuegos distraen IA en pruebas de ciberataques",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "OpenAI publica métricas de consumo energético",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Ask Maps permite planear rutas con IA",
+      "total": 6,
       "estado": "sin_confirmar",
       "naturaleza": "lanzamiento",
       "fuentes": [
@@ -608,9 +721,69 @@
       ]
     },
     {
-      "id": "h11",
-      "titular": "Google Research celebra 10 años de IA en detección ocular",
-      "total": 10,
+      "id": "h31",
+      "titular": "Escasez de chips podría encarecer autos en 2027",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h38",
+      "titular": "DeepMind muestra IA para aliviar congestión eléctrica",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "WhatsApp lanza herramienta de alerta de estafas",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "Claude entra al Nasdaq‑100 tras IPO",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Ashton Kutcher se une a Sound Ventures y apoya a Anthropic",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "OpenAI describe modo persistente de Codex",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Un millón de exámenes oculares con IA en 10 años",
+      "total": 3,
       "estado": "comunicado",
       "naturaleza": "investigacion",
       "fuentes": [
@@ -618,197 +791,33 @@
       ]
     },
     {
-      "id": "h70",
-      "titular": "Meta crea IA que lee la mente visual y auditiva",
-      "total": 10,
+      "id": "h33",
+      "titular": "Precio de Alan Wake 2 deluxe sube en México",
+      "total": 3,
       "estado": "sin_confirmar",
-      "naturaleza": "investigacion",
-      "fuentes": [
-        "Infobae"
-      ]
-    },
-    {
-      "id": "h46",
-      "titular": "Midjourney lanza modelo V9 con edición y tipografía",
-      "total": 10,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "The Decoder"
-      ]
-    },
-    {
-      "id": "h01",
-      "titular": "OpenAI lanza modelo GPT‑6.3 Astra",
-      "total": 9,
-      "estado": "verificada",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "OpenAI",
-        "WWWhat's new",
-        "The Verge",
-        "The Decoder",
-        "Simon Willison"
-      ]
-    },
-    {
-      "id": "h73",
-      "titular": "Apple paga $95 a usuarios sin IA en Siri",
-      "total": 9,
-      "estado": "sin_confirmar",
-      "naturaleza": "promocion",
-      "fuentes": [
-        "Infobae"
-      ]
-    },
-    {
-      "id": "h10",
-      "titular": "NVIDIA integra agentes IA en Omniverse",
-      "total": 7,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "NVIDIA"
-      ]
-    },
-    {
-      "id": "h47",
-      "titular": "Estudio de Anthropic advierte explosión de IA para 2029",
-      "total": 7,
-      "estado": "sin_confirmar",
-      "naturaleza": "investigacion",
-      "fuentes": [
-        "The Decoder"
-      ]
-    },
-    {
-      "id": "h18",
-      "titular": "Robot de entregas que cambia de forma",
-      "total": 6,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "h19",
-      "titular": "SpaceX construye muro de 20 metros en su centro de datos",
-      "total": 6,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "h05",
-      "titular": "Search Live muestra respuestas visuales en voz",
-      "total": 5,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h63",
-      "titular": "Bill Gates advierte ciberataques semanales en 2027",
-      "total": 5,
-      "estado": "sin_confirmar",
-      "naturaleza": "opinion",
-      "fuentes": [
-        "Xataka México"
-      ]
-    },
-    {
-      "id": "h03",
-      "titular": "Google actualiza SynthID Detector",
-      "total": 4,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h04",
-      "titular": "Playground se expande a más países",
-      "total": 4,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h06",
-      "titular": "Google colabora con Farm Bureau",
-      "total": 4,
-      "estado": "comunicado",
-      "naturaleza": "caso_cliente",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h64",
-      "titular": "Amazon México oferta audífonos Sony INZONE E9",
-      "total": 4,
-      "estado": "sin_confirmar",
-      "naturaleza": "promocion",
-      "fuentes": [
-        "Xataka México"
-      ]
-    },
-    {
-      "id": "h07",
-      "titular": "Hugging Face publica estudio sobre swarms y artefactos",
-      "total": 2,
-      "estado": "comunicado",
-      "naturaleza": "investigacion",
-      "fuentes": [
-        "Hugging Face"
-      ]
-    },
-    {
-      "id": "h08",
-      "titular": "Hugging Face anuncia copia de datos petabyte a S3",
-      "total": 2,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Hugging Face"
-      ]
-    },
-    {
-      "id": "h09",
-      "titular": "Open Data de los modelos Nemotron publicado",
-      "total": 2,
-      "estado": "comunicado",
       "naturaleza": "otro",
       "fuentes": [
-        "Hugging Face"
-      ]
-    },
-    {
-      "id": "h65",
-      "titular": "HONOR Magic8 Lite con 8 GB y descuento en Mercado Libre",
-      "total": 2,
-      "estado": "sin_confirmar",
-      "naturaleza": "promocion",
-      "fuentes": [
         "Xataka México"
       ]
     },
     {
-      "id": "h40",
-      "titular": "Proponen fábricas de software “dim” como futuro",
-      "total": 2,
+      "id": "h45",
+      "titular": "ChatGPT incorpora visión y audio en plan pago",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Artículo de Wired habla de ‘ventana de peligro’ en IA",
+      "total": 0,
       "estado": "sin_confirmar",
       "naturaleza": "opinion",
       "fuentes": [
-        "MIT Technology Review"
+        "Wired"
       ]
     }
   ]

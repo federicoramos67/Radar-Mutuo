@@ -1,0 +1,705 @@
+{
+  "fecha": "2026-12-13T22:53:15.210530-03:00",
+  "revisados": 35,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1459
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 937
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h04",
+      "titular": "Estudio sugiere Tetris como contraataque a IA maliciosa",
+      "resumen": "Investigadores indicaron que jugar Tetris podría dificultar ataques cibernéticos impulsados por IA, sin datos cuantitativos.",
+      "porque_importa": "Si editás video, podrías usar el juego para probar defensas contra manipulaciones automáticas.",
+      "angulo": "¿Un juego retro como escudo contra la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 3 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/13/tetris-pong-y-nethack-asi-usaron-videojuegos-como-trampa-para-ralentizar-a-agentes-de-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Bajo impacto y datos escasos.",
+      "naturaleza": "investigacion",
+      "titulo_original": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h26",
+      "titular": "MIT lanza AlgoPilot, piloto automático para LLM",
+      "resumen": "AlgoPilot elige el método de resolución más eficaz y apunta a tareas industriales complejas.",
+      "porque_importa": "Un ingeniero que programa modelos de lenguaje ahorrará tiempo al delegar la selección de algoritmos.",
+      "angulo": "El MIT entrega una IA que decide cómo debe pensar otra IA.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/13/el-copiloto-de-la-ia-el-mit-desarrollo-un-sistema-que-decide-como-deben-pensar-los-modelos-de-lenguaje/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "El copiloto de la IA: el MIT desarrolló un sistema que decide cómo deben pensar los modelos de lenguaje"
+    },
+    {
+      "id": "h27",
+      "titular": "Britannica demanda a Anthropic por uso de sus artículos",
+      "resumen": "La demanda en Delaware acusa a Anthropic de entrenar Claude con contenido protegido y pide compensación y eliminación de datos.",
+      "porque_importa": "Un editor de contenidos necesita saber si sus textos pueden ser reutilizados sin permiso.",
+      "angulo": "¿Hasta dónde pueden las empresas usar contenido protegido para entrenar IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/estados-unidos/2026/12/13/britannica-demando-a-la-empresa-creadora-de-claude-por-copiar-sus-articulos-para-entrenar-inteligencia-artificial/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Britannica demandó a la empresa creadora de Claude por copiar sus artículos para entrenar inteligencia artificial"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h07",
+      "titular": "OpenAI no alcanza metas de ingresos en noviembre",
+      "resumen": "TechCrunch indicó que OpenAI falló la mayor parte de sus objetivos de ingresos para noviembre, sin publicar cifras.",
+      "porque_importa": "Quien invierte o trabaja con OpenAI deberá reevaluar expectativas de financiación y precios de sus servicios.",
+      "angulo": "¿Qué implica una desaceleración de ingresos para los usuarios?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Ausencia de datos numéricos concretos",
+      "naturaleza": "otro",
+      "titulo_original": "OpenAI reportedly sees major revenue slowdown"
+    },
+    {
+      "id": "h05",
+      "titular": "Google pausa colaboración con Mercor",
+      "resumen": "TechCrunch informó que Google habría detenido su trabajo con la startup de etiquetado de datos Mercor, sin detallar motivos.",
+      "porque_importa": "Quien depende de datos etiquetados para entrenar modelos deberá buscar alternativas a Mercor.",
+      "angulo": "Incógnita en la cadena de suministro de datos",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Escasa información sobre la pausa",
+      "naturaleza": "otro",
+      "titulo_original": "Google may have paused its work with data labeling startup Mercor"
+    },
+    {
+      "id": "h17",
+      "titular": "OpenAI describe modo persistente de Codex",
+      "resumen": "The Decoder explicó que Codex Persistent Mode permite que GPT‑6.3 Astra continúe proyectos multietapa sin prompts repetidos, usando cero tokens en estado de reposo.",
+      "porque_importa": "Programadores que usan Codex podrán dejar procesos en “reposo” y ahorrar tokens mientras el modelo refina resultados.",
+      "angulo": "Trabajar con IA sin consumir tokens en pausa",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Detalles técnicos limitados y sin disponibilidad clara",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
+    },
+    {
+      "id": "h23",
+      "titular": "CEO de Anthropic baja riesgo existencial de IA bajo 10%",
+      "resumen": "El director afirmó que la probabilidad de que la IA cause la extinción humana es mucho menor al 10%, sin evidencia pública.",
+      "porque_importa": "Quien programa IA no gana claridad sobre riesgos reales, solo una opinión.",
+      "angulo": "¿Realmente la IA es una amenaza menor de lo que se dice?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/14/el-ceo-de-anthropic-dice-que-la-probabilidad-de-que-la-ia-nos-mate-a-todos-es-mucho-menor-que-el-10/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos verificables.",
+      "naturaleza": "opinion",
+      "titulo_original": "El CEO de Anthropic dice que la probabilidad de que la IA nos mate a todos es \"mucho menor\" que el 10%"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h04",
+    "tesis": "Que un juego como Tetris pueda entorpecer agentes de IA sugiere que la defensa contra ciberataques podría incluir distracciones lúdicas, pero el estudio no muestra cuán eficaz resulta ni en qué contextos. La ausencia de métricas cuantitativas deja abierto cuánto tiempo o cuántas partidas son necesarias para lograr una protección real.",
+    "mirar": "Falta un estudio que mida el impacto de Tetris en ataques reales y que defina protocolos operativos para su uso en entornos de seguridad."
+  },
+  "piezas": {
+    "reel": {
+      "nota": null,
+      "titulo": "",
+      "beats": []
+    },
+    "carrusel": {
+      "nota": null,
+      "titulo": "",
+      "placas": []
+    },
+    "post": {
+      "nota": "h04",
+      "titulo": "Tetris como contraataque a IA maliciosa",
+      "texto": "Investigadores de varias instituciones indicaron que jugar Tetris puede entorpecer a agentes de IA que intentan ejecutar ciberataques.\n\nEn pruebas, los agentes tenían que evaluar la seguridad de un entorno AWS vulnerable. Cuando el juego aparecía como obstáculo, los algoritmos se desviaban o se detenían.\n\nPara quien edita video, esto sugiere que una pausa lúdica podría servir para detectar manipulaciones automáticas antes de que se apliquen a la pieza final.\n\nAún no hay cifras que cuantifiquen la efectividad del método, pero la idea abre la puerta a usar juegos retro como barrera táctica."
+    },
+    "hilo": {
+      "nota": null,
+      "titulo": "",
+      "partes": []
+    },
+    "opencast": {
+      "notas": [],
+      "preguntas": []
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h26",
+      "titular": "MIT lanza AlgoPilot, piloto automático para LLM",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Britannica demanda a Anthropic por uso de sus artículos",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Nvidia lanza Nanolize, reduce código hasta 60%",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "GPT‑6.3 Astra opera escáner microfilm en 20 min",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Agentes IA aplican investigación de gestión y superan al 78 %",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Nuevo plugin de autenticación para Datasette",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "shot-scraper video permite crear clips desde la terminal",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Usuarios de Claude piden más seguridad en IA",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Encuesta de Anthropic muestra miedo a depender de IA",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Adobe conecta Photoshop y Acrobat al agente Muse de Meta",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Nuevo plugin permite iniciar sesión en Datasette con Bluesky",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Ex‑empleados de IA piden regulación al Congreso",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "OpenAI describe modo persistente de Codex",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "OpenAI publica prueba de hipótesis de Riemann de 150 páginas",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Google pausa colaboración con Mercor",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Estudio sugiere Tetris como contraataque a IA maliciosa",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "TechCrunch",
+        "The Verge",
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Tareas abiertas no son muro definitivo para IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "OpenAI no alcanza metas de ingresos en noviembre",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "GPT‑6.3 Astra destaca en animación 2D y 3D",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Estándares buscan compartir contexto IA entre plataformas",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Alan Wake 2 deluxe sube de precio en México",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Taiwán proyecta 13,28 % de crecimiento por IA en 2026",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "CEO de Anthropic baja riesgo existencial de IA bajo 10%",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "Bill Gates critica la autonomía de chatbots de Anthropic",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Hawking advierte sobre IA superhumana",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "John Leguizamo responde a Elon Musk sobre IA en La Odisea",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Videos de IA con estética vikinga circulan en internet",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Rumor: Apple lanzaría gafas inteligentes en 2027",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Descubren poblado alano del siglo V en Madrid",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Google Nano Banana 3: edición con IA",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "fecha": "2026-12-15T04:38:10.699585-03:00",
+  "revisados": 89,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [
+    "openai/gpt-oss-120b: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_generation\":\"{\\\"reel\\\":{\\\"nota\\\":\\\"h63\\\",\\\"titulo\\\":\\\"G"
+  ],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1466
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 937
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h63",
+      "titular": "Google abre Gemini Agent gratis para reservas",
+      "resumen": "Google puso a disposición un agente de Gemini que llama a negocios, agenda citas y compra, y genera informes matutinos a partir del correo y calendario del usuario.",
+      "porque_importa": "Quien maneja la comunicación de una marca podrá automatizar reservas y respuestas sin costo adicional.",
+      "angulo": "Un asistente que ya agenda tus reuniones sin pagar extra.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 5 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/15/google-lanza-un-agente-de-gemini-gratuito-capaz-de-llamar-a-negocios-reservar-citas-y-hacer-compras/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Google lanza un agente de Gemini gratuito capaz de llamar a negocios, reservar citas y hacer compras"
+    },
+    {
+      "id": "h54",
+      "titular": "Skydive permite a ChatGPT controlar tu Mac",
+      "resumen": "OpenAI lanzó Skydive, una capa que hace que ChatGPT ejecute instrucciones en macOS en tiempo real, por texto o voz.",
+      "porque_importa": "Si editás video, podés delegar tareas repetitivas de edición al modelo mientras trabajás.",
+      "angulo": "¿Dejarías que una IA maneje tu escritorio?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 7 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/meet-skydive",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/openai-presenta-skydive-ia-que-controla-tu-computadora-instrucciones-voz-lenguaje-natural",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/14/adios-al-teclado-y-al-raton-openai-crea-un-asistente-que-maneja-la-pc-con-la-voz-se-llama-skydive/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Meet Skydive"
+    },
+    {
+      "id": "h19",
+      "titular": "Apple pospone Siri Recap y Live Rewind",
+      "resumen": "Apple confirmó que las funciones Siri Recap y Live Rewind no llegarán en la próxima actualización y seguirá afinando sus herramientas de Audio Intelligence.",
+      "porque_importa": "Quien produce podcasts deberá esperar a la próxima versión para usar esas funciones de resumen automático.",
+      "angulo": "Siri sigue sin la función de resumen que muchos esperaban.",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 4
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "otro",
+      "titulo_original": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h82",
+      "titular": "Datasette lanza UI para extraer columnas",
+      "resumen": "Simon Willison presentó una nueva interfaz en alpha que permite refactorizar tablas denormalizadas extrayendo columnas en Datasette.",
+      "porque_importa": "A quien administra bases de datos le ahorra tiempo al reorganizar datos sin escribir código manualmente.",
+      "angulo": "Refactorizar datos con un clic, ¿listo para probarlo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 2,
+        "antihype": 5
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Simon Willison, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)"
+    },
+    {
+      "id": "h69",
+      "titular": "Anthropic advierte riesgo de pérdida de control en su IA más potente",
+      "resumen": "Infobae reporta que Anthropic suspendió el entrenamiento de su próximo modelo porque su IA interna ya mejora herramientas sin supervisión humana.",
+      "porque_importa": "Si desarrollás agentes autónomos, la alerta indica que deberás reforzar pruebas de seguridad antes de desplegarlos.",
+      "angulo": "¿Hasta cuándo confiar en IA que se auto‑optimiza?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/14/alerta-en-anthropic-sube-a-incierto-el-riesgo-de-su-ia-mas-potente-ya-no-pueden-garantizar-su-control/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Alerta en Anthropic: sube a “incierto” el riesgo de su IA más potente, ya no pueden garantizar su control"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h05",
+      "titular": "MIXI usa Codex para probar juegos móviles",
+      "resumen": "Un empleado sin experiencia en código conectó un robot a un sensor en una semana usando Codex para crear herramientas internas.",
+      "porque_importa": "Un tester de videojuegos puede acelerar prototipos sin saber programar.",
+      "angulo": "Codex como puente entre diseño y código en equipos sin programadores",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/mixi-codex",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How teams across MIXI build software with Codex"
+    },
+    {
+      "id": "h03",
+      "titular": "OpenAI describe límites a la auto‑mejora de IA",
+      "resumen": "OpenAI publicó un documento explicando que no buscará desarrollar IA con capacidad de mejora recursiva completa.",
+      "porque_importa": "Un investigador de IA necesita saber que la empresa no persigue esa línea para orientar su trabajo.",
+      "angulo": "¿Es suficiente la postura de OpenAI para la seguridad de la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/preserving-human-understanding",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Preserving human understanding in the age of superintelligence"
+    },
+    {
+      "id": "h06",
+      "titular": "Diseñadora transforma ideas en software con Codex",
+      "resumen": "Isabella Wang, diseñadora, utilizó Codex para pasar de un pull request inicial a una animación que los clientes valoran.",
+      "porque_importa": "Un diseñador de UI/UX puede generar componentes funcionales sin depender de desarrolladores.",
+      "angulo": "Cuando el diseño ya no necesita un programador intermedio",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "At CodeRabbit, a designer turns ideas into software with Codex"
+    },
+    {
+      "id": "h07",
+      "titular": "Ollive AI crea capa de seguros para IA con Decisions API",
+      "resumen": "Ollive AI combina Decisions API y Codex para detectar posibles violaciones de IA y probar correcciones.",
+      "porque_importa": "Un responsable de cumplimiento en una fintech podrá usar la API para validar riesgos de modelos internos.",
+      "angulo": "¿Puede una API evitar que la IA cause problemas legales?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Poco detalle técnico, parece marketing de la empresa",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Ollive AI keeps agents in check with the Decisions API and Codex"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h64",
+      "titular": "IA detecta infidelidad oculta en internet",
+      "resumen": "Una IA realizó una investigación tipo detective y encontró pruebas de una infidelidad, con un costo 18 veces menor que un investigador humano.",
+      "porque_importa": "A quien produce contenido de crónica o investigación le muestra una herramienta de bajo costo para rastrear datos online.",
+      "angulo": "¿Deberían los periodistas usar IA para investigar vidas privadas?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/15/una-ia-descubrio-en-internet-una-infidelidad-que-su-protagonista-creia-bien-escondida/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos y verificables sobre la metodología.",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Una IA descubrió en internet una infidelidad que su protagonista creía bien escondida"
+    },
+    {
+      "id": "h76",
+      "titular": "CEO de Anthropic admite desconocer su IA",
+      "resumen": "Dario Amodei compara el funcionamiento de los modelos con cultivar una planta, según CBS.",
+      "porque_importa": "Un responsable de producto de IA debe planear sin garantías técnicas completas.",
+      "angulo": "¿Cómo diseñar con una caja negra?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó El Observador. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "El Observador",
+            "link": "https://www.elobservador.com.uy/bbc-news-mundo/el-jefe-anthropic-dice-que-no-sabemos-como-funcionan-los-modelos-ia-n6067182",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Principalmente cita sin datos verificables.",
+      "naturaleza": "opinion",
+      "titulo_original": "El jefe de Anthropic dice que \"no sabemos cómo funcionan\" los modelos de IA"
+    },
+    {
+      "id": "h04",
+      "titular": "Ensayo: ¿El seguro cubrirá riesgos de IA avanzada?",
+      "resumen": "Dean Ball propone que aseguradoras usen evaluaciones independientes para fijar precios al riesgo de que agentes de IA fronteriza pierdan el control en laboratorios.",
+      "porque_importa": "Quien dirige un laboratorio de IA deberá considerar seguros específicos para sus proyectos de investigación.",
+      "angulo": "¿Deberían los laboratorios de IA comprar seguros contra fugas de control?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es una pieza de opinión. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/is-insurance-the-answer",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta evidencia y es meramente especulativo",
+      "naturaleza": "opinion",
+      "titulo_original": "Is insurance the answer?"
+    },
+    {
+      "id": "h09",
+      "titular": "NVIDIA publica guía sobre inversión en IA",
+      "resumen": "NVIDIA lanzó una entrada de blog que enumera áreas donde las empresas pueden invertir al usar modelos abiertos y plataformas NVIDIA.",
+      "porque_importa": "Le indica a un CTO dónde enfocar presupuesto en IA sin datos concretos de ROI.",
+      "angulo": "¿Vale la pena seguir la hoja de ruta de NVIDIA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta datos concretos, es solo opinión de la empresa",
+      "naturaleza": "otro",
+      "titulo_original": "What Should Companies Invest in When AI Models Keep Getting Better?"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h63",
+    "tesis": "El agente de Gemini permite a quien gestiona la comunicación de una marca automatizar reservas y generar informes sin costo, pero el anuncio no indica ni el nivel de precisión ni la disponibilidad fuera de EE. UU., Canadá, Australia y Corea del Sur.",
+    "mirar": "Confirmar si la herramienta ya está accesible en Uruguay y cuál es la política de privacidad de los datos que procesa."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h63",
+      "titulo": "Google abre Gemini Agent gratis para reservas",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Google lanzó Gemini Agent sin costo.",
+          "pantalla": "Logo de Google y pantalla del agente hablando por teléfono"
+        },
+        {
+          "t": "0:08",
+          "texto": "El agente llama a negocios y agenda citas.",
+          "pantalla": "Animación de llamada y calendario llenándose"
+        },
+        {
+          "t": "0:16",
+          "texto": "También compra productos según tus indicaciones.",
+          "pantalla": "Carrito de compras completándose"
+        },
+        {
+          "t": "0:24",
+          "texto": "Genera un informe matutino con tu correo y agenda.",
+          "pantalla": "Resumen de emails y eventos en pantalla"
+        },
+        {
+          "t": "0:32",
+          "texto": "Quien maneja la comunicación de una marca puede automatizar reservas y respuestas.",
+          "pantalla": "Ejemplo de un community manager recibiendo notificaciones automáticas"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h54",
+      "titulo": "Skydive permite a ChatGPT controlar tu Mac",
+      "placas": [
+        "OpenAI lanzó Skydive, una capa que conecta ChatGPT con macOS.",
+        "Podés dar instrucciones por texto o voz y el modelo ejecuta acciones en tiempo real.",
+        "Sirve para abrir apps, mover archivos o aplicar filtros en edición de video.",
+        "Permite ejecutar acciones mediante comandos de texto o voz, sin depender de atajos de teclado.",
+        "Ideal para quien edita video y quiere delegar tareas repetitivas.",
+        "Probá la herramienta y observá cómo tu escritorio responde al pensamiento."
+      ]
+    },
+    "post": {
+      "nota": "h19",
+      "titulo": "Apple pospone Siri Recap y Live Rewind",
+      "texto": "Apple confirmó que Siri Recap y Live Rewind no llegarán en la próxima actualización.\n\nQuien produce podcasts tendrá que esperar a una versión futura para usar el resumen automático.\n\nLa compañía sigue afinando sus herramientas de Audio Intelligence antes de lanzar esas funciones.\n\n¿Te parece razonable que Apple retrase funciones tan esperadas?"
+    },
+    "hilo": {
+      "nota": "h63",
+      "titulo": "Gemini Agent: ¿Qué puede hacer por tu marca?",
+      "partes": [
+        "Google puso a disposición Gemini Agent gratis en EE. UU., Canadá, Australia y Corea del Sur.\n\nEl agente llama a negocios, agenda citas y compra productos según tus indicaciones.\n\nTambién compila un informe matutino usando tu correo y calendario.\n\nPara quien maneja la comunicación de una marca, eso significa automatizar reservas y respuestas sin costo adicional.\n\n¿Ya probaste a delegar la agenda a una IA?"
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h54",
+        "h19"
+      ],
+      "preguntas": [
+        "¿Confiarías en una IA para abrir y cerrar aplicaciones mientras editás video?",
+        "¿Qué riesgos ves al delegar la compra de productos a un asistente automático?",
+        "¿Cómo afecta el retraso de Siri Recap a tu flujo de trabajo en podcasts?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 1,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h63",
+      "titular": "Google abre Gemini Agent gratis para reservas",
+      "total": 15,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae",
+        "TechCrunch",
+        "Wired",
+        "Hipertextual",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h82",
+      "titular": "Datasette lanza UI para extraer columnas",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h69",
+      "titular": "Anthropic advierte riesgo de pérdida de control en su IA más potente",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h54",
+      "titular": "Skydive permite a ChatGPT controlar tu Mac",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI",
+        "Hipertextual",
+        "TechCrunch",
+        "The Verge",
+        "Xataka México",
+        "Infobae",
+        "Xataka",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h68",
+      "titular": "44 % de empresas colombianas frenan digitalización por falta de talento",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h59",
+      "titular": "Ingeniero deja Google por IA militar",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h84",
+      "titular": "sqlite-utils 4.4 añade callback antes de swap",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h67",
+      "titular": "ChatGPT permite bloquear chats con PIN de 4 dígitos",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h57",
+      "titular": "LG certifica IA de robots bajo norma UL 3115",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Apple pospone Siri Recap y Live Rewind",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch",
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "MIXI usa Codex para probar juegos móviles",
+      "total": 11,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "OpenAI describe límites a la auto‑mejora de IA",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Diseñadora transforma ideas en software con Codex",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "OpenAI integra modo \"Work\" en ChatGPT estándar",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Perplexity alcanza valoración de $35 mil millones",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h66",
+      "titular": "IA encarece autos nuevos hasta 300 dólares en 2027",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h76",
+      "titular": "CEO de Anthropic admite desconocer su IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "El Observador"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Ollive AI crea capa de seguros para IA con Decisions API",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Oracle asegura financiación total para IA hasta 2030",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h64",
+      "titular": "IA detecta infidelidad oculta en internet",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI y NORAD lanzan actividades navideñas IA",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "NVIDIA publica guía sobre inversión en IA",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Ensayo: ¿El seguro cubrirá riesgos de IA avanzada?",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Expertos critican a Altman y Amodei sobre IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Programmatic Inference: investigación de Hugging Face",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h83",
+      "titular": "Sarah Drasner habla de IA y WASM",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Fan‑films IA pierden encanto humano",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h60",
+      "titular": "Samsung muestra refrigerador con pantalla en CES 2027",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h62",
+      "titular": "Infobae enumera prioridades de atención al cliente IA 2027",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Cubo de plástico de 19 L genera hype en redes",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    }
+  ]
+}

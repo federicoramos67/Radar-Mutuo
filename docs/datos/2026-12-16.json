@@ -1,0 +1,1002 @@
+{
+  "fecha": "2026-12-16T01:44:10.822354-03:00",
+  "revisados": 110,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1470
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 939
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h90",
+      "titular": "Lyria 4 crea y edita música por partes",
+      "resumen": "Google presentó Lyria 4, que genera canciones y modifica letras o instrumentos sin alterar la voz del cantante, marcando cada pista con huella digital.",
+      "porque_importa": "Un productor musical puede generar arreglos y corregir voces sin volver a grabar todo el tema.",
+      "angulo": "IA que reescribe tu canción manteniendo la voz original",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/16/google-lanzo-lyria-4-una-ia-que-crea-canciones-y-edita-letras-o-instrumentos-por-partes/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Google lanzó Lyria 4, una IA que crea canciones y edita letras o instrumentos por partes"
+    },
+    {
+      "id": "h46",
+      "titular": "Muse AI llega a Windows",
+      "resumen": "Meta lanzó la app de Muse para Windows y la puso en Microsoft Store, tras anunciarla en octubre.",
+      "porque_importa": "Si editás video, podés usar Muse directamente en tu PC sin pasar por el navegador.",
+      "angulo": "Una app de IA creativa ya está en tu escritorio Windows",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 3 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/15/meta-lanza-una-ia-para-windows-que-maneja-el-pc-y-edita-archivos-por-ti/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Muse AI now has a Windows app"
+    },
+    {
+      "id": "h43",
+      "titular": "Gemini gratis para usar el PC en Mac",
+      "resumen": "Google habilitó el uso gratuito de Gemini para tareas repetitivas en macOS, con vista previa en tiempo real desde el chat.",
+      "porque_importa": "Un programador puede delegar la extracción de datos de PDFs a Gemini sin pagar extra.",
+      "angulo": "Automatizá tareas de escritorio con Gemini sin costo",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 4
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Gemini’s computer use is now free on Mac"
+    },
+    {
+      "id": "h42",
+      "titular": "Gemini agent disponible en cuatro países",
+      "resumen": "Google abre el nuevo agente Gemini en EE UU, Canadá, Australia y Corea del Sur.",
+      "porque_importa": "Un community manager en esos mercados podrá probar el agente para generar contenidos rápidamente.",
+      "angulo": "El agente de Google se expande, pero sin datos de rendimiento",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 2 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta información concreta sobre funcionalidades o resultados",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Google’s new Gemini agent takes on Muse and Instinct"
+    },
+    {
+      "id": "h15",
+      "titular": "Diffusers.js permite generar imágenes en el navegador",
+      "resumen": "Hugging Face lanzó Diffusers.js, una librería para crear imágenes, video y música localmente en el navegador sin servidor.",
+      "porque_importa": "Un creador de contenido podrá producir assets sin depender de la nube.",
+      "angulo": "Generación offline de medios con IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: Hugging Face. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/diffusersjs",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Introducing Diffusers.js: local image, video and music generation in your browser"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h85",
+      "titular": "Robot Phone de HONOR con cámara de 200 MP y IA de seguimiento",
+      "resumen": "El dispositivo incluye brazo robótico, estabilización mecánica y IA que sigue a una persona mientras graba",
+      "porque_importa": "Quien edita video gana tiempo al no tener que estabilizar ni seguir manualmente al sujeto",
+      "angulo": "Grabá con un solo movimiento y dejá que la IA siga al talento",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/16/el-robot-phone-de-honor-en-la-premier-de-avengers-doomsday-capto-a-robert-downey-jr-paul-rudd-y-florence-pugh/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "El Robot Phone de HONOR en la premier de Avengers Doomsday: captó a Robert Downey Jr., Paul Rudd y Florence Pugh"
+    },
+    {
+      "id": "h100",
+      "titular": "Fly Sprites 2.0 lanza sandbox para ejecución de código",
+      "resumen": "Fly.io publica Sprites 2.0, una versión mejorada del entorno sandbox usado por Datasette Agent",
+      "porque_importa": "Quien programa APIs puede probar código aislado sin riesgo de afectar su infraestructura",
+      "angulo": "Sandbox robusto para devs que buscan seguridad y rapidez",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Simon Willison, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h02",
+      "titular": "GPT‑6 prueba vulnerabilidad HTTP/2",
+      "resumen": "OpenAI usó GPT‑6 Cyber y programación dinámica para evaluar una falla en NGINX HTTP/2, indicando que algunas vulnerabilidades pueden ser más explotables.",
+      "porque_importa": "Un dev de seguridad podrá usar IA para priorizar parches de forma más precisa.",
+      "angulo": "IA como asistente de pentesting: ¿una nueva herramienta o un riesgo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/dynamic-weird-machine-programming",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Dynamic Weird Machine Programming"
+    },
+    {
+      "id": "h06",
+      "titular": "Skydive permite a ChatGPT controlar tu Mac",
+      "resumen": "OpenAI presentó Skydive, que permite a ChatGPT ejecutar comandos en macOS mediante texto o voz.",
+      "porque_importa": "Quien programa en Mac puede delegar tareas repetitivas a la IA y ahorrar tiempo.",
+      "angulo": "ChatGPT ahora actúa como asistente de escritorio",
+      "formato": "reel",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/meet-skydive",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Meet Skydive"
+    },
+    {
+      "id": "h04",
+      "titular": "Meesho automatiza revisión de pull requests de bajo riesgo",
+      "resumen": "Meesho usa GPT‑6.1 y el SDK Codex para que su sistema de revisión marque bugs probados y eleve cambios de alto riesgo a humanos.",
+      "porque_importa": "Un desarrollador junior podrá delegar la revisión de cambios simples a la IA.",
+      "angulo": "IA que filtra código antes de que lo vea el equipo",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How Meesho lets AI clear low-risk pull requests"
+    },
+    {
+      "id": "h07",
+      "titular": "Ensayo sobre seguros para IA de frontera",
+      "resumen": "Dean Ball propone que aseguradoras usen evaluaciones independientes para fijar precios a riesgos de IA avanzadas.",
+      "porque_importa": "Quien gestiona riesgos en una fintech podrá considerar seguros específicos para proyectos de IA.",
+      "angulo": "¿Puede el seguro cubrir la pérdida de control de IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es una pieza de opinión. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/is-insurance-the-answer",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta datos concretos, es una reflexión",
+      "naturaleza": "opinion",
+      "titulo_original": "Is insurance the answer?"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h03",
+      "titular": "Uso empresarial de IA se duplica en 2026",
+      "resumen": "OpenAI indica que la adopción de IA en empresas creció más del 100 % en 2026 y que la brecha entre compañías se amplía.",
+      "porque_importa": "Un director de innovación verá la presión para acelerar su plan de IA.",
+      "angulo": "El ritmo de adopción que separa a los líderes",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/enterprise-ai-in-2027",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "cifras sin fuente verificable, tono de marketing",
+      "naturaleza": "investigacion",
+      "titulo_original": "AI use is accelerating. So is the gap between companies."
+    },
+    {
+      "id": "h87",
+      "titular": "170 escritores piden que IA no se etiquete como “libro”",
+      "resumen": "Los autores exigen que plataformas dejen de llamar contenido generado por IA “libros”, tras polémica con la novela de Thélyson Orélien",
+      "porque_importa": "Quien publica contenido digital deberá aclarar la autoría para evitar confusiones con lectores",
+      "angulo": "¿Debería redefinirse la categoría “libro” en la era de la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/16/170-escritores-exigen-que-las-plataformas-dejen-de-llamar-libros-al-contenido-generado-por-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Mayor carga de opinión que dato concreto",
+      "naturaleza": "opinion",
+      "titulo_original": "170 escritores exigen que las plataformas dejen de llamar “libros” al contenido generado por IA"
+    },
+    {
+      "id": "h01",
+      "titular": "El costo del consejo con IA superinteligente",
+      "resumen": "OpenAI y autores discuten que seguir una recomendación de IA sigue costando tiempo y juicio humano.",
+      "porque_importa": "Quien programa IA debe considerar que siempre habrá una fase de validación humana.",
+      "angulo": "¿Vale la pena delegar decisiones a una IA sin perder control?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es una pieza de opinión. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/the-judgement-bubble",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayor reflexión que hecho.",
+      "naturaleza": "opinion",
+      "titulo_original": "The judgement bubble"
+    },
+    {
+      "id": "h14",
+      "titular": "Modelos tabulares adaptados a dominios",
+      "resumen": "Hugging Face presenta modelos fundacionales tabulares robustos y adaptados a dominios específicos, sin publicar métricas.",
+      "porque_importa": "Un analista de datos podrá usar un modelo preentrenado para su sector sin entrenar desde cero.",
+      "angulo": "Tablas y IA: ¿un modelo listo para tu industria?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de resultados cuantitativos.",
+      "naturaleza": "investigacion",
+      "titulo_original": "Building Robust and Domain-Adapted Tabular Foundation Models"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h90",
+    "tesis": "Lyria 4 permite a un productor musical crear arreglos y corregir voces sin volver a grabar, pero el anuncio no indica el costo ni la disponibilidad de la herramienta. La ausencia de datos sobre precios y requisitos de hardware deja fuera a los estudios con presupuestos limitados.",
+    "mirar": "Buscar si Google publica pronto información sobre el modelo de precios o los requisitos de procesamiento para usar Lyria 4 en producción."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h46",
+      "titulo": "Muse AI llega a Windows",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Meta lanzó la app de Muse para Windows y la puso en Microsoft Store.",
+          "pantalla": "Logo de Meta y captura de la página de la Store"
+        },
+        {
+          "t": "0:07",
+          "texto": "La app ya está disponible para descargar desde la Store.",
+          "pantalla": "Pantalla de descarga en la Store"
+        },
+        {
+          "t": "0:14",
+          "texto": "Si editás video, podés abrir Muse directamente en tu PC y usar sus funciones creativas.",
+          "pantalla": "Editor de video con la ventana de Muse abierta"
+        },
+        {
+          "t": "0:22",
+          "texto": "La versión para Windows llega meses después de la de Mac, anunciada en octubre.",
+          "pantalla": "Línea de tiempo con fechas de lanzamientos"
+        },
+        {
+          "t": "0:30",
+          "texto": "Podés usar la herramienta en tu PC sin necesidad de abrirla en el navegador.",
+          "pantalla": "Usuario trabajando con Muse en la app"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h90",
+      "titulo": "Lyria 4 crea y edita música por partes",
+      "placas": [
+        "Google presentó Lyria 4, una IA que genera canciones y modifica letras o instrumentos sin cambiar la voz del cantante.",
+        "Cada pista lleva una huella digital que la identifica.",
+        "Un productor musical puede generar arreglos y corregir voces sin volver a grabar todo el tema.",
+        "La IA permite traducir letras manteniendo la voz original.",
+        "Se plantea como colaborador creativo en todo el proceso de producción."
+      ]
+    },
+    "post": {
+      "nota": "h43",
+      "titulo": "Gemini gratis para usar el PC en Mac",
+      "texto": "Google abrió el uso gratuito de Gemini para tareas repetitivas en macOS.\n\nAhora podés pedirle a Gemini que extraiga datos de PDFs, llene formularios web o edite fotos sin costo adicional.\n\nEl AI trabaja en una ventana de fondo y muestra una vista previa en tiempo real desde el chat.\n\nPara un programador, esto significa delegar tareas de escritorio sin pagar extra.\n\nProbá la app Gemini en tu Mac y observá cómo automatiza el trabajo tedioso."
+    },
+    "hilo": {
+      "nota": "h42",
+      "titulo": "Gemini agent disponible en cuatro países",
+      "partes": [
+        "Google anunció que el nuevo agente Gemini está disponible en EE UU, Canadá, Australia y Corea del Sur.",
+        "El agente compite con Muse de Meta y con Instinct, ofreciendo generación de contenido y respuestas en tiempo real.",
+        "Para community managers en esos mercados, es una opción para crear posts, ideas de campaña y respuestas rápidas.",
+        "Google no publicó datos de uso ni de rendimiento del agente en los nuevos países.",
+        "Queda abierto ver cómo se adopta y qué diferencias ofrece frente a las herramientas de Meta."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h15",
+        "h90"
+      ],
+      "preguntas": [
+        "¿Qué limitaciones encontraste al generar imágenes o música directamente en el navegador con Diffusers.js?",
+        "¿Cómo afecta la huella digital de cada pista en Lyria 4 a la gestión de derechos de autor?",
+        "¿Creés que la generación offline de contenido reducirá la dependencia de la nube en tu flujo de trabajo?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 2,
+    "corregidas": 2,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h90",
+      "titular": "Lyria 4 crea y edita música por partes",
+      "total": 15,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae",
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h85",
+      "titular": "Robot Phone de HONOR con cámara de 200 MP y IA de seguimiento",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "Muse AI llega a Windows",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge",
+        "Hipertextual",
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h100",
+      "titular": "Fly Sprites 2.0 lanza sandbox para ejecución de código",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Gemini gratis para usar el PC en Mac",
+      "total": 13,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h84",
+      "titular": "IA se distrae con videojuegos en pruebas de ciberseguridad",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Gemini agent disponible en cuatro países",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch",
+        "Wired"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "GPT‑6 prueba vulnerabilidad HTTP/2",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "Diffusers.js permite generar imágenes en el navegador",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Skydive permite a ChatGPT controlar tu Mac",
+      "total": 10,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Meesho automatiza revisión de pull requests de bajo riesgo",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Phonon abre tres TTS de 12‑22 MB",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Ensayo sobre seguros para IA de frontera",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h86",
+      "titular": "Wikimedia ve triplicar precios de RAM y componentes",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h87",
+      "titular": "170 escritores piden que IA no se etiquete como “libro”",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Robot Ash controla brazo con Jetson 8 GB",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "NVIDIA publica guía de inversión en modelos de IA",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "Meta lanza Muse en iOS solo para India",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Uso empresarial de IA se duplica en 2026",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "El costo del consejo con IA superinteligente",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Modelos tabulares adaptados a dominios",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h89",
+      "titular": "ONU enumera 10 riesgos de IA para menores",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Google publica datos de uso real de IA",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Google revela 60 M de interacciones IA",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "OpenAI y NORAD lanzan actividades navideñas",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h88",
+      "titular": "Predicciones 2027: emociones e IA en vacaciones colombianas",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Google Research 2026 agenda anunciada",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "NVIDIA presenta modelo Kumo‑Labs Tabular",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Google Flow lanza agente creativo",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Gemini 4 apoya investigación científica",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Google AI"
+      ]
+    }
+  ]
+}

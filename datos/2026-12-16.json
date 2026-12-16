@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-16T01:44:10.822354-03:00",
-  "revisados": 110,
+  "fecha": "2026-12-16T16:54:45.005120-03:00",
+  "revisados": 107,
   "con_modelo": true,
   "modelos": [
     "openai/gpt-oss-120b (Groq)"
@@ -12,7 +12,7 @@
       "nombre": "OpenAI",
       "tipo": "oficial",
       "ok": true,
-      "items": 1470
+      "items": 1472
     },
     {
       "nombre": "Google AI",
@@ -23,14 +23,14 @@
     {
       "nombre": "Google DeepMind",
       "tipo": "oficial",
-      "ok": false,
-      "error": "ParseError"
+      "ok": true,
+      "items": 100
     },
     {
       "nombre": "Hugging Face",
       "tipo": "oficial",
       "ok": true,
-      "items": 939
+      "items": 941
     },
     {
       "nombre": "NVIDIA",
@@ -143,11 +143,11 @@
   ],
   "publicables": [
     {
-      "id": "h90",
-      "titular": "Lyria 4 crea y edita música por partes",
-      "resumen": "Google presentó Lyria 4, que genera canciones y modifica letras o instrumentos sin alterar la voz del cantante, marcando cada pista con huella digital.",
-      "porque_importa": "Un productor musical puede generar arreglos y corregir voces sin volver a grabar todo el tema.",
-      "angulo": "IA que reescribe tu canción manteniendo la voz original",
+      "id": "h30",
+      "titular": "Adobe permite desactivar IA en Photoshop y Lightroom",
+      "resumen": "Adobe añadió una opción para apagar funciones como Generative Fill tras quejas de fotógrafos sobre autenticidad.",
+      "porque_importa": "Un fotógrafo podrá evitar que la IA modifique sus imágenes sin su consentimiento.",
+      "angulo": "Control total sobre la IA en tus ediciones fotográficas.",
       "formato": "post",
       "puntos": {
         "senal": 4,
@@ -158,30 +158,35 @@
       "total": 15,
       "verificacion": {
         "estado": "verificada",
-        "motivo": "Corroborada por 2 medios independientes.",
+        "motivo": "Corroborada por 3 medios independientes.",
         "fuentes": [
           {
-            "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/16/google-lanzo-lyria-4-una-ia-que-crea-canciones-y-edita-letras-o-instrumentos-por-partes/",
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
             "tipo": "medio"
           },
           {
             "nombre": "Hipertextual",
-            "link": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+            "link": "https://hipertextual.com/inteligencia-artificial/adobe-desactivar-ia-photoshop-lightroom/",
             "tipo": "medio"
           }
         ]
       },
       "descarte": "",
       "naturaleza": "lanzamiento",
-      "titulo_original": "Google lanzó Lyria 4, una IA que crea canciones y edita letras o instrumentos por partes"
+      "titulo_original": "Adobe will let Photoshop and Lightroom users turn off generative AI"
     },
     {
-      "id": "h46",
-      "titular": "Muse AI llega a Windows",
-      "resumen": "Meta lanzó la app de Muse para Windows y la puso en Microsoft Store, tras anunciarla en octubre.",
-      "porque_importa": "Si editás video, podés usar Muse directamente en tu PC sin pasar por el navegador.",
-      "angulo": "Una app de IA creativa ya está en tu escritorio Windows",
+      "id": "h44",
+      "titular": "Google revierte política de IA obligatoria en escuelas",
+      "resumen": "Google anunció que ya no exigirá resúmenes de IA en productos educativos, tras acuerdo con la FTC.",
+      "porque_importa": "Un director de tecnología escolar podrá decidir si usa IA en sus aulas sin presión externa.",
+      "angulo": "La FTC obliga a Google a ceder el control a las escuelas.",
       "formato": "post",
       "puntos": {
         "senal": 4,
@@ -192,35 +197,30 @@
       "total": 14,
       "verificacion": {
         "estado": "verificada",
-        "motivo": "Corroborada por 3 medios independientes.",
+        "motivo": "Corroborada por 2 medios independientes.",
         "fuentes": [
           {
             "nombre": "The Verge",
-            "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+            "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
             "tipo": "medio"
           },
           {
-            "nombre": "Hipertextual",
-            "link": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
-            "tipo": "medio"
-          },
-          {
-            "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/15/meta-lanza-una-ia-para-windows-que-maneja-el-pc-y-edita-archivos-por-ti/",
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
             "tipo": "medio"
           }
         ]
       },
       "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "Muse AI now has a Windows app"
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Google scraps plan to force schools to allow AI summaries to use search"
     },
     {
-      "id": "h43",
-      "titular": "Gemini gratis para usar el PC en Mac",
-      "resumen": "Google habilitó el uso gratuito de Gemini para tareas repetitivas en macOS, con vista previa en tiempo real desde el chat.",
-      "porque_importa": "Un programador puede delegar la extracción de datos de PDFs a Gemini sin pagar extra.",
-      "angulo": "Automatizá tareas de escritorio con Gemini sin costo",
+      "id": "h48",
+      "titular": "Gemini gratuito para uso de computadora en macOS",
+      "resumen": "Google habilitó Gemini para ejecutar tareas repetitivas en macOS sin costo, con vista previa en tiempo real desde el chat.",
+      "porque_importa": "Un editor de video podrá delegar la extracción de datos de PDFs a Gemini y ahorrar tiempo.",
+      "angulo": "IA de escritorio sin pagar: ¿una ventaja real?",
       "formato": "post",
       "puntos": {
         "senal": 4,
@@ -250,76 +250,136 @@
       "titulo_original": "Gemini’s computer use is now free on Mac"
     },
     {
-      "id": "h42",
-      "titular": "Gemini agent disponible en cuatro países",
-      "resumen": "Google abre el nuevo agente Gemini en EE UU, Canadá, Australia y Corea del Sur.",
-      "porque_importa": "Un community manager en esos mercados podrá probar el agente para generar contenidos rápidamente.",
-      "angulo": "El agente de Google se expande, pero sin datos de rendimiento",
+      "id": "h43",
+      "titular": "Meta lanza Muse en sus gafas inteligentes en EE UU",
+      "resumen": "Meta empezó a probar Muse, un asistente de voz, en sus gafas AI en EE UU como beta, permite activar el dispositivo con su nombre.",
+      "porque_importa": "Un creador de contenido que usa gafas podrá activar recordatorios sin tocar el dispositivo.",
+      "angulo": "Gafas que escuchan tu nombre: ¿próxima moda o experimento?",
       "formato": "post",
       "puntos": {
         "senal": 3,
         "impacto": 2,
-        "conversacion": 2,
+        "conversacion": 3,
         "antihype": 3
       },
-      "total": 10,
+      "total": 11,
       "verificacion": {
         "estado": "verificada",
         "motivo": "Corroborada por 2 medios independientes.",
         "fuentes": [
           {
-            "nombre": "TechCrunch",
-            "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
             "tipo": "medio"
           },
           {
-            "nombre": "Wired",
-            "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/delegar-tu-rutina-muse-tiene-precio-agente-meta-sabe-casi-todo-ti-quienes-te-rodean",
             "tipo": "medio"
           }
         ]
       },
-      "descarte": "Falta información concreta sobre funcionalidades o resultados",
+      "descarte": "Solo beta en EE UU, alcance limitado.",
       "naturaleza": "lanzamiento",
-      "titulo_original": "Google’s new Gemini agent takes on Muse and Instinct"
+      "titulo_original": "You can talk to Muse on Meta’s AI smart glasses now"
     },
     {
-      "id": "h15",
-      "titular": "Diffusers.js permite generar imágenes en el navegador",
-      "resumen": "Hugging Face lanzó Diffusers.js, una librería para crear imágenes, video y música localmente en el navegador sin servidor.",
-      "porque_importa": "Un creador de contenido podrá producir assets sin depender de la nube.",
-      "angulo": "Generación offline de medios con IA",
+      "id": "h12",
+      "titular": "Gemini Decision 2, nuevo modelo de decisiones",
+      "resumen": "DeepMind lanza Gemini Decision 2, un modelo orientado a decisiones estratégicas.",
+      "porque_importa": "Un analista de datos podrá probar el modelo para automatizar evaluaciones de riesgo.",
+      "angulo": "Un modelo de IA que ayuda a decidir, no a adivinar",
       "formato": "post",
       "puntos": {
-        "senal": 2,
-        "impacto": 3,
-        "conversacion": 2,
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
         "antihype": 3
       },
-      "total": 10,
+      "total": 11,
       "verificacion": {
         "estado": "verificada",
-        "motivo": "Fuente primaria: Hugging Face. Es un lanzamiento con datos concretos.",
+        "motivo": "Fuente primaria: Google DeepMind. Es un lanzamiento con datos concretos.",
         "fuentes": [
           {
-            "nombre": "Hugging Face",
-            "link": "https://huggingface.co/blog/diffusersjs",
+            "nombre": "Google DeepMind",
+            "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
             "tipo": "oficial"
           }
         ]
       },
       "descarte": "",
       "naturaleza": "lanzamiento",
-      "titulo_original": "Introducing Diffusers.js: local image, video and music generation in your browser"
+      "titulo_original": "Gemini Decision 2: A frontier decision model"
     }
   ],
   "sin_confirmar": [
     {
-      "id": "h85",
-      "titular": "Robot Phone de HONOR con cámara de 200 MP y IA de seguimiento",
-      "resumen": "El dispositivo incluye brazo robótico, estabilización mecánica y IA que sigue a una persona mientras graba",
-      "porque_importa": "Quien edita video gana tiempo al no tener que estabilizar ni seguir manualmente al sujeto",
-      "angulo": "Grabá con un solo movimiento y dejá que la IA siga al talento",
+      "id": "h84",
+      "titular": "Autor demanda a Snowflake por entrenar IA con libros pirateados",
+      "resumen": "Un escritor acusa a Snowflake de usar 200 000 libros sin licencia para entrenar su modelo Arctic; es la segunda demanda similar.",
+      "porque_importa": "Un editor verá riesgos legales al usar contenidos sin derechos en entrenamientos de IA.",
+      "angulo": "¿Hasta dónde llega la responsabilidad de las empresas de IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/16/escritor-demanda-a-snowflake-por-entrenar-su-ia-arctic-con-casi-200000-libros-pirateados/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Escritor demanda a Snowflake por entrenar su IA Arctic con casi 200.000 libros pirateados"
+    },
+    {
+      "id": "h81",
+      "titular": "ONU lista diez riesgos de IA para niños",
+      "resumen": "Un panel científico de la ONU publicó diez riesgos que la IA representa para la infancia, desde explotación sexual hasta dependencia emocional.",
+      "porque_importa": "Quien diseña contenidos para menores debe revisar si sus herramientas de IA generan esos riesgos.",
+      "angulo": "¿Cómo proteger a los niños de la IA en la práctica?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/16/onu-diez-riesgos-inteligencia-artificial-ninos/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "La ONU identifica diez formas en que la IA pone en riesgo a los niños, de la explotación sexual a la dependencia emocional"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h05",
+      "titular": "Meesho usa IA para filtrar pull requests de bajo riesgo",
+      "resumen": "Meesho implementó un sistema basado en GPT‑6.1 que revisa código y marca cambios de alto riesgo para humanos.",
+      "porque_importa": "Un desarrollador podrá confiar en la IA para aprobar cambios menores y ahorrar tiempo.",
+      "angulo": "IA que revisa código sin reemplazar al programador",
       "formato": "post",
       "puntos": {
         "senal": 4,
@@ -328,124 +388,6 @@
         "antihype": 4
       },
       "total": 15,
-      "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
-        "fuentes": [
-          {
-            "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/16/el-robot-phone-de-honor-en-la-premier-de-avengers-doomsday-capto-a-robert-downey-jr-paul-rudd-y-florence-pugh/",
-            "tipo": "medio"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "El Robot Phone de HONOR en la premier de Avengers Doomsday: captó a Robert Downey Jr., Paul Rudd y Florence Pugh"
-    },
-    {
-      "id": "h100",
-      "titular": "Fly Sprites 2.0 lanza sandbox para ejecución de código",
-      "resumen": "Fly.io publica Sprites 2.0, una versión mejorada del entorno sandbox usado por Datasette Agent",
-      "porque_importa": "Quien programa APIs puede probar código aislado sin riesgo de afectar su infraestructura",
-      "angulo": "Sandbox robusto para devs que buscan seguridad y rapidez",
-      "formato": "post",
-      "puntos": {
-        "senal": 4,
-        "impacto": 3,
-        "conversacion": 3,
-        "antihype": 4
-      },
-      "total": 14,
-      "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo aparece en Simon Willison, que es un agregador. Falta un medio o la fuente original.",
-        "fuentes": [
-          {
-            "nombre": "Simon Willison",
-            "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-            "tipo": "comunidad"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
-    }
-  ],
-  "comunicados": [
-    {
-      "id": "h02",
-      "titular": "GPT‑6 prueba vulnerabilidad HTTP/2",
-      "resumen": "OpenAI usó GPT‑6 Cyber y programación dinámica para evaluar una falla en NGINX HTTP/2, indicando que algunas vulnerabilidades pueden ser más explotables.",
-      "porque_importa": "Un dev de seguridad podrá usar IA para priorizar parches de forma más precisa.",
-      "angulo": "IA como asistente de pentesting: ¿una nueva herramienta o un riesgo?",
-      "formato": "post",
-      "puntos": {
-        "senal": 3,
-        "impacto": 2,
-        "conversacion": 3,
-        "antihype": 2
-      },
-      "total": 10,
-      "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
-        "fuentes": [
-          {
-            "nombre": "OpenAI",
-            "link": "https://openai.com/index/dynamic-weird-machine-programming",
-            "tipo": "oficial"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "Dynamic Weird Machine Programming"
-    },
-    {
-      "id": "h06",
-      "titular": "Skydive permite a ChatGPT controlar tu Mac",
-      "resumen": "OpenAI presentó Skydive, que permite a ChatGPT ejecutar comandos en macOS mediante texto o voz.",
-      "porque_importa": "Quien programa en Mac puede delegar tareas repetitivas a la IA y ahorrar tiempo.",
-      "angulo": "ChatGPT ahora actúa como asistente de escritorio",
-      "formato": "reel",
-      "puntos": {
-        "senal": 2,
-        "impacto": 3,
-        "conversacion": 3,
-        "antihype": 2
-      },
-      "total": 10,
-      "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
-        "fuentes": [
-          {
-            "nombre": "OpenAI",
-            "link": "https://openai.com/index/meet-skydive",
-            "tipo": "oficial"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "Meet Skydive"
-    },
-    {
-      "id": "h04",
-      "titular": "Meesho automatiza revisión de pull requests de bajo riesgo",
-      "resumen": "Meesho usa GPT‑6.1 y el SDK Codex para que su sistema de revisión marque bugs probados y eleve cambios de alto riesgo a humanos.",
-      "porque_importa": "Un desarrollador junior podrá delegar la revisión de cambios simples a la IA.",
-      "angulo": "IA que filtra código antes de que lo vea el equipo",
-      "formato": "post",
-      "puntos": {
-        "senal": 2,
-        "impacto": 3,
-        "conversacion": 2,
-        "antihype": 2
-      },
-      "total": 9,
       "verificacion": {
         "estado": "comunicado",
         "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
@@ -462,108 +404,137 @@
       "titulo_original": "How Meesho lets AI clear low-risk pull requests"
     },
     {
-      "id": "h07",
-      "titular": "Ensayo sobre seguros para IA de frontera",
-      "resumen": "Dean Ball propone que aseguradoras usen evaluaciones independientes para fijar precios a riesgos de IA avanzadas.",
-      "porque_importa": "Quien gestiona riesgos en una fintech podrá considerar seguros específicos para proyectos de IA.",
-      "angulo": "¿Puede el seguro cubrir la pérdida de control de IA?",
+      "id": "h01",
+      "titular": "Deutsche Telekom prueba traducción en tiempo real",
+      "resumen": "Usa modelos de OpenAI y Codex para traducir llamadas telefónicas al instante.",
+      "porque_importa": "Quien gestiona la comunicación de una marca podrá atender clientes en varios idiomas sin esperar a un traductor.",
+      "angulo": "La telefonía se vuelve multilingüe en tiempo real",
       "formato": "post",
       "puntos": {
-        "senal": 2,
-        "impacto": 2,
+        "senal": 3,
+        "impacto": 3,
         "conversacion": 3,
         "antihype": 2
       },
-      "total": 9,
+      "total": 11,
       "verificacion": {
         "estado": "comunicado",
-        "motivo": "Lo dijo OpenAI en su propio blog y es una pieza de opinión. Ningún medio independiente lo cubrió todavía.",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
         "fuentes": [
           {
             "nombre": "OpenAI",
-            "link": "https://openai.com/index/is-insurance-the-answer",
+            "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
             "tipo": "oficial"
           }
         ]
       },
-      "descarte": "Falta datos concretos, es una reflexión",
-      "naturaleza": "opinion",
-      "titulo_original": "Is insurance the answer?"
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How Deutsche Telekom turns conversation into connection"
+    },
+    {
+      "id": "h02",
+      "titular": "Brex prueba Daybreak para revisar seguridad",
+      "resumen": "Brex evalúa la herramienta Daybreak en revisiones de seguridad de aplicaciones, según su Head of Trust.",
+      "porque_importa": "Los ingenieros de seguridad ganan una forma de priorizar alertas más rápido.",
+      "angulo": "Una startup acelera sus auditorías de seguridad con IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "How Brex is testing Daybreak to speed up security reviews"
+    },
+    {
+      "id": "h11",
+      "titular": "Lyria 4 amplía generación musical colaborativa",
+      "resumen": "DeepMind presenta Lyria 4, una herramienta que permite co‑producción musical con IA.",
+      "porque_importa": "Productores y compositores podrán crear pistas junto a la IA, reduciendo tiempo de composición.",
+      "angulo": "La IA pasa de generar música a co‑producirla",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google DeepMind en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google DeepMind",
+            "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Lyria 4: Evolving music generation into co-production"
     }
   ],
   "descartados": [
     {
       "id": "h03",
-      "titular": "Uso empresarial de IA se duplica en 2026",
-      "resumen": "OpenAI indica que la adopción de IA en empresas creció más del 100 % en 2026 y que la brecha entre compañías se amplía.",
-      "porque_importa": "Un director de innovación verá la presión para acelerar su plan de IA.",
-      "angulo": "El ritmo de adopción que separa a los líderes",
+      "titular": "OpenAI probó vulnerabilidad en NGINX con GPT‑6",
+      "resumen": "OpenAI usó GPT‑6 Cyber y una técnica llamada dynamic weird machine programming para evaluar una falla de HTTP/2 en NGINX.",
+      "porque_importa": "Un ingeniero de seguridad tendría que revisar si esas pruebas pueden afectar sus auditorías.",
+      "angulo": "IA como herramienta de pentesting",
       "formato": "post",
       "puntos": {
         "senal": 1,
-        "impacto": 2,
-        "conversacion": 3,
-        "antihype": 1
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 0
       },
-      "total": 7,
+      "total": 3,
       "verificacion": {
         "estado": "comunicado",
         "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
         "fuentes": [
           {
             "nombre": "OpenAI",
-            "link": "https://openai.com/index/enterprise-ai-in-2027",
+            "link": "https://openai.com/index/dynamic-weird-machine-programming",
             "tipo": "oficial"
           }
         ]
       },
-      "descarte": "cifras sin fuente verificable, tono de marketing",
+      "descarte": "Sin datos verificables, parece marketing interno",
       "naturaleza": "investigacion",
-      "titulo_original": "AI use is accelerating. So is the gap between companies."
+      "titulo_original": "Dynamic Weird Machine Programming"
     },
     {
-      "id": "h87",
-      "titular": "170 escritores piden que IA no se etiquete como “libro”",
-      "resumen": "Los autores exigen que plataformas dejen de llamar contenido generado por IA “libros”, tras polémica con la novela de Thélyson Orélien",
-      "porque_importa": "Quien publica contenido digital deberá aclarar la autoría para evitar confusiones con lectores",
-      "angulo": "¿Debería redefinirse la categoría “libro” en la era de la IA?",
+      "id": "h04",
+      "titular": "Ensayo sobre juicio humano frente a IA superinteligente",
+      "resumen": "Hemanth Asirvatham y Elliott Mokski discuten por qué el costo de recibir consejo mantiene espacio para el juicio humano, aun con IA avanzada.",
+      "porque_importa": "Un docente de ética tecnológica podrá usar el texto para debatir decisiones de IA en clase.",
+      "angulo": "¿Puede la IA sustituir el juicio humano?",
       "formato": "post",
       "puntos": {
-        "senal": 2,
-        "impacto": 2,
-        "conversacion": 3,
-        "antihype": 2
-      },
-      "total": 9,
-      "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
-        "fuentes": [
-          {
-            "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/16/170-escritores-exigen-que-las-plataformas-dejen-de-llamar-libros-al-contenido-generado-por-ia/",
-            "tipo": "medio"
-          }
-        ]
-      },
-      "descarte": "Mayor carga de opinión que dato concreto",
-      "naturaleza": "opinion",
-      "titulo_original": "170 escritores exigen que las plataformas dejen de llamar “libros” al contenido generado por IA"
-    },
-    {
-      "id": "h01",
-      "titular": "El costo del consejo con IA superinteligente",
-      "resumen": "OpenAI y autores discuten que seguir una recomendación de IA sigue costando tiempo y juicio humano.",
-      "porque_importa": "Quien programa IA debe considerar que siempre habrá una fase de validación humana.",
-      "angulo": "¿Vale la pena delegar decisiones a una IA sin perder control?",
-      "formato": "post",
-      "puntos": {
-        "senal": 2,
-        "impacto": 1,
+        "senal": 1,
+        "impacto": 0,
         "conversacion": 2,
-        "antihype": 1
+        "antihype": 0
       },
-      "total": 6,
+      "total": 3,
       "verificacion": {
         "estado": "comunicado",
         "motivo": "Lo dijo OpenAI en su propio blog y es una pieza de opinión. Ningún medio independiente lo cubrió todavía.",
@@ -575,16 +546,16 @@
           }
         ]
       },
-      "descarte": "Poco dato concreto, mayor reflexión que hecho.",
+      "descarte": "Falta de datos concretos, es reflexión teórica",
       "naturaleza": "opinion",
       "titulo_original": "The judgement bubble"
     },
     {
-      "id": "h14",
-      "titular": "Modelos tabulares adaptados a dominios",
-      "resumen": "Hugging Face presenta modelos fundacionales tabulares robustos y adaptados a dominios específicos, sin publicar métricas.",
-      "porque_importa": "Un analista de datos podrá usar un modelo preentrenado para su sector sin entrenar desde cero.",
-      "angulo": "Tablas y IA: ¿un modelo listo para tu industria?",
+      "id": "h08",
+      "titular": "Google dice que Gemini 4 acelera investigación científica",
+      "resumen": "Google AI afirma que Gemini 4 ayuda a científicos, sin ejemplos ni métricas específicas.",
+      "porque_importa": "Un investigador tendría que probar la herramienta para ver si ahorra tiempo en análisis de datos.",
+      "angulo": "¿Realmente la IA acelera la ciencia o es discurso?",
       "formato": "post",
       "puntos": {
         "senal": 2,
@@ -595,150 +566,185 @@
       "total": 6,
       "verificacion": {
         "estado": "comunicado",
-        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "motivo": "Lo dijo Google AI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
         "fuentes": [
           {
-            "nombre": "Hugging Face",
-            "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "Google DeepMind",
+            "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
             "tipo": "oficial"
           }
         ]
       },
-      "descarte": "Falta de resultados cuantitativos.",
+      "descarte": "Falta de evidencia concreta.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "How Gemini 4 is helping scientists accelerate their research"
+    },
+    {
+      "id": "h09",
+      "titular": "Científicos revelan uso real de IA",
+      "resumen": "Google AI publica datos sobre cómo investigadores emplean IA en sus proyectos.",
+      "porque_importa": "Un investigador sabrá qué tareas puede delegar a IA sin sobreestimar sus capacidades.",
+      "angulo": "Los números desmienten mitos sobre la IA en la ciencia",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un caso de cliente. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Datos genéricos sin cifras concretas, poco impacto práctico",
       "naturaleza": "investigacion",
-      "titulo_original": "Building Robust and Domain-Adapted Tabular Foundation Models"
+      "titulo_original": "How scientists really use AI, according to new data"
     }
   ],
   "nota_dia": {
-    "nota": "h90",
-    "tesis": "Lyria 4 permite a un productor musical crear arreglos y corregir voces sin volver a grabar, pero el anuncio no indica el costo ni la disponibilidad de la herramienta. La ausencia de datos sobre precios y requisitos de hardware deja fuera a los estudios con presupuestos limitados.",
-    "mirar": "Buscar si Google publica pronto información sobre el modelo de precios o los requisitos de procesamiento para usar Lyria 4 en producción."
+    "nota": "h30",
+    "tesis": "Dar la posibilidad de apagar la IA en Photoshop y Lightroom expone la tensión entre automatización y control creativo. El anuncio no indica si la opción afecta precios ni quién quedará excluido de las nuevas funciones.",
+    "mirar": "Observar si Adobe publica métricas de uso tras habilitar la desactivación y si los fotógrafos adoptan la configuración por defecto."
   },
   "piezas": {
     "reel": {
-      "nota": "h46",
-      "titulo": "Muse AI llega a Windows",
+      "nota": "h30",
+      "titulo": "Controlá la IA en Photoshop y Lightroom",
       "beats": [
         {
           "t": "0:00",
-          "texto": "Meta lanzó la app de Muse para Windows y la puso en Microsoft Store.",
-          "pantalla": "Logo de Meta y captura de la página de la Store"
+          "texto": "Adobe añadió una opción para apagar la IA generativa en Photoshop y Lightroom.",
+          "pantalla": "Logo de Adobe y captura del menú de configuración"
         },
         {
           "t": "0:07",
-          "texto": "La app ya está disponible para descargar desde la Store.",
-          "pantalla": "Pantalla de descarga en la Store"
+          "texto": "Podés desactivar funciones como Generative Fill con un solo clic.",
+          "pantalla": "Ejemplo de desactivación en la interfaz"
         },
         {
           "t": "0:14",
-          "texto": "Si editás video, podés abrir Muse directamente en tu PC y usar sus funciones creativas.",
-          "pantalla": "Editor de video con la ventana de Muse abierta"
+          "texto": "La medida llegó tras quejas de fotógrafos sobre la autenticidad de sus imágenes.",
+          "pantalla": "Comentarios de fotógrafos en redes"
         },
         {
-          "t": "0:22",
-          "texto": "La versión para Windows llega meses después de la de Mac, anunciada en octubre.",
-          "pantalla": "Línea de tiempo con fechas de lanzamientos"
+          "t": "0:21",
+          "texto": "Si editás fotos, ahora elegís cuándo la IA interviene y cuándo no.",
+          "pantalla": "Comparación de una foto con y sin IA activada"
         },
         {
-          "t": "0:30",
-          "texto": "Podés usar la herramienta en tu PC sin necesidad de abrirla en el navegador.",
-          "pantalla": "Usuario trabajando con Muse en la app"
+          "t": "0:28",
+          "texto": "El cambio está disponible en la última actualización de Creative Cloud.",
+          "pantalla": "Pantalla de actualización en la app"
+        },
+        {
+          "t": "0:35",
+          "texto": "Probá la opción y decidí si la IA te ayuda o te complica el trabajo.",
+          "pantalla": "Botón de “Turn off generative AI” resaltado"
         }
       ]
     },
     "carrusel": {
-      "nota": "h90",
-      "titulo": "Lyria 4 crea y edita música por partes",
+      "nota": "h44",
+      "titulo": "Google deja que las escuelas elijan la IA",
       "placas": [
-        "Google presentó Lyria 4, una IA que genera canciones y modifica letras o instrumentos sin cambiar la voz del cantante.",
-        "Cada pista lleva una huella digital que la identifica.",
-        "Un productor musical puede generar arreglos y corregir voces sin volver a grabar todo el tema.",
-        "La IA permite traducir letras manteniendo la voz original.",
-        "Se plantea como colaborador creativo en todo el proceso de producción."
+        "Google anunció que ya no exigirá resúmenes de IA en sus productos educativos.",
+        "La decisión vino tras un acuerdo con la FTC.",
+        "Los directores de tecnología escolar podrán activar o desactivar la IA en Search.",
+        "No habrá una versión obligatoria con IA para los estudiantes.",
+        "Los administradores escogerán la versión de Search que prefieran.",
+        "La medida busca dar control a las escuelas sobre el uso de IA."
       ]
     },
     "post": {
-      "nota": "h43",
-      "titulo": "Gemini gratis para usar el PC en Mac",
-      "texto": "Google abrió el uso gratuito de Gemini para tareas repetitivas en macOS.\n\nAhora podés pedirle a Gemini que extraiga datos de PDFs, llene formularios web o edite fotos sin costo adicional.\n\nEl AI trabaja en una ventana de fondo y muestra una vista previa en tiempo real desde el chat.\n\nPara un programador, esto significa delegar tareas de escritorio sin pagar extra.\n\nProbá la app Gemini en tu Mac y observá cómo automatiza el trabajo tedioso."
+      "nota": "h48",
+      "titulo": "Gemini gratis en macOS para tareas de escritorio",
+      "texto": "Google abrió el uso de Computer Use en Gemini para Mac sin costo.\n\nAhora podés delegar tareas repetitivas, como extraer datos de PDFs, a Gemini.\n\nLa IA trabaja en una ventana de fondo y muestra una vista previa en tiempo real desde el chat.\n\nSi editás video, podés usarla para rellenar formularios web o buscar especificaciones sin mover el mouse.\n\nProbá la función en la app Gemini para Mac y medí cuánto tiempo ahorrás en esas tareas tediosas."
     },
     "hilo": {
-      "nota": "h42",
-      "titulo": "Gemini agent disponible en cuatro países",
+      "nota": "h43",
+      "titulo": "Muse en las gafas AI de Meta",
       "partes": [
-        "Google anunció que el nuevo agente Gemini está disponible en EE UU, Canadá, Australia y Corea del Sur.",
-        "El agente compite con Muse de Meta y con Instinct, ofreciendo generación de contenido y respuestas en tiempo real.",
-        "Para community managers en esos mercados, es una opción para crear posts, ideas de campaña y respuestas rápidas.",
-        "Google no publicó datos de uso ni de rendimiento del agente en los nuevos países.",
-        "Queda abierto ver cómo se adopta y qué diferencias ofrece frente a las herramientas de Meta."
+        "Meta empezó a probar Muse, su asistente de voz, en las gafas AI en EE UU como beta.",
+        "Muse permite activar las gafas diciendo su nombre, sin tocar el dispositivo.",
+        "Un creador de contenido podría usar la voz para crear recordatorios mientras filma.",
+        "La función está disponible solo en EE UU y aún es experimental.",
+        "¿Te parece útil o preferís seguir usando el control manual?"
       ]
     },
     "opencast": {
       "notas": [
-        "h15",
-        "h90"
+        "h12",
+        "h30"
       ],
       "preguntas": [
-        "¿Qué limitaciones encontraste al generar imágenes o música directamente en el navegador con Diffusers.js?",
-        "¿Cómo afecta la huella digital de cada pista en Lyria 4 a la gestión de derechos de autor?",
-        "¿Creés que la generación offline de contenido reducirá la dependencia de la nube en tu flujo de trabajo?"
-      ],
-      "nota": null
+        "¿Con qué confianza confiarías en decisiones automatizadas de Gemini Decision 2 en tu trabajo de análisis?",
+        "¿Qué riesgos veías al usar IA generativa en edición fotográfica antes de que Adobe permitiera desactivarla?",
+        "¿Creés que la posibilidad de apagar la IA en herramientas creativas cambia la forma en que los profesionales la adoptan?"
+      ]
     }
   },
   "fidelidad": {
-    "detectadas": 2,
-    "corregidas": 2,
-    "pendientes": [],
+    "detectadas": 1,
+    "corregidas": 0,
+    "pendientes": [
+      {
+        "donde": "pieza:reel",
+        "tipo": "afirmacion",
+        "detalle": "«El cambio está disponible en la última actualización de Creative Cloud.»: La fuente no menciona que la opción esté disponible en la última actualización de Creative Cloud"
+      }
+    ],
     "revision_modelo": true
   },
   "todo_lo_revisado": [
     {
-      "id": "h90",
-      "titular": "Lyria 4 crea y edita música por partes",
+      "id": "h30",
+      "titular": "Adobe permite desactivar IA en Photoshop y Lightroom",
       "total": 15,
       "estado": "verificada",
       "naturaleza": "lanzamiento",
       "fuentes": [
-        "Infobae",
+        "TechCrunch",
+        "The Verge",
         "Hipertextual"
       ]
     },
     {
-      "id": "h85",
-      "titular": "Robot Phone de HONOR con cámara de 200 MP y IA de seguimiento",
+      "id": "h05",
+      "titular": "Meesho usa IA para filtrar pull requests de bajo riesgo",
       "total": 15,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
       "fuentes": [
-        "Infobae"
+        "OpenAI"
       ]
     },
     {
-      "id": "h46",
-      "titular": "Muse AI llega a Windows",
+      "id": "h44",
+      "titular": "Google revierte política de IA obligatoria en escuelas",
       "total": 14,
       "estado": "verificada",
-      "naturaleza": "lanzamiento",
+      "naturaleza": "caso_cliente",
       "fuentes": [
         "The Verge",
-        "Hipertextual",
-        "Infobae"
+        "TechCrunch"
       ]
     },
     {
-      "id": "h100",
-      "titular": "Fly Sprites 2.0 lanza sandbox para ejecución de código",
-      "total": 14,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Simon Willison"
-      ]
-    },
-    {
-      "id": "h43",
-      "titular": "Gemini gratis para usar el PC en Mac",
+      "id": "h48",
+      "titular": "Gemini gratuito para uso de computadora en macOS",
       "total": 13,
       "estado": "verificada",
       "naturaleza": "lanzamiento",
@@ -749,129 +755,122 @@
     },
     {
       "id": "h84",
-      "titular": "IA se distrae con videojuegos en pruebas de ciberseguridad",
-      "total": 13,
+      "titular": "Autor demanda a Snowflake por entrenar IA con libros pirateados",
+      "total": 12,
       "estado": "sin_confirmar",
-      "naturaleza": "investigacion",
+      "naturaleza": "caso_cliente",
       "fuentes": [
         "Infobae"
       ]
     },
     {
-      "id": "h42",
-      "titular": "Gemini agent disponible en cuatro países",
-      "total": 10,
+      "id": "h81",
+      "titular": "ONU lista diez riesgos de IA para niños",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Meta lanza Muse en sus gafas inteligentes en EE UU",
+      "total": 11,
       "estado": "verificada",
       "naturaleza": "lanzamiento",
       "fuentes": [
-        "TechCrunch",
-        "Wired"
+        "The Verge",
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Deutsche Telekom prueba traducción en tiempo real",
+      "total": 11,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Gemini Decision 2, nuevo modelo de decisiones",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google DeepMind"
       ]
     },
     {
       "id": "h02",
-      "titular": "GPT‑6 prueba vulnerabilidad HTTP/2",
+      "titular": "Brex prueba Daybreak para revisar seguridad",
       "total": 10,
       "estado": "comunicado",
-      "naturaleza": "lanzamiento",
+      "naturaleza": "caso_cliente",
       "fuentes": [
         "OpenAI"
-      ]
-    },
-    {
-      "id": "h15",
-      "titular": "Diffusers.js permite generar imágenes en el navegador",
-      "total": 10,
-      "estado": "verificada",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Hugging Face"
       ]
     },
     {
       "id": "h06",
-      "titular": "Skydive permite a ChatGPT controlar tu Mac",
-      "total": 10,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h04",
-      "titular": "Meesho automatiza revisión de pull requests de bajo riesgo",
-      "total": 9,
-      "estado": "comunicado",
-      "naturaleza": "caso_cliente",
-      "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h16",
-      "titular": "Phonon abre tres TTS de 12‑22 MB",
+      "titular": "Google anuncia Gemini Titanium para defensa cibernética",
       "total": 9,
       "estado": "verificada",
       "naturaleza": "lanzamiento",
       "fuentes": [
-        "Hugging Face"
-      ]
-    },
-    {
-      "id": "h07",
-      "titular": "Ensayo sobre seguros para IA de frontera",
-      "total": 9,
-      "estado": "comunicado",
-      "naturaleza": "opinion",
-      "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h86",
-      "titular": "Wikimedia ve triplicar precios de RAM y componentes",
-      "total": 9,
-      "estado": "sin_confirmar",
-      "naturaleza": "otro",
-      "fuentes": [
-        "Infobae"
+        "Google AI",
+        "Google DeepMind",
+        "The Decoder",
+        "Hipertextual"
       ]
     },
     {
       "id": "h87",
-      "titular": "170 escritores piden que IA no se etiquete como “libro”",
+      "titular": "Demanda a Musk menciona procesadores Nvidia de 500 M USD a xAI",
       "total": 9,
       "estado": "sin_confirmar",
-      "naturaleza": "opinion",
+      "naturaleza": "caso_cliente",
       "fuentes": [
         "Infobae"
       ]
     },
     {
-      "id": "h13",
-      "titular": "Robot Ash controla brazo con Jetson 8 GB",
+      "id": "h11",
+      "titular": "Lyria 4 amplía generación musical colaborativa",
       "total": 8,
       "estado": "comunicado",
-      "naturaleza": "caso_cliente",
+      "naturaleza": "lanzamiento",
       "fuentes": [
-        "Hugging Face"
+        "Google DeepMind"
       ]
     },
     {
-      "id": "h17",
-      "titular": "NVIDIA publica guía de inversión en modelos de IA",
-      "total": 8,
+      "id": "h07",
+      "titular": "Google Flow incorpora agente creativo mejorado",
+      "total": 7,
       "estado": "comunicado",
-      "naturaleza": "evento",
+      "naturaleza": "lanzamiento",
       "fuentes": [
-        "NVIDIA"
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h85",
+      "titular": "Nuevas funciones de Siri AI en iOS 27.3",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
       ]
     },
     {
       "id": "h25",
-      "titular": "Meta lanza Muse en iOS solo para India",
-      "total": 8,
+      "titular": "Cyera alcanza valoración de 20 mil millones tras ronda de 1 mil millones",
+      "total": 7,
       "estado": "sin_confirmar",
       "naturaleza": "lanzamiento",
       "fuentes": [
@@ -879,29 +878,80 @@
       ]
     },
     {
-      "id": "h03",
-      "titular": "Uso empresarial de IA se duplica en 2026",
+      "id": "h26",
+      "titular": "Cognition compra Zellic, segunda adquisición en ciberseguridad",
       "total": 7,
-      "estado": "comunicado",
-      "naturaleza": "investigacion",
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
       "fuentes": [
-        "OpenAI"
+        "TechCrunch"
       ]
     },
     {
-      "id": "h01",
-      "titular": "El costo del consejo con IA superinteligente",
+      "id": "h08",
+      "titular": "Google dice que Gemini 4 acelera investigación científica",
       "total": 6,
       "estado": "comunicado",
-      "naturaleza": "opinion",
+      "naturaleza": "lanzamiento",
       "fuentes": [
-        "OpenAI"
+        "Google AI",
+        "Google DeepMind"
       ]
     },
     {
       "id": "h14",
-      "titular": "Modelos tabulares adaptados a dominios",
+      "titular": "Tokenizers 1.0.0 mejora velocidad y precisión",
       "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Ash controla brazo robótico con Jetson de 8 GB",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Científicos revelan uso real de IA",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "60 millones de interacciones IA analizadas",
+      "total": 6,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "NVIDIA lanza modelo Kumo‑Labs para tablas",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Modelos fundacionales tabulares adaptados a dominios",
+      "total": 5,
       "estado": "comunicado",
       "naturaleza": "investigacion",
       "fuentes": [
@@ -909,9 +959,9 @@
       ]
     },
     {
-      "id": "h89",
-      "titular": "ONU enumera 10 riesgos de IA para menores",
-      "total": 6,
+      "id": "h86",
+      "titular": "IA intenta predecir clave de móvil observando la mano",
+      "total": 5,
       "estado": "sin_confirmar",
       "naturaleza": "otro",
       "fuentes": [
@@ -919,49 +969,19 @@
       ]
     },
     {
-      "id": "h10",
-      "titular": "Google publica datos de uso real de IA",
-      "total": 5,
-      "estado": "comunicado",
-      "naturaleza": "investigacion",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h11",
-      "titular": "Google revela 60 M de interacciones IA",
-      "total": 5,
-      "estado": "comunicado",
-      "naturaleza": "investigacion",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h05",
-      "titular": "OpenAI y NORAD lanzan actividades navideñas",
-      "total": 5,
+      "id": "h13",
+      "titular": "Hugging Face lanza serie Memo",
+      "total": 3,
       "estado": "comunicado",
       "naturaleza": "lanzamiento",
       "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h88",
-      "titular": "Predicciones 2027: emociones e IA en vacaciones colombianas",
-      "total": 5,
-      "estado": "sin_confirmar",
-      "naturaleza": "otro",
-      "fuentes": [
-        "Infobae"
+        "Hugging Face"
       ]
     },
     {
       "id": "h18",
-      "titular": "Google Research 2026 agenda anunciada",
-      "total": 4,
+      "titular": "Google Research publica agenda 2026",
+      "total": 3,
       "estado": "comunicado",
       "naturaleza": "evento",
       "fuentes": [
@@ -969,33 +989,33 @@
       ]
     },
     {
-      "id": "h12",
-      "titular": "NVIDIA presenta modelo Kumo‑Labs Tabular",
-      "total": 4,
+      "id": "h03",
+      "titular": "OpenAI probó vulnerabilidad en NGINX con GPT‑6",
+      "total": 3,
       "estado": "comunicado",
-      "naturaleza": "lanzamiento",
+      "naturaleza": "investigacion",
       "fuentes": [
-        "Hugging Face"
+        "OpenAI"
       ]
     },
     {
-      "id": "h08",
-      "titular": "Google Flow lanza agente creativo",
-      "total": 2,
+      "id": "h04",
+      "titular": "Ensayo sobre juicio humano frente a IA superinteligente",
+      "total": 3,
       "estado": "comunicado",
-      "naturaleza": "promocion",
+      "naturaleza": "opinion",
       "fuentes": [
-        "Google AI"
+        "OpenAI"
       ]
     },
     {
-      "id": "h09",
-      "titular": "Gemini 4 apoya investigación científica",
-      "total": 2,
-      "estado": "comunicado",
-      "naturaleza": "promocion",
+      "id": "h45",
+      "titular": "OpenAI sugiere simplificar los agentes de IA",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
       "fuentes": [
-        "Google AI"
+        "The Verge"
       ]
     }
   ]

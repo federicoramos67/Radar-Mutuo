@@ -1,0 +1,889 @@
+{
+  "fecha": "2026-12-18T13:13:20.756794-03:00",
+  "revisados": 94,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 10,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1475
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "TimeoutError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h01",
+      "titular": "GPT‑Live‑1.2 añade video dúplex a ChatGPT",
+      "resumen": "OpenAI lanzó GPT‑Live‑1.2 con capacidad de ver y responder video en tiempo real mediante la API y ChatGPT.",
+      "porque_importa": "Un creador de contenido podrá generar respuestas en video sin cambiar de herramienta.",
+      "angulo": "Video en tiempo real, ¿el fin de la edición manual?",
+      "formato": "reel",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 2,
+        "antihype": 4
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un lanzamiento con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/introducing-gpt-live-1-2",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Introducing GPT-Live-1.2 with full-duplex video"
+    },
+    {
+      "id": "h34",
+      "titular": "Anthropic ofrece $100 M para validar descubrimientos de Claude",
+      "resumen": "Claude generó decenas de miles de hipótesis biológicas y Anthropic busca científicos que las prueben, ofreciendo hasta 100 millones de dólares en subvenciones.",
+      "porque_importa": "Un investigador en biología tendría fondos para validar ideas generadas por IA.",
+      "angulo": "¿Financiar la ciencia con IA o vender promesas?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Corroborada por 4 medios independientes.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/18/anthropic-ofrece-hasta-usd-100-millones-para-que-laboratorios-prueben-ideas-biologicas-halladas-por-claude/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/investigacion/ia-no-solo-resuelve-problemas-tambien-fabrica-anthropic-publica-cientos-posibles-descubrimientos-biologicos-pone-100-millones-para-comprobarlos",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h17",
+      "titular": "ChatGPT incorpora video en vivo",
+      "resumen": "TechCrunch informó que ChatGPT ahora permite video chat en tiempo real usando el modelo GPT‑Live‑1.2.",
+      "porque_importa": "Un creador de contenido podrá interactuar en directo con la IA para generar guiones al vuelo.",
+      "angulo": "Video chat en ChatGPT: ¿próxima herramienta de producción?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI adds live video chat to ChatGPT"
+    },
+    {
+      "id": "h77",
+      "titular": "GPT‑6.3 reconstruye 109 páginas fragmentadas de Epstein",
+      "resumen": "Un estudiante de Stanford usó el modelo de OpenAI para recomponer documentos rotos en horas, según Infobae.",
+      "porque_importa": "Un analista forense ganará tiempo al recuperar archivos dañados con IA.",
+      "angulo": "IA que revive documentos destruidos",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/estados-unidos/2026/12/18/gpt-63-astra-reconstruyo-documentos-triturados-del-caso-epstein-y-ahora-pone-en-jaque-un-metodo-de-privacidad-centenario/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "GPT-6.3 Astra reconstruyó documentos triturados del caso Epstein"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h10",
+      "titular": "NVIDIA muestra agentes IA en Omniverse",
+      "resumen": "NVIDIA anunció que desarrolladores pueden usar agentes de IA de frontera con librerías de Omniverse para montar simulaciones más rápido.",
+      "porque_importa": "Un programador de simulaciones gana tiempo al delegar montaje de assets a la IA.",
+      "angulo": "¿Dejarás que una IA arme tu escena?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "NVIDIA",
+            "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI publica informe post‑elecciones 2026",
+      "resumen": "OpenAI presentó un reporte sobre cómo ChatGPT asistió a votantes a encontrar información fiable y medidas contra el uso indebido.",
+      "porque_importa": "Un comunicador político podrá citar datos del informe para diseñar mensajes más seguros.",
+      "angulo": "¿Qué rol jugó la IA en la última elección?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/global-post-election-report",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Global post-election report"
+    },
+    {
+      "id": "h06",
+      "titular": "NVIDIA Nemotron 3.5 para reconocimiento de voz árabe",
+      "resumen": "Hugging Face anunció un modelo Nemotron 3.5 orientado al ASR en árabe, sin datos de rendimiento publicados.",
+      "porque_importa": "Un desarrollador de apps de voz en árabe tendría un modelo nuevo, pero sin métricas claras.",
+      "angulo": "¿Un modelo sin pruebas es útil?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos y métricas",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+    },
+    {
+      "id": "h07",
+      "titular": "Qwen4 lanza adaptador LoRA para codificación agente",
+      "resumen": "Hugging Face presentó un adaptador LoRA único para Qwen4, sin ejemplos de uso ni benchmarks.",
+      "porque_importa": "Un programador que usa agentes tendría una herramienta, pero sin evidencia de mejora.",
+      "angulo": "Un solo adaptador, ¿realmente simplifica?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. Ningún medio independiente lo cubrió todavía.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Sin datos de desempeño ni casos de uso",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h61",
+      "titular": "Kill switch para chips IA genera dudas de seguridad",
+      "resumen": "Wired advierte que un interruptor de emergencia en procesadores de IA podría crear vulnerabilidades.",
+      "porque_importa": "A programador de hardware tendría que considerar riesgos extra al diseñar chips IA.",
+      "angulo": "¿Vale la pena apagar la IA con un botón?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Wired. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, ruido de opinión",
+      "naturaleza": "otro",
+      "titulo_original": "A Kill Switch for AI Chips Is a Security Nightmare"
+    },
+    {
+      "id": "h78",
+      "titular": "Signal advierte riesgos de IA en mensajería",
+      "resumen": "La app indica que asistentes de IA en iOS y Android pueden leer pantalla y capturar chats, y bloquea esas capturas.",
+      "porque_importa": "A quien gestiona la seguridad de una app de mensajería le obliga a revisar políticas de privacidad.",
+      "angulo": "¿Hasta dónde pueden llegar los asistentes de IA a espiar tus conversaciones?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/18/la-presidenta-de-signal-advierte-que-los-asistentes-de-ia-podrian-acabar-con-la-privacidad-de-los-mensajes-en-dos-anos/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos vagos y sin fuentes verificables, poco impacto directo",
+      "naturaleza": "otro",
+      "titulo_original": "La presidenta de Signal advierte que los asistentes de IA podrían acabar con la privacidad de los mensajes en dos años"
+    },
+    {
+      "id": "h43",
+      "titular": "Ingeniera de Anthropic advierte obsolescencia laboral por IA",
+      "resumen": "Una ingeniera de software comparte en X su temor de que la IA deje obsoletos trabajos de programación.",
+      "porque_importa": "A programadores les recuerda que deben actualizar sus habilidades, aunque es una opinión personal.",
+      "angulo": "¿La IA hará innecesos a los programadores?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos ni estudio, solo opinión personal",
+      "naturaleza": "opinion",
+      "titulo_original": "\"Si no frenamos la IA, los seres humanos quedarán obsoletos\", un investigador de Anthropic advierte sobre el futuro del empleo"
+    },
+    {
+      "id": "h44",
+      "titular": "Gemelo digital del James Webb con IA",
+      "resumen": "Científicos replicaron digitalmente el telescopio James Webb usando IA para simular su observación de exoplanetas.",
+      "porque_importa": "Un astrónomo podrá probar algoritmos de detección sin usar tiempo real del telescopio.",
+      "angulo": "¿Podrá la IA superar al propio telescopio?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/espacio/crearon-gemelo-digital-james-webb-para-restar-brillo-estrellas-tecnicas-ia-ia",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Bajo impacto práctico para la mayoría de creativos",
+      "naturaleza": "investigacion",
+      "titulo_original": "Unos científicos han creado un gemelo digital del James Webb con algo muy parecido a la IA"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h34",
+    "tesis": "Anthropic destina hasta 100 millones de dólares a que científicos prueben hipótesis biológicas generadas por Claude, pero no indica cuántos proyectos serán financiados ni qué criterios usarán para seleccionar a los investigadores. La iniciativa abre la tensión entre la promesa de acelerar descubrimientos y la falta de claridad sobre la distribución real del presupuesto y los resultados esperados.",
+    "mirar": "Esperar la publicación de los lineamientos de la convocatoria y los plazos para presentar propuestas, para que los investigadores puedan planificar sus proyectos con tiempo."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h01",
+      "titulo": "GPT‑Live‑1.2 lleva video dúplex a ChatGPT",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "OpenAI lanzó GPT‑Live‑1.2 con video dúplex en tiempo real.",
+          "pantalla": "Logo de OpenAI y texto del anuncio"
+        },
+        {
+          "t": "0:07",
+          "texto": "La API ahora puede ver lo que compartís mientras escuchá y responde.",
+          "pantalla": "Código de API y captura de pantalla de video en streaming"
+        },
+        {
+          "t": "0:14",
+          "texto": "ChatGPT muestra la cara y habla mientras procesa el video.",
+          "pantalla": "Interfaz de ChatGPT con ventana de video y texto simultáneo"
+        },
+        {
+          "t": "0:22",
+          "texto": "Para un creador de contenido, ya no hay que cambiar de herramienta para grabar respuestas.",
+          "pantalla": "Creador editando en su escritorio, luego pasa a grabar con ChatGPT"
+        },
+        {
+          "t": "0:30",
+          "texto": "El flujo queda en tiempo real: subís video, recibís respuesta hablada al instante.",
+          "pantalla": "Cronología visual de envío y respuesta en segundos"
+        },
+        {
+          "t": "0:38",
+          "texto": "Probá la función en la API o en la página de ChatGPT.",
+          "pantalla": "Enlace a la página de OpenAI y botón de “Try it”"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "",
+      "titulo": "",
+      "placas": []
+    },
+    "post": {
+      "nota": "h34",
+      "titulo": "Anthropic destina hasta 100 M USD para probar hipótesis de Claude",
+      "texto": "Anthropic anunció que ofrecerá hasta 100 millones de dólares en subvenciones.\n\nLa empresa busca científicos que validen las “decenas de miles” de hipótesis biológicas que su modelo Claude generó.\n\nSi sos investigador, podés solicitar fondos para probar ideas que la IA sugirió.\n\n¿Te animarías a trabajar con una IA que propone descubrimientos y a competir por una grant de esta magnitud?"
+    },
+    "hilo": {
+      "nota": "",
+      "titulo": "",
+      "partes": []
+    },
+    "opencast": {
+      "notas": [],
+      "preguntas": [],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 2,
+    "corregidas": 2,
+    "pendientes": [],
+    "revision_modelo": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h17",
+      "titular": "ChatGPT incorpora video en vivo",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h77",
+      "titular": "GPT‑6.3 reconstruye 109 páginas fragmentadas de Epstein",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "GPT‑Live‑1.2 añade video dúplex a ChatGPT",
+      "total": 13,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "ASUS ProArt GR1X llega a España con 1 PFLOP IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h53",
+      "titular": "Mistral 5 Flash lidera índice de inteligencia abierto",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h74",
+      "titular": "Google Earth AI predice brotes de ébola y dengue",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Anthropic ofrece $100 M para validar descubrimientos de Claude",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Verge",
+        "Wired",
+        "Infobae",
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h51",
+      "titular": "Parlamento británico presiona a Anthropic por informe METR",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h52",
+      "titular": "Scale Labs publica resultados de PSI Bench para agentes IA",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h81",
+      "titular": "Newsweek demanda a OpenAI por entrenamiento sin pago",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "Claude Quick Write permite dictado en cualquier app",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h79",
+      "titular": "Juez autoriza venta de Character.AI por 24,7 MUSD",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "NVIDIA muestra agentes IA en Omniverse",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "h76",
+      "titular": "Anthropic recauda 120 000 millones en su salida bursátil",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Cómo activar el agente Gemini antes de su lanzamiento oficial",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI publica informe post‑elecciones 2026",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "Gemelo digital del James Webb con IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h78",
+      "titular": "Signal advierte riesgos de IA en mensajería",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "NVIDIA Nemotron 3.5 para reconocimiento de voz árabe",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Qwen4 lanza adaptador LoRA para codificación agente",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "vLLM incorpora segmentación y punteo sin texto para Molmo 3",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Granite Switch 4.1.2 mejora modelos frontera",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h61",
+      "titular": "Kill switch para chips IA genera dudas de seguridad",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Ingeniera de Anthropic advierte obsolescencia laboral por IA",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Google lanza EmbeddingGemma para biomedicina",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Google Finance llega a iOS",
+      "total": 3,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h75",
+      "titular": "Google lanza Gemini Live Duplex 1",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h80",
+      "titular": "Daniela Amodei, la mujer más rica de EE UU",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h62",
+      "titular": "Usuarios de Duolingo abandonan por enfoque IA",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Lecciones de artistas para herramientas 2026",
+      "total": 0,
+      "estado": "comunicado",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Google AI"
+      ]
+    }
+  ]
+}

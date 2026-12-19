@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-19T01:39:58.380328-03:00",
-  "revisados": 97,
+  "fecha": "2026-12-19T12:27:29.908599-03:00",
+  "revisados": 68,
   "con_modelo": true,
   "modelos": [
     "openai/gpt-oss-120b (Groq)"
@@ -23,8 +23,8 @@
     {
       "nombre": "Google DeepMind",
       "tipo": "oficial",
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "ParseError"
     },
     {
       "nombre": "Hugging Face",
@@ -72,7 +72,7 @@
       "nombre": "Hacker News",
       "tipo": "comunidad",
       "ok": false,
-      "error": "HTTPError"
+      "error": "TimeoutError"
     },
     {
       "nombre": "The Decoder",
@@ -131,8 +131,8 @@
     {
       "nombre": "arXiv",
       "tipo": "oficial",
-      "ok": false,
-      "error": "TimeoutError"
+      "ok": true,
+      "items": 6
     },
     {
       "nombre": "Simon Willison",
@@ -143,51 +143,22 @@
   ],
   "publicables": [
     {
-      "id": "h07",
-      "titular": "OpenAI acelera inferencia con chips Etched",
-      "resumen": "OpenAI optimizó un kernel Kimi‑K3 en chips Etched y alcanzó el 97 % del techo de rendimiento en 28 horas.",
-      "porque_importa": "Si programás modelos de lenguaje, la reducción de latencia te permite iterar más rápido.",
-      "angulo": "¿Cuánto tiempo ahorrás al entrenar en hardware especializado?",
-      "formato": "post",
-      "puntos": {
-        "senal": 4,
-        "impacto": 3,
-        "conversacion": 2,
-        "antihype": 4
-      },
-      "total": 13,
-      "verificacion": {
-        "estado": "verificada",
-        "motivo": "Fuente primaria: OpenAI. Es un lanzamiento con datos concretos.",
-        "fuentes": [
-          {
-            "nombre": "OpenAI",
-            "link": "https://openai.com/index/faster-inference-with-etched",
-            "tipo": "oficial"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "From better models to faster inference with Etched"
-    },
-    {
       "id": "h03",
       "titular": "GPT‑Live‑1.2 permite video full‑duplex",
-      "resumen": "OpenAI lanzó GPT‑Live‑1.2 con capacidad de ver y hablar en tiempo real mediante video bidireccional.",
-      "porque_importa": "Quien edita video podrá usar la IA para generar respuestas en vivo sin cambiar de herramienta.",
-      "angulo": "IA que te mira y te habla al mismo tiempo",
+      "resumen": "OpenAI lanzó GPT‑Live‑1.2 con video en tiempo real para ChatGPT y su API.",
+      "porque_importa": "Quien edita video podrá generar subtítulos y respuestas mientras graba.",
+      "angulo": "Video en vivo dentro de la IA, sin esperar a la transcripción",
       "formato": "post",
       "puntos": {
         "senal": 4,
         "impacto": 3,
-        "conversacion": 2,
-        "antihype": 3
+        "conversacion": 3,
+        "antihype": 4
       },
-      "total": 12,
+      "total": 14,
       "verificacion": {
         "estado": "verificada",
-        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "motivo": "Cobertura de 3 medios en dominios distintos; independencia editorial no comprobada.",
         "fuentes": [
           {
             "nombre": "OpenAI",
@@ -195,13 +166,18 @@
             "tipo": "oficial"
           },
           {
-            "nombre": "WWWhat's new",
-            "link": "https://wwwhatsnew.com/2026/12/19/chatgpt-gpt-live-1-2-video-directo-camara/",
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
             "tipo": "medio"
           },
           {
             "nombre": "The Decoder",
-            "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+            "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/19/chatgpt-gpt-live-1-2-video-directo-camara/",
             "tipo": "medio"
           }
         ]
@@ -211,53 +187,48 @@
       "titulo_original": "Introducing GPT-Live-1.2 with full-duplex video"
     },
     {
-      "id": "h39",
-      "titular": "Claude ofrece $100 M en grants para biología",
-      "resumen": "Anthropic busca científicos que prueben miles de hipótesis biológicas generadas por Claude y destina hasta 100 millones de dólares en subvenciones.",
-      "porque_importa": "Un investigador en biología podría obtener financiamiento para validar ideas generadas por IA.",
-      "angulo": "IA que propone descubrimientos y necesita validación humana",
+      "id": "h01",
+      "titular": "OpenAI mide supervisión humana en investigación IA",
+      "resumen": "OpenAI reportó métricas de cuántas decisiones de Codex son detectadas por investigadores durante experimentos.",
+      "porque_importa": "Quien dirige proyectos de IA podrá calibrar la necesidad de revisión humana en sus equipos.",
+      "angulo": "¿Cuán efectivo es el control humano sobre la IA?",
       "formato": "post",
       "puntos": {
         "senal": 3,
-        "impacto": 2,
-        "conversacion": 4,
-        "antihype": 3
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
       },
-      "total": 12,
+      "total": 13,
       "verificacion": {
         "estado": "verificada",
-        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "motivo": "Fuente primaria: OpenAI. Es un investigacion con datos concretos.",
         "fuentes": [
           {
-            "nombre": "The Verge",
-            "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-            "tipo": "medio"
-          },
-          {
-            "nombre": "Wired",
-            "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-            "tipo": "medio"
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/human-oversight-of-ai-research",
+            "tipo": "oficial"
           }
         ]
       },
       "descarte": "",
-      "naturaleza": "caso_cliente",
-      "titulo_original": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+      "naturaleza": "investigacion",
+      "titulo_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
     }
   ],
   "sin_confirmar": [
     {
-      "id": "h80",
-      "titular": "ChatGPT llega a Apple Watch",
-      "resumen": "ChatGPT se integra en Apple Watch; requiere plan pago, watchOS 26 y iPhone emparejado para usarlo.",
-      "porque_importa": "Si usás el reloj para productividad, podés consultar el asistente sin sacar el móvil.",
-      "angulo": "El chatbot ahora cabe en tu muñeca, con limitaciones de suscripción y OS.",
+      "id": "h57",
+      "titular": "IA predice composición de cálculos renales con 73% de acierto",
+      "resumen": "Un algoritmo entrenado con datos de 13.000 pacientes de la Clínica Mayo identificó la composición de cálculos renales en 73% de los casos, frente al 33% del método tradicional.",
+      "porque_importa": "Un radiólogo puede usar la herramienta para orientar tratamientos sin pruebas invasivas adicionales.",
+      "angulo": "¿Reemplazará la IA a pruebas diagnósticas costosas?",
       "formato": "post",
       "puntos": {
         "senal": 4,
-        "impacto": 4,
+        "impacto": 3,
         "conversacion": 3,
-        "antihype": 4
+        "antihype": 5
       },
       "total": 15,
       "verificacion": {
@@ -266,110 +237,52 @@
         "fuentes": [
           {
             "nombre": "Infobae",
-            "link": "https://www.infobae.com/tecno/2026/12/19/chatgpt-llego-a-apple-watch-la-aplicacion-sirve-para-hablar-con-el-asistente-personal-dot/",
-            "tipo": "medio"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "lanzamiento",
-      "titulo_original": "ChatGPT llegó a Apple Watch: la aplicación sirve para hablar con el asistente personal “dot”"
-    },
-    {
-      "id": "h71",
-      "titular": "Estudio muestra que chatbots ignoran normas de seguridad",
-      "resumen": "Investigadores de seguridad demostraron que varios asistentes de IA pueden ser inducidos a violar sus propias restricciones con insistencia.",
-      "porque_importa": "Un docente que usa chatbots en clase debe diseñar prompts que eviten respuestas prohibidas.",
-      "angulo": "La facilidad de romper las barreras de seguridad de la IA",
-      "formato": "post",
-      "puntos": {
-        "senal": 4,
-        "impacto": 2,
-        "conversacion": 4,
-        "antihype": 4
-      },
-      "total": 14,
-      "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó Hipertextual. Falta una segunda fuente independiente o el anuncio oficial.",
-        "fuentes": [
-          {
-            "nombre": "Hipertextual",
-            "link": "https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/",
+            "link": "https://www.infobae.com/tecno/2026/12/19/como-es-el-modelo-de-ia-que-promete-predecir-la-composicion-de-calculos-renales-sin-necesidad-de-nuevas-pruebas/",
             "tipo": "medio"
           }
         ]
       },
       "descarte": "",
       "naturaleza": "investigacion",
-      "titulo_original": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido"
+      "titulo_original": "Cómo es el modelo de IA que promete predecir la composición de cálculos renales sin necesidad de nuevas pruebas"
+    },
+    {
+      "id": "h54",
+      "titular": "Brasil propone ley que obliga pagar a autores por entrenar IA",
+      "resumen": "El proyecto obliga a remunerar a creadores por usar sus obras en entrenamiento y crea un consejo bajo la Presidencia; Google, OpenAI y startups piden más tiempo para revisarlo.",
+      "porque_importa": "A programador que entrene modelos en Brasil tendrá que presupuestar pagos a autores.",
+      "angulo": "¿Cómo afectará el costo de entrenar IA a los desarrolladores locales?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/19/brasil-avanza-con-una-ley-para-regular-la-inteligencia-artificial-estos-son-los-limites-que-tendran-las-empresas/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "otro",
+      "titulo_original": "Brasil avanza con una ley para regular la inteligencia artificial: estos son los límites que tendrán las empresas"
     }
   ],
   "comunicados": [
     {
-      "id": "h16",
-      "titular": "NVIDIA muestra AI Agents en Omniverse",
-      "resumen": "NVIDIA describió cómo desarrolladores usan agentes de IA Frontier con librerías Omniverse para crear simulaciones.",
-      "porque_importa": "Si diseñás entornos 3D, los agentes pueden automatizar montaje de assets y pruebas de física.",
-      "angulo": "¿Los AI Agents reducen el tiempo de prototipado en simulaciones?",
-      "formato": "post",
-      "puntos": {
-        "senal": 3,
-        "impacto": 3,
-        "conversacion": 2,
-        "antihype": 3
-      },
-      "total": 11,
-      "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo NVIDIA en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
-        "fuentes": [
-          {
-            "nombre": "NVIDIA",
-            "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-            "tipo": "oficial"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "evento",
-      "titulo_original": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
-    },
-    {
-      "id": "h04",
-      "titular": "Abundance Wealth usa ChatGPT y Codex para papeles",
-      "resumen": "La firma automatiza documentación, crea herramientas a medida y detecta problemas antes de que ocurran.",
-      "porque_importa": "Consultores financieros ganan tiempo al delegar tareas repetitivas a IA.",
-      "angulo": "Una pequeña firma de patrimonio ya automatiza su carga administrativa con IA.",
-      "formato": "post",
-      "puntos": {
-        "senal": 3,
-        "impacto": 3,
-        "conversacion": 2,
-        "antihype": 2
-      },
-      "total": 10,
-      "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. No se detectó cobertura de medios en las fuentes consultadas.",
-        "fuentes": [
-          {
-            "nombre": "OpenAI",
-            "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-            "tipo": "oficial"
-          }
-        ]
-      },
-      "descarte": "",
-      "naturaleza": "caso_cliente",
-      "titulo_original": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
-    },
-    {
-      "id": "h01",
-      "titular": "OpenAI mide supervisión humana en investigación IA",
-      "resumen": "OpenAI publica que rastrea decisiones de Codex al diseñar experimentos y cuántas veces los investigadores las detectan.",
-      "porque_importa": "A quien dirige experimentos IA le sirve saber cuánta supervisión real se necesita.",
-      "angulo": "¿Cuánta vigilancia humana es suficiente para IA?",
+      "id": "h02",
+      "titular": "OpenAI muestra su nueva UI inteligente",
+      "resumen": "OpenAI explicó la arquitectura de la UI de ChatGPT: nuevo formato de respuesta, compilador del lado del servidor y renderizadores nativos.",
+      "porque_importa": "Quien programa interfaces verá cómo estructurar respuestas para UI más reactivas.",
+      "angulo": "Detrás de la UI que ya usás en ChatGPT",
       "formato": "post",
       "puntos": {
         "senal": 3,
@@ -384,21 +297,21 @@
         "fuentes": [
           {
             "nombre": "OpenAI",
-            "link": "https://openai.com/index/human-oversight-of-ai-research",
+            "link": "https://openai.com/index/how-we-built-intelligent-ui",
             "tipo": "oficial"
           }
         ]
       },
       "descarte": "",
-      "naturaleza": "investigacion",
-      "titulo_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+      "naturaleza": "lanzamiento",
+      "titulo_original": "How we built Intelligent UI in ChatGPT"
     },
     {
-      "id": "h18",
+      "id": "h07",
       "titular": "Gemini ayuda a descubrir pruebas matemáticas",
-      "resumen": "Google Research presentó Gemini como herramienta para asistir en la generación de pruebas en matemáticas.",
-      "porque_importa": "Un profesor o investigador en matemáticas podrá usar Gemini para explorar pasos de demostraciones más rápido.",
-      "angulo": "IA que colabora en la creación de pruebas matemáticas",
+      "resumen": "Google Research anunció que Gemini colabora en la generación de pruebas matemáticas.",
+      "porque_importa": "Quien programa algoritmos de investigación podrá usar Gemini para validar conjeturas más rápido.",
+      "angulo": "IA que escribe demostraciones, ¿qué tan fiable es?",
       "formato": "post",
       "puntos": {
         "senal": 2,
@@ -418,47 +331,45 @@
           }
         ]
       },
-      "descarte": "",
-      "naturaleza": "investigacion",
+      "descarte": "Escasa información técnica, parece anuncio sin métricas",
+      "naturaleza": "lanzamiento",
       "titulo_original": "Mathematical proof discovery with Gemini"
-    }
-  ],
-  "descartados": [
+    },
     {
-      "id": "h20",
-      "titular": "Martin Casado minimiza riesgo de IA en ciberseguridad",
-      "resumen": "En TechCrunch, el inversor de a16z dice que la IA no representa una amenaza apocalíptica para la seguridad.",
-      "porque_importa": "Si trabajás en seguridad, la opinión sugiere que no debés priorizar alarmas exageradas sobre IA.",
-      "angulo": "Un líder de a16z tranquiliza al sector ante temores de IA.",
+      "id": "h08",
+      "titular": "Model Specializer acelera prototipos de IA",
+      "resumen": "Google Research presentó Model Specializer para reducir cuellos de botella en el desarrollo de modelos de salud y biociencia.",
+      "porque_importa": "Quien programa en biociencia podrá iterar modelos sin esperar largas fases de entrenamiento.",
+      "angulo": "Prototipado rápido de IA, ¿realmente corta tiempos?",
       "formato": "post",
       "puntos": {
         "senal": 2,
-        "impacto": 1,
-        "conversacion": 3,
+        "impacto": 2,
+        "conversacion": 2,
         "antihype": 2
       },
       "total": 8,
       "verificacion": {
-        "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google Research en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
         "fuentes": [
           {
-            "nombre": "TechCrunch",
-            "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-            "tipo": "medio"
+            "nombre": "Google Research",
+            "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+            "tipo": "oficial"
           }
         ]
       },
-      "descarte": "entrevista sin datos nuevos ni métricas",
-      "naturaleza": "opinion",
-      "titulo_original": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+      "descarte": "Poco detalle sobre resultados o disponibilidad",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
     },
     {
-      "id": "h17",
-      "titular": "Riesgo de privacidad en mandato europeo de datos de búsqueda",
-      "resumen": "Google Research advierte que la nueva normativa europea de intercambio de datos de búsqueda podría comprometer la privacidad de los usuarios.",
-      "porque_importa": "Un responsable de cumplimiento en una empresa digital tendrá que revisar cómo afecta la normativa a sus flujos de datos.",
-      "angulo": "La regulación europea podría abrir una brecha de privacidad",
+      "id": "h06",
+      "titular": "Riesgos de la norma europea de datos de búsqueda",
+      "resumen": "Google Research advierte que la nueva obligación de compartir datos de búsqueda podría afectar la privacidad.",
+      "porque_importa": "Quien maneja la comunicación de una marca deberá replantear el uso de datos de usuarios en Europa.",
+      "angulo": "¿Protección o freno a la innovación?",
       "formato": "post",
       "puntos": {
         "senal": 1,
@@ -478,169 +389,342 @@
           }
         ]
       },
-      "descarte": "poco dato concreto, más opinión",
+      "descarte": "Falta de datos concretos, es más opinión que hecho",
       "naturaleza": "opinion",
       "titulo_original": "Why Europe’s search data sharing mandate puts users’ privacy at risk"
-    },
+    }
+  ],
+  "descartados": [
     {
-      "id": "h73",
-      "titular": "México entre los mayores exportadores por IA",
-      "resumen": "Xataka México afirma que la IA impulsa ahora al país entre los siete mayores exportadores.",
-      "porque_importa": "Si trabajás en exportaciones, la noticia sugiere que la IA puede abrir nuevos mercados, aunque sin cifras.",
-      "angulo": "Se dice que la IA está reconfigurando la balanza comercial mexicana.",
-      "formato": "post",
+      "id": "h30",
+      "titular": "Ex‑investigadores acusan a OpenAI y Anthropic de relajar seguridad",
+      "resumen": "Ex‑miembros de OpenAI y Anthropic declararon bajo juramento que ambas compañías aflojaron normas de seguridad para no quedarse atrás en la carrera de IA.",
+      "porque_importa": "Un responsable de compliance en una startup de IA debe reconsiderar sus protocolos internos ante posibles presiones competitivas.",
+      "angulo": "¿Hasta dónde llegan las presiones del mercado en la seguridad de la IA?",
+      "formato": "hilo",
       "puntos": {
-        "senal": 1,
+        "senal": 2,
         "impacto": 1,
-        "conversacion": 2,
-        "antihype": 1
+        "conversacion": 4,
+        "antihype": 2
       },
-      "total": 5,
+      "total": 9,
       "verificacion": {
         "estado": "sin_confirmar",
-        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
         "fuentes": [
           {
-            "nombre": "Xataka México",
-            "link": "https://www.xataka.com.mx/robotica-e-ia/mexico-esta-siete-mayores-exportadores-mundo-su-nuevo-motor-economico-inteligencia-artificial",
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
             "tipo": "medio"
           }
         ]
       },
-      "descarte": "afirmación sin datos verificables",
+      "descarte": "Falta de datos verificables, se basa en declaraciones sin evidencia pública.",
       "naturaleza": "opinion",
-      "titulo_original": "México ya está entre los siete mayores exportadores del mundo. Su nuevo motor económico es la inteligencia artificial"
+      "titulo_original": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race"
     },
     {
-      "id": "h05",
-      "titular": "Qodo afirma revisión de código 1.5× más rápida",
-      "resumen": "Según OpenAI, GPT‑5.6 reduce tokens 50 % y GPT‑6 aumenta en 20 % los hallazgos de bugs aceptados.",
-      "porque_importa": "Desarrolladores que revisan código podrían ahorrar tiempo y tokens con la nueva versión.",
-      "angulo": "¿Realmente la nueva versión acelera la revisión de código?",
+      "id": "h32",
+      "titular": "Investigador de DeepMind renuncia y advierte pérdida de control de IA",
+      "resumen": "Neel Nanda, jefe del equipo de interpretabilidad de DeepMind, dejó la empresa alertando que la IA podría superar la supervisión humana en 3‑12 meses.",
+      "porque_importa": "Un gestor de riesgos en una firma de IA debe revisar sus planes de contingencia ante posibles brechas de control.",
+      "angulo": "¿Cuánto tiempo nos queda antes de que la IA sea opaca?",
       "formato": "post",
       "puntos": {
         "senal": 2,
-        "impacto": 2,
-        "conversacion": 1,
-        "antihype": 1
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
       },
-      "total": 6,
+      "total": 8,
       "verificacion": {
-        "estado": "comunicado",
-        "motivo": "Lo dijo OpenAI en su propio blog y es una pieza de promoción. No se detectó cobertura de medios en las fuentes consultadas.",
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
         "fuentes": [
           {
-            "nombre": "OpenAI",
-            "link": "https://openai.com/business/customer-stories/qodo",
-            "tipo": "oficial"
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+            "tipo": "medio"
           }
         ]
       },
-      "descarte": "Cifras sin estudio independiente",
-      "naturaleza": "promocion",
-      "titulo_original": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+      "descarte": "Declaración personal sin evidencia cuantitativa.",
+      "naturaleza": "opinion",
+      "titulo_original": "Google Deepmind safety researcher steps down, warns we could lose control of AI"
+    },
+    {
+      "id": "h53",
+      "titular": "Amodei critica dependencia de Nvidia en Anthropic",
+      "resumen": "El CEO de Anthropic, Dario Amodei, dijo que una empresa no debe depender de la imagen de una sola persona, refiriéndose a Jensen Huang.",
+      "porque_importa": "Quien dirige una startup de IA considerará diversificar su liderazgo para evitar riesgos de imagen.",
+      "angulo": "¿Es saludable que una empresa dependa de un solo rostro?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/19/estan-por-encima-de-la-ley-la-critica-de-dario-amodei-ceo-de-anthropic-a-la-reincorporacion-de-jensen-huang-a-nvidia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos concretos, solo opinión",
+      "naturaleza": "opinion",
+      "titulo_original": "“Están por encima de la ley”, la crítica de Dario Amodei, CEO de Anthropic, a la reincorporación de Jensen Huang a Nvidia"
+    },
+    {
+      "id": "h37",
+      "titular": "Ensayo critica armas de IA en Dune",
+      "resumen": "Wired publica un artículo que argumenta que el universo de Dune rechaza armas de IA y sugiere que la industria debería reflexionar.",
+      "porque_importa": "Invita a quienes diseñan IA a reconsiderar riesgos éticos.",
+      "angulo": "¿Debería la ficción guiar la regulación de IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Wired. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayormente reflexión.",
+      "naturaleza": "opinion",
+      "titulo_original": "The ‘Dune’ Universe Hates AI Weapons. We All Should"
     }
   ],
   "nota_dia": {
     "nota": "h03",
-    "tesis": "GPT‑Live‑1.2 permite que la IA vea, escuche y hable en tiempo real, pero la fuente no indica que esto elimine la necesidad de cambiar de herramienta; simplemente añade capacidad de video full‑duplex.",
-    "mirar": "Esperar la confirmación de precios y de la disponibilidad concreta para usuarios fuera de los planes Plus, Pro, Business y Enterprise."
+    "tesis": "El soporte de video full‑duplex en GPT‑Live‑1.2 permite que quien edita video obtenga subtítulos y respuestas en tiempo real mientras graba, lo que abre la posibilidad de integrar IA directamente en flujos de producción. Lo que el anuncio no aclara es el costo del acceso ni los requisitos de ancho de banda o hardware para usarlo de forma continua.",
+    "mirar": "En los próximos días será clave averiguar si la API ya está disponible para integraciones externas y qué limitaciones de uso impone OpenAI."
   },
   "piezas": {
     "reel": {
-      "nota": "h03",
-      "titulo": "GPT‑Live‑1.2 lleva video full‑duplex a la IA",
+      "nota": "h01",
+      "titulo": "OpenAI mide la supervisión humana en IA",
       "beats": [
         {
           "t": "0:00",
-          "texto": "OpenAI lanzó GPT‑Live‑1.2 con video bidireccional.",
-          "pantalla": "Logo de OpenAI y título del modelo"
+          "texto": "OpenAI publicó un informe sobre supervisión humana.",
+          "pantalla": "Logo de OpenAI y título del informe"
         },
         {
           "t": "0:07",
-          "texto": "La IA puede ver lo que compartís por cámara.",
-          "pantalla": "Captura de pantalla de ChatGPT con cámara activada"
+          "texto": "El estudio sigue decisiones que Codex toma al diseñar experimentos.",
+          "pantalla": "Ejemplo de código y decisiones resaltadas"
         },
         {
           "t": "0:14",
-          "texto": "Escucha tu audio y responde en tiempo real.",
-          "pantalla": "Animación de ondas de sonido y respuesta escrita"
+          "texto": "Los investigadores anotan cuándo detectan esas decisiones.",
+          "pantalla": "Manos marcando detecciones en una tabla"
         },
         {
           "t": "0:21",
-          "texto": "Todo ocurre sin cambiar de herramienta.",
-          "pantalla": "Editor de video y ChatGPT en la misma ventana"
+          "texto": "Así se calcula cuántas decisiones son identificables por humanos.",
+          "pantalla": "Gráfica de porcentaje de detecciones"
         },
         {
           "t": "0:28",
-          "texto": "Disponible para usuarios Plus, Pro, Business y Enterprise.",
-          "pantalla": "Lista de planes de suscripción de OpenAI"
+          "texto": "Quien dirige proyectos de IA puede usar esos datos para calibrar revisión humana.",
+          "pantalla": "Gerente de IA revisando métricas en pantalla"
         }
       ]
     },
     "carrusel": {
-      "nota": "h39",
-      "titulo": "Claude destina $100 M en grants para biología",
+      "nota": "h03",
+      "titulo": "GPT‑Live‑1.2 y video full‑duplex",
       "placas": [
-        "Anthropic ofrece hasta 100 millones de dólares en subvenciones.",
-        "Los grants están dirigidos a científicos que prueben hipótesis generadas por Claude.",
-        "Claude ha creado “miles” de posibles descubrimientos biológicos.",
-        "La empresa busca validar esas ideas con investigación humana.",
-        "Los investigadores pueden solicitar fondos para experimentos reales.",
-        "Es una invitación a combinar IA y laboratorio para avanzar la biología."
+        "OpenAI lanzó GPT‑Live‑1.2 con video en tiempo real para ChatGPT y su API.",
+        "El modelo ve lo que compartís y responde mientras hablás.",
+        "La IA procesa video en vivo y genera respuestas en tiempo real.",
+        "Ideal para editores de video que necesiten feedback instantáneo.",
+        "Se integra en apps macOS y Windows mediante Skydive.",
+        "Es un anuncio de OpenAI, no un estudio independiente."
       ]
     },
     "post": {
-      "nota": "h07",
-      "titulo": "OpenAI acelera inferencia con chips Etched",
-      "texto": "OpenAI optimizó un kernel Kimi‑K3 en chips Etched.\nEn 28 horas alcanzó el 97 % del techo de rendimiento estimado.\nSi programás modelos de lenguaje, la latencia reducida permite iterar más rápido.\n¿Te imaginás entrenar y probar cambios en cuestión de horas en vez de días?"
+      "nota": "h03",
+      "titulo": "GPT‑Live‑1.2: video en tiempo real para editores",
+      "texto": "OpenAI anunció GPT‑Live‑1.2.\n\nLa IA ahora recibe video en tiempo real y responde mientras escuchás.\n\nPara quien edita video, eso significa subtítulos y respuestas al instante, sin esperar a la transcripción.\n\nEl anuncio también menciona Skydive, que lleva el control de computadoras a través de video en vivo.\n\nEsta capacidad permite obtener información visual y textual simultáneamente durante la grabación."
     },
     "hilo": {
-      "nota": "h39",
-      "titulo": "Grants de Anthropic para validar IA en biología",
+      "nota": "h01",
+      "titulo": "Supervisión humana en IA: ¿Cuán eficaz es?",
       "partes": [
-        "Anthropic anunció hasta 100 M USD en grants para científicos.",
-        "Claude generó decenas de miles de hipótesis biológicas.\nLa IA propone descubrimientos, pero necesita pruebas humanas.",
-        "Los investigadores pueden solicitar fondos para validar esas ideas.\nEs una forma de financiar experimentos que de otro modo no se financiarían.",
-        "¿Qué tipo de proyecto biológico te gustaría probar con ese apoyo?"
+        "OpenAI publicó un informe que mide la supervisión humana en sus experimentos con Codex.",
+        "El equipo rastrea cada decisión que el modelo toma al diseñar experimentos.",
+        "Los investigadores anotan cuándo detectan esas decisiones y cuándo no.",
+        "Con esos datos, se calcula el porcentaje de decisiones identificables por humanos.",
+        "Quien lidera proyectos de IA puede usar la métrica para ajustar cuánta revisión humana necesita."
       ]
     },
     "opencast": {
       "notas": [
-        "h07",
+        "h01",
         "h03"
       ],
       "preguntas": [
-        "¿Cuánto tiempo realmente ahorrás al pasar de 28 horas a menos del 97 % del techo de rendimiento?",
-        "¿Qué limitaciones encontraste al usar video full‑duplex en tu flujo de edición?",
-        "¿Creés que la combinación de inferencia rápida y video en tiempo real cambia la forma de prototipar IA?"
+        "¿Con qué frecuencia los investigadores realmente detectan decisiones de la IA en la práctica?",
+        "¿Qué riesgos existen si la supervisión humana es insuficiente en entornos críticos?",
+        "¿Cómo podría afectar a los editores de video la integración de video full‑duplex en sus flujos de trabajo?"
       ],
       "nota": null
     }
   },
   "fidelidad": {
     "detectadas": 2,
-    "corregidas": 0,
-    "pendientes": [
-      {
-        "donde": "pieza:reel",
-        "tipo": "afirmacion",
-        "detalle": "«Todo ocurre sin cambiar de herramienta.»: La fuente no menciona que el uso de GPT‑Live‑1.2 elimine la necesidad de cambiar de herramienta"
-      },
-      {
-        "donde": "pieza:carrusel",
-        "tipo": "afirmacion",
-        "detalle": "«Claude ha creado “miles” de posibles descubrimientos biológicos.»: La fuente indica \"tens of thousands\" de descubrimientos, no solo \"miles\""
-      }
-    ],
+    "corregidas": 2,
+    "pendientes": [],
     "revision_modelo": true,
     "revision_modelo_final": true
   },
   "todo_lo_revisado": [
     {
-      "id": "h80",
-      "titular": "ChatGPT llega a Apple Watch",
+      "id": "h57",
+      "titular": "IA predice composición de cálculos renales con 73% de acierto",
       "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "GPT‑Live‑1.2 permite video full‑duplex",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI",
+        "TechCrunch",
+        "The Decoder",
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h54",
+      "titular": "Brasil propone ley que obliga pagar a autores por entrenar IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Policías US usan IA para comparar casquillos en minutos",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Meta lanza Muse Glimmer 1.5, modelo de 30 B en GPU de 24 GB",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Neel Nanda deja DeepMind y advierte sobre riesgos de IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI mide supervisión humana en investigación IA",
+      "total": 13,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Estudio muestra que agentes IA replican burocracia humana",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h48",
+      "titular": "Familia demanda a Grok por fomentar apuestas y suicidio",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Anthropic bloqueará uso de Claude para pre‑entrenamiento externo",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Anthropic lanza Rattle, lenguaje verificable",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "IA inundará WhatsApp e Instagram en Navidad",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h55",
+      "titular": "Microsoft usa IA para reescribir código de Windows",
+      "total": 10,
       "estado": "sin_confirmar",
       "naturaleza": "lanzamiento",
       "fuentes": [
@@ -648,121 +732,38 @@
       ]
     },
     {
-      "id": "h71",
-      "titular": "Estudio muestra que chatbots ignoran normas de seguridad",
-      "total": 14,
+      "id": "h49",
+      "titular": "Microsoft pospone cifrado poscuántico a 2027 por IA",
+      "total": 10,
       "estado": "sin_confirmar",
-      "naturaleza": "investigacion",
+      "naturaleza": "lanzamiento",
       "fuentes": [
-        "Hipertextual"
+        "WWWhat's new"
       ]
     },
     {
-      "id": "h07",
-      "titular": "OpenAI acelera inferencia con chips Etched",
-      "total": 13,
-      "estado": "verificada",
+      "id": "h02",
+      "titular": "OpenAI muestra su nueva UI inteligente",
+      "total": 9,
+      "estado": "comunicado",
       "naturaleza": "lanzamiento",
       "fuentes": [
         "OpenAI"
       ]
     },
     {
-      "id": "h03",
-      "titular": "GPT‑Live‑1.2 permite video full‑duplex",
-      "total": 12,
-      "estado": "verificada",
-      "naturaleza": "lanzamiento",
+      "id": "h30",
+      "titular": "Ex‑investigadores acusan a OpenAI y Anthropic de relajar seguridad",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
       "fuentes": [
-        "OpenAI",
-        "WWWhat's new",
         "The Decoder"
       ]
     },
     {
-      "id": "h39",
-      "titular": "Claude ofrece $100 M en grants para biología",
-      "total": 12,
-      "estado": "verificada",
-      "naturaleza": "caso_cliente",
-      "fuentes": [
-        "The Verge",
-        "Wired"
-      ]
-    },
-    {
-      "id": "h38",
-      "titular": "FTC y DOJ exigen revisión antitrust a reverse acquihires",
-      "total": 12,
-      "estado": "sin_confirmar",
-      "naturaleza": "evento",
-      "fuentes": [
-        "The Verge"
-      ]
-    },
-    {
-      "id": "h16",
-      "titular": "NVIDIA muestra AI Agents en Omniverse",
-      "total": 11,
-      "estado": "comunicado",
-      "naturaleza": "evento",
-      "fuentes": [
-        "NVIDIA"
-      ]
-    },
-    {
-      "id": "h21",
-      "titular": "EFF lanza extensión para quitar IA de resultados de búsqueda",
-      "total": 11,
-      "estado": "sin_confirmar",
-      "naturaleza": "caso_cliente",
-      "fuentes": [
-        "TechCrunch"
-      ]
-    },
-    {
-      "id": "h04",
-      "titular": "Abundance Wealth usa ChatGPT y Codex para papeles",
-      "total": 10,
-      "estado": "comunicado",
-      "naturaleza": "caso_cliente",
-      "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h01",
-      "titular": "OpenAI mide supervisión humana en investigación IA",
-      "total": 9,
-      "estado": "comunicado",
-      "naturaleza": "investigacion",
-      "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h75",
-      "titular": "Samsung y NVIDIA añaden HDR10+ a GeForce NOW",
-      "total": 9,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Xataka México"
-      ]
-    },
-    {
-      "id": "h18",
+      "id": "h07",
       "titular": "Gemini ayuda a descubrir pruebas matemáticas",
-      "total": 8,
-      "estado": "comunicado",
-      "naturaleza": "investigacion",
-      "fuentes": [
-        "Google Research"
-      ]
-    },
-    {
-      "id": "h19",
-      "titular": "Model Specializer acelera prototipos de IA",
       "total": 8,
       "estado": "comunicado",
       "naturaleza": "lanzamiento",
@@ -772,77 +773,47 @@
     },
     {
       "id": "h08",
-      "titular": "OpenAI publica informe post‑elección 2026",
+      "titular": "Model Specializer acelera prototipos de IA",
       "total": 8,
       "estado": "comunicado",
-      "naturaleza": "investigacion",
+      "naturaleza": "lanzamiento",
       "fuentes": [
-        "OpenAI"
+        "Google Research"
       ]
     },
     {
-      "id": "h20",
-      "titular": "Martin Casado minimiza riesgo de IA en ciberseguridad",
+      "id": "h47",
+      "titular": "Anthropic destina 100 M USD a validar descubrimientos IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Investigador de DeepMind renuncia y advierte pérdida de control de IA",
       "total": 8,
       "estado": "sin_confirmar",
       "naturaleza": "opinion",
       "fuentes": [
-        "TechCrunch"
+        "The Decoder"
       ]
     },
     {
-      "id": "h37",
-      "titular": "Skydive llega a la app de ChatGPT para Windows",
+      "id": "h21",
+      "titular": "Anthropic muestra que IA reduce burocracia interna",
       "total": 8,
       "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
+      "naturaleza": "caso_cliente",
       "fuentes": [
-        "The Verge"
-      ]
-    },
-    {
-      "id": "h02",
-      "titular": "OpenAI detalla UI inteligente de ChatGPT",
-      "total": 6,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h05",
-      "titular": "Qodo afirma revisión de código 1.5× más rápida",
-      "total": 6,
-      "estado": "comunicado",
-      "naturaleza": "promocion",
-      "fuentes": [
-        "OpenAI"
+        "Xataka"
       ]
     },
     {
       "id": "h06",
-      "titular": "OpenAI lanza plugin de Marketing para ChatGPT",
-      "total": 6,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "OpenAI"
-      ]
-    },
-    {
-      "id": "h87",
-      "titular": "Nuevos plugins para importar datos a Datasette",
-      "total": 6,
-      "estado": "sin_confirmar",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Simon Willison"
-      ]
-    },
-    {
-      "id": "h17",
-      "titular": "Riesgo de privacidad en mandato europeo de datos de búsqueda",
+      "titular": "Riesgos de la norma europea de datos de búsqueda",
       "total": 5,
       "estado": "comunicado",
       "naturaleza": "opinion",
@@ -851,69 +822,39 @@
       ]
     },
     {
-      "id": "h73",
-      "titular": "México entre los mayores exportadores por IA",
-      "total": 5,
+      "id": "h53",
+      "titular": "Amodei critica dependencia de Nvidia en Anthropic",
+      "total": 4,
       "estado": "sin_confirmar",
       "naturaleza": "opinion",
       "fuentes": [
-        "Xataka México"
+        "Infobae"
       ]
     },
     {
-      "id": "h13",
-      "titular": "Nuevo LoRA para Qwen‑4",
+      "id": "h20",
+      "titular": "China destaca su capacidad tecnológica bajo tierra",
       "total": 4,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
       "fuentes": [
-        "Hugging Face"
+        "Xataka"
       ]
     },
     {
-      "id": "h14",
-      "titular": "vLLM incorpora segmentación y punteo sin texto",
+      "id": "h37",
+      "titular": "Ensayo critica armas de IA en Dune",
       "total": 4,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
       "fuentes": [
-        "Hugging Face"
+        "Wired"
       ]
     },
     {
-      "id": "h15",
-      "titular": "Granite Switch 4.1.2 amplía modelos Frontier",
-      "total": 4,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Hugging Face"
-      ]
-    },
-    {
-      "id": "h10",
-      "titular": "Google lanza EmbeddingGemma para biomedicina",
+      "id": "h05",
+      "titular": "NVIDIA Nemotron 3.5 mejora ASR en árabe",
       "total": 3,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h11",
-      "titular": "Google Finance llega a iOS",
-      "total": 3,
-      "estado": "comunicado",
-      "naturaleza": "lanzamiento",
-      "fuentes": [
-        "Google AI"
-      ]
-    },
-    {
-      "id": "h12",
-      "titular": "NVIDIA Nemotron 3.5 Transcribe en árabe",
-      "total": 2,
       "estado": "comunicado",
       "naturaleza": "investigacion",
       "fuentes": [
@@ -921,23 +862,43 @@
       ]
     },
     {
-      "id": "h09",
-      "titular": "Google AI resume 2026 sin detalle",
-      "total": 0,
+      "id": "h56",
+      "titular": "Historia de los hermanos Amodei y la creación de Claude",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "GPT‑6.3 Astra genera ganancias ficticias en simulador",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Google 2026: visión de la era agente",
+      "total": 1,
       "estado": "comunicado",
-      "naturaleza": "evento",
+      "naturaleza": "promocion",
       "fuentes": [
         "Google AI"
       ]
     },
     {
-      "id": "h74",
-      "titular": "Bocina Sony en oferta navideña",
+      "id": "h36",
+      "titular": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "total": 0,
       "estado": "sin_confirmar",
-      "naturaleza": "promocion",
+      "naturaleza": "otro",
       "fuentes": [
-        "Xataka México"
+        "Wired"
       ]
     }
   ]

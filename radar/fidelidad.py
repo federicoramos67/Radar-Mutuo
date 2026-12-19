@@ -232,9 +232,16 @@ def revisar_modelo(publicables, piezas, nota_dia, cliente):
         datos = cliente.pedir_json(SISTEMA_REVISAR, json.dumps(paquete, ensure_ascii=False), max_tokens=1200, temperatura=0.0)
     except SinModelo:
         return None
+    if not isinstance(datos, dict) or not isinstance(datos.get("alertas"), list):
+        return None
     out = []
-    for a in (datos.get("alertas") or []) if isinstance(datos, dict) else []:
-        frase = _plano(a.get("frase", "") if isinstance(a, dict) else "")
+    for a in datos["alertas"]:
+        if not isinstance(a, dict) or any(
+            not isinstance(a.get(campo), str) or not a[campo].strip()
+            for campo in ("donde", "frase", "problema")
+        ):
+            return None
+        frase = _plano(a["frase"])
         # Regla del código: una recomendación o una pregunta no es una afirmación de hecho.
         if any(frase.startswith(m) or f" {m} " in f" {frase[:40]} " for m in CONSEJO):
             continue
@@ -287,17 +294,16 @@ def controlar(publicables, piezas, nota_dia, cliente):
     if a_corregir and cliente.disponible:
         piezas, nota_dia = corregir(publicables, piezas, nota_dia, a_corregir, cliente)
     despues = revisar_mecanico(publicables, piezas, nota_dia)
-    # Lo que el modelo marcó y no se pudo confirmar como resuelto queda a la vista si la
-    # frase exacta sigue en el texto.
-    textos = json.dumps({"p": piezas, "n": nota_dia, "g": [{k: g.get(k) for k in ("titular", "resumen", "porque_importa", "angulo")} for g in publicables]}, ensure_ascii=False)
-    for a in del_modelo or []:
-        frase = re.search(r"«(.+?)»", a["detalle"])
-        if frase and len(frase.group(1)) > 12 and frase.group(1) in textos:
-            despues.append(a)
+    revision_final = None
+    if a_corregir and cliente.disponible:
+        revision_final = revisar_modelo(publicables, piezas, nota_dia, cliente)
+        # Sin revisión final válida no hay evidencia de que se resolvieran.
+        despues.extend((del_modelo or []) if revision_final is None else revision_final)
     informe = {
         "detectadas": len(a_corregir),
         "corregidas": max(0, len(a_corregir) - len(despues)),
         "pendientes": despues,
         "revision_modelo": del_modelo is not None,
+        "revision_modelo_final": revision_final is not None,
     }
     return piezas, nota_dia, informe

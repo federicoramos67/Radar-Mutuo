@@ -4,15 +4,16 @@ Esta parte la decide el código, no el modelo de lenguaje, a propósito:
 un modelo puede sonar seguro sin tener razón. Las reglas son pocas y se leen
 en voz alta:
 
-  1. Si lo cuentan dos medios de dominios distintos, está VERIFICADA (corroborada).
+  1. Si lo cuentan dos medios de dominios distintos, está VERIFICADA según esta
+     regla de cobertura; no se comprobó independencia editorial ni veracidad general.
   2. Si lo publicó la propia empresa y además lo cubre al menos un medio, está
-     VERIFICADA (fuente primaria + cobertura).
+     VERIFICADA (fuente primaria + cobertura, sin independencia comprobada).
   3. Si lo publicó solo la propia empresa:
        - si es un lanzamiento o una investigación con datos concretos, está
          VERIFICADA como fuente primaria: es cierto que existe;
        - si es un caso de cliente, una opinión, una promoción o no se puede
          saber qué es, es un COMUNICADO: es cierto que la empresa lo dijo, pero
-         nadie independiente lo cubrió. Se muestra aparte y no es publicable.
+         no se detectó cobertura de medios en las fuentes consultadas. Se muestra aparte y no es publicable.
   4. Si lo cuenta un solo medio, o solo un agregador, queda SIN CONFIRMAR.
 
 El modelo informa la "naturaleza" de la nota (lanzamiento, caso de cliente…),
@@ -49,9 +50,9 @@ def verificar(grupo):
     oficiales = [i for i in items if i["tipo"] == "oficial"]
     medios = {dominio(i["link"]) for i in items if i["tipo"] == "medio"}
     if len(medios) >= 2:
-        estado, motivo = "verificada", f"Corroborada por {len(medios)} medios independientes."
+        estado, motivo = "verificada", f"Cobertura de {len(medios)} medios en dominios distintos; independencia editorial no comprobada."
     elif oficiales and medios:
-        estado, motivo = "verificada", f"Fuente primaria ({oficiales[0]['fuente']}) con cobertura independiente."
+        estado, motivo = "verificada", f"Fuente primaria ({oficiales[0]['fuente']}) con cobertura de medios; independencia editorial no comprobada."
     elif oficiales:
         # Provisorio: se decide entre verificada y comunicado después de puntuar.
         estado, motivo = "solo_oficial", f"Solo lo publicó {oficiales[0]['fuente']}."
@@ -102,5 +103,5 @@ def reclasificar(grupo):
             tipo = "una pieza de opinión"
         else:
             tipo = "un anuncio sin datos verificables"
-        v["motivo"] = f"Lo dijo {empresa} en su propio blog y es {tipo}. Ningún medio independiente lo cubrió todavía."
+        v["motivo"] = f"Lo dijo {empresa} en su propio blog y es {tipo}. No se detectó cobertura de medios en las fuentes consultadas."
     return v

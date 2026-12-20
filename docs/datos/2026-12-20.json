@@ -1,0 +1,780 @@
+{
+  "fecha": "2026-12-20T12:41:00.302682-03:00",
+  "revisados": 49,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1481
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h22",
+      "titular": "Probé ChatGPT en iPhone y apenas lo seguí",
+      "resumen": "Un autor narra su experiencia usando ChatGPT en tiempo real desde su iPhone, describiendo retrasos y limitaciones.",
+      "porque_importa": "Quien crea contenido móvil verá si la IA le ayuda o entorpece su flujo de trabajo.",
+      "angulo": "¿Vale la pena depender de ChatGPT en el móvil para crear rápido?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Wired",
+            "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "opinion",
+      "titulo_original": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up"
+    },
+    {
+      "id": "h03",
+      "titular": "OpenAI dice haber resuelto un problema del Milenio",
+      "resumen": "OpenAI afirma haber encontrado una solución a uno de los problemas matemáticos del Milenio, sin evidencia pública aún.",
+      "porque_importa": "Si la solución se verifica, quien investiga matemáticas tendría una nueva herramienta de referencia.",
+      "angulo": "¿Puede una IA realmente cerrar un problema abierto durante décadas?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Baja verificación y poco impacto inmediato",
+      "naturaleza": "investigacion",
+      "titulo_original": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h34",
+      "titular": "Google duplica precio de la API Gemini 4",
+      "resumen": "Google anunció que el costo de su API Gemini 4 se duplicó y que habrá más ajustes a partir de enero 2027.",
+      "porque_importa": "Quien programa servicios con IA verá aumentos de gasto y deberá replantear presupuestos.",
+      "angulo": "¿Vale la pena seguir usando Gemini 4 tras el alza de precios?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/20/google-duplico-el-precio-de-su-api-de-gemini-4-y-encarece-programar-con-inteligencia-artificial/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Google duplicó el precio de su API de Gemini 4 y encarece programar con inteligencia artificial"
+    },
+    {
+      "id": "h15",
+      "titular": "Un solo agente iguala a equipos multi‑agente",
+      "resumen": "Investigadores de Cambridge y Google Cloud probaron Claude Sonnet 5 y Gemini 3.8 Flash; un agente optimizado igualó o superó a equipos, con costos hasta 10 % del gasto.",
+      "porque_importa": "Quien diseña pipelines de IA podrá simplificar la arquitectura y ahorrar presupuesto.",
+      "angulo": "Menos agentes, mismo rendimiento: ¿el futuro de los sistemas multi‑IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Maybe your AI setup doesn't need a whole team of agents after all"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h27",
+      "titular": "Estudiante completa carrera con IA y pierde título",
+      "resumen": "Riley Walz dejó que un agente de IA asistiera a clases y realizara tareas, logrando terminar casi toda la carrera antes de ser descubierto y perder el título.",
+      "porque_importa": "Quien enseña o evalúa, debe considerar cómo la IA puede sustituir el trabajo académico de los estudiantes.",
+      "angulo": "Cuando la IA hace el trabajo académico, ¿quién es responsable?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Hipertextual. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Historia sensacionalista, pocos datos concretos",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario"
+    },
+    {
+      "id": "h38",
+      "titular": "Ex‑investigador de Google advierte riesgo IA",
+      "resumen": "Neel Nanda, ex‑líder de interpretabilidad en DeepMind, alertó sobre un posible “Chernóbil de la IA”.",
+      "porque_importa": "Quien programa IA ahora debe considerar riesgos de seguridad más allá del código.",
+      "angulo": "Una voz interna suelta una advertencia que suena a alarma.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/20/por-que-un-exinvestigador-de-google-advirtio-sobre-un-posible-chernobil-de-la-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayormente opinión.",
+      "naturaleza": "opinion",
+      "titulo_original": "Por qué un exinvestigador de Google advirtió sobre un posible “Chernóbil de la IA”"
+    },
+    {
+      "id": "h06",
+      "titular": "Jugar videojuegos para frenar ataques de IA",
+      "resumen": "Un autor sugiere que entretener agentes de IA con juegos como Civilization V puede ralentizar sus ataques.",
+      "porque_importa": "Quien diseña defensas contra IA podría explorar distracciones lúdicas como táctica.",
+      "angulo": "¿Puede el ocio ser una defensa contra agentes hostiles?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Idea sin datos ni pruebas",
+      "naturaleza": "opinion",
+      "titulo_original": "Resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos"
+    },
+    {
+      "id": "h16",
+      "titular": "Neil Lawrence afirma que IA alcanza razonamiento abstracto",
+      "resumen": "El investigador de Cambridge dice que las máquinas ya pueden manejar razonamiento lógico abstracto, pero que el reto sigue siendo la inteligencia social y su aplicación en salud y educación.",
+      "porque_importa": "Quien enseña IA debe actualizar contenidos sobre límites actuales de la tecnología.",
+      "angulo": "El próximo obstáculo de la IA no es el razonamiento, sino lo social",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Afirmaciones vagas sin datos verificables",
+      "naturaleza": "opinion",
+      "titulo_original": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h22",
+    "tesis": "Skydive permite que ChatGPT controle la pantalla a través de video en tiempo real, pero la experiencia en iPhone muestra retrasos que entorpecen el flujo de trabajo de creadores móviles. Además, el lanzamiento excluye a los usuarios profesionales de Europa, sin indicar precios ni disponibilidad futura.",
+    "mirar": "Esperar datos oficiales sobre la latencia real del modelo y la fecha en que se habilitará el acceso para usuarios europeos."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h22",
+      "titulo": "ChatGPT en iPhone: ¿flujo de trabajo o freno?",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Probé ChatGPT en mi iPhone usando la función Skydive.",
+          "pantalla": "Pantalla del iPhone con la app de ChatGPT abierta"
+        },
+        {
+          "t": "0:08",
+          "texto": "La IA procesa video en vivo de la pantalla, no solo capturas estáticas.",
+          "pantalla": "Animación que muestra video en tiempo real alimentando al modelo"
+        },
+        {
+          "t": "0:15",
+          "texto": "Sentí retrasos notables al generar respuestas mientras escribía.",
+          "pantalla": "Cronómetro y texto que se retrasa"
+        },
+        {
+          "t": "0:23",
+          "texto": "Los límites de procesamiento hacen que la edición sea más lenta.",
+          "pantalla": "Comparación de velocidad de escritura manual vs IA"
+        },
+        {
+          "t": "0:31",
+          "texto": "Si editás contenido móvil, la herramienta puede entorpecer más que ayudar.",
+          "pantalla": "Editor de video móvil frustrado"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h03",
+      "titulo": "OpenAI y el problema del Milenio",
+      "placas": [
+        "OpenAI dice haber resuelto uno de los siete problemas del Milenio.",
+        "Aún no hay evidencia pública que lo confirme.",
+        "Si se verifica, la solución impactaría a investigadores de matemáticas.",
+        "La afirmación proviene de un comunicado interno de OpenAI.",
+        "No se especifica cuál de los problemas se habría resuelto.",
+        "Queda pendiente la revisión por la comunidad científica."
+      ]
+    },
+    "post": {
+      "nota": "h22",
+      "titulo": "ChatGPT en el móvil: la experiencia real",
+      "texto": "Probé la función Skydive de OpenAI en mi iPhone.\n\nLa IA procesa video en vivo de la pantalla, pero noté retrasos al generar respuestas.\n\nPara quien crea contenido móvil, esos latencias pueden frenar el flujo de trabajo.\n\nSi necesitás rapidez al editar o escribir, la herramienta aún no está lista para sustituir la mano.\n\n¿Te animarías a usarla pese a las limitaciones?"
+    },
+    "hilo": {
+      "nota": "h03",
+      "titulo": "¿Puede una IA cerrar un problema del Milenio?",
+      "partes": [
+        "OpenAI anunció que su modelo interno habría resuelto uno de los problemas matemáticos del Milenio.",
+        "No se publicó ninguna prueba ni detalle del razonamiento detrás de la solución.",
+        "La comunidad académica aún no ha verificado la afirmación, por lo que sigue sin confirmarse.",
+        "Si se valida, la noticia cambiaría la forma en que los matemáticos usan herramientas de IA."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h22",
+        "h03"
+      ],
+      "preguntas": [
+        "¿Qué esperás de una IA que controla tu pantalla en tiempo real?",
+        "Si la solución al problema del Milenio es real, ¿cómo afectaría tu confianza en las IA?",
+        "¿Cuáles son los riesgos de depender de herramientas que aún no muestran evidencia pública?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": false
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h34",
+      "titular": "Google duplica precio de la API Gemini 4",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "Un solo agente iguala a equipos multi‑agente",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "IA simple supera a herramientas tradicionales en bugs de código",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "OpenAI escribe código de chips en 28 h",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "México necesita reforma constitucional para regular IA",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Probé ChatGPT en iPhone y apenas lo seguí",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Wired",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Meta usa Muse para crear anuncios personalizados",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "Ex‑ingeniero de xAI denuncia despido por alertar riesgos",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "Datasette y su calendario de adviento técnico",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "OpenAI dice haber resuelto un problema del Milenio",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Verge",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Red.es confirma acceso no autorizado a dominios .es",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Resumen del año: IA avanza, críticas aumentan",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Estudiante completa carrera con IA y pierde título",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Cómo usar Gemini para crear documentos desde cero",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Microsoft anuncia cifrado poscuántico para IA",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Meta AI genera imágenes navideñas de K‑pop",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Europa planifica 19 fábricas de IA y una plataforma soberana",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h38",
+      "titular": "Ex‑investigador de Google advierte riesgo IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Neil Lawrence afirma que IA alcanza razonamiento abstracto",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "WhatsApp lanza modo Navidad 2026",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Jugar videojuegos para frenar ataques de IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Historia de la primera foto editada con Photoshop",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Daniela Amodei deja OpenAI y funda Anthropic",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "Gran Wyoming y sus 20 pisos en Madrid",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Genbeta"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "Amodei advierte sobre IA y prudencia",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Muse llega a WhatsApp con peluche virtual",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Bloqueá tráfico de Anthropic desde tu web",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Inicia en Shanghái la World AI Cooperation Organization",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "Origen familiar de los fundadores de Anthropic",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Angelina Jolie compra tierras en Camboya",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Genbeta"
+      ]
+    }
+  ]
+}

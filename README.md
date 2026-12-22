@@ -1,16 +1,20 @@
-<p align="center">
-  <img src="media/readme/banner.png" alt="Radar Mutuo: del ruido al criterio" width="100%">
-</p>
+![Radar Mutuo · Automatización editorial](portada.png)
 
-# Radar Mutuo · Automatización editorial con Python
-
-**¿Qué novedades de IA justifican la atención de un equipo editorial, y con qué evidencia?** Radar transforma feeds dispersos en un brief con fuentes, estados y criterios visibles. El proceso genera insumos para que una persona decida qué llevar a un programa o publicar en redes; no publica esas piezas automáticamente.
+**De 22 fuentes de IA a una selección editorial con enlaces verificables.**
 
 [**Ver el brief en GitHub Pages**](https://federicoramos67.github.io/Radar-Mutuo/) · [**Ver una edición en JSON**](docs/datos/2026-12-18.json) · [Video de 32 s](media/radar-promo.mp4) · [Presentación](media/radar-presentacion.pdf)
 
+Radar agrupa noticias repetidas y muestra qué evidencia respalda cada historia. El equipo editorial decide qué llevar al aire y qué publicar en redes.
+
 ## Una ejecución que podés auditar
 
-La edición del **18 de diciembre de 2026** registra respuesta de **21 de 22 fuentes configuradas**, **94 entradas recientes**, **30 historias evaluadas** y **2 seleccionadas para el brief**. La [ejecución de Actions](https://github.com/federicoramos67/Radar-Mutuo/actions/runs/50335339584) terminó correctamente; el [JSON de esa edición](docs/datos/2026-12-18.json) permite revisar las fuentes, las decisiones y el estado del modelo. Es evidencia de una corrida real de la versión publicada, no una evaluación general de exactitud editorial, una garantía de puntualidad ni una medición del tiempo ahorrado.
+**18 de diciembre de 2026**
+
+| Fuentes que respondieron | Entradas recientes | Historias evaluadas | Seleccionadas |
+|---:|---:|---:|---:|
+| 21 de 22 | 94 | 30 | 2 |
+
+La [ejecución de Actions](https://github.com/federicoramos67/Radar-Mutuo/actions/runs/50335339584) terminó correctamente; el [JSON de esa edición](docs/datos/2026-12-18.json) permite revisar las fuentes, las decisiones y el estado del modelo. Es evidencia de una corrida real de la versión publicada, no una evaluación general de exactitud editorial, una garantía de puntualidad ni una medición del tiempo ahorrado.
 
 ## Cómo pasa de 22 feeds a un brief
 

@@ -1,0 +1,1006 @@
+{
+  "fecha": "2026-12-22T14:32:07.350938-03:00",
+  "revisados": 90,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 11,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1488
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h57",
+      "titular": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6",
+      "resumen": "Anthropic puso a disposición los modelos Opus 5.6 y Sonnet 5.6 al mismo precio por token, con mejoras en codificación y razonamiento espacial; Sonnet 5.6 es ahora el modelo gratuito por defecto.",
+      "porque_importa": "Un programador que escribe scripts podrá usar el modelo gratuito para depurar código sin pagar extra.",
+      "angulo": "Más potencia de IA sin subir la tarifa por token",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning"
+    },
+    {
+      "id": "h03",
+      "titular": "GPT‑Ada ayuda a físicos con problemas de décadas",
+      "resumen": "Dos preprints describen cómo GPT‑Ada asistió a modelar un universo acelerado y a simular el Modelo Estándar en tiempo real.",
+      "porque_importa": "Un investigador de física puede usar GPT‑Ada para generar hipótesis y acelerar simulaciones.",
+      "angulo": "IA como asistente en investigaciones teóricas de alto nivel",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: OpenAI. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/gpt-ada-physics",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "GPT-Ada helps physicists make progress on decades-old problems"
+    },
+    {
+      "id": "h51",
+      "titular": "Instinct lleva Alexa para compras a iMessage",
+      "resumen": "La startup Instinct integró el asistente de compras de Amazon en iMessage y RCS, ofreciendo recomendaciones basadas en conversaciones previas y presupuestos del usuario.",
+      "porque_importa": "Un community manager que vende productos podrá enviar sugerencias de compra directamente por chat, sin abrir otra app.",
+      "angulo": "Recomendaciones de compra dentro del mensaje",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Amazon opens its product catalog to AI assistant Instinct"
+    },
+    {
+      "id": "h31",
+      "titular": "Meta permite que sus Muses conversen entre sí",
+      "resumen": "Meta anunció Muse Network, que conecta agentes personales con los de familiares y colegas para coordinar tareas en segundo plano.",
+      "porque_importa": "Si editás contenido y usás un Muse, podés delegar subtitulados o búsquedas a otro agente sin cambiar de herramienta.",
+      "angulo": "Los agentes de IA ahora colaboran sin que lo notes",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 4 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/meta-ahora-permite-que-conectes-tu-muse-tu-familia-amigos-companeros-se-coordinen-ellos",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Meta Muses can now talk to each other"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h76",
+      "titular": "Proton lanza traductor privado sin cuenta",
+      "resumen": "Proton Translate traduce textos, fotos y documentos en 75 idiomas, gratis y sin guardar datos, hasta 2.000 caracteres por uso.",
+      "porque_importa": "Quien comunica en varios idiomas puede traducir sin exponer la información a servicios externos.",
+      "angulo": "Traducción segura para periodistas y marketers",
+      "formato": "reel",
+      "puntos": {
+        "senal": 5,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 5
+      },
+      "total": 17,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/22/proton-translate-traductor-privado-75-idiomas/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Proton lanza Translate, un traductor privado para textos, imágenes y documentos en 75 idiomas"
+    },
+    {
+      "id": "h30",
+      "titular": "Google admite que IA reduce tráfico a sitios web",
+      "resumen": "The Verge informa que Google reconoció que sus funciones de búsqueda con IA están disminuyendo visitas a los sitios que aparecen como fuentes, según un blog interno borrado el 15 de diciembre.",
+      "porque_importa": "Un editor de contenidos verá menos visitas y tendrá que replantear su estrategia SEO.",
+      "angulo": "Cuando la IA de Google desvía lectores: el nuevo reto de los editores web.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Google admits AI search is making ‘far fewer people’ visit websites"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h04",
+      "titular": "OpenAI crea dos juegos en dos semanas con GPT‑Ada",
+      "resumen": "OpenAI usó GPT‑Ada para desarrollar los juegos CRITTERZ y Bite Size Town en catorce días.",
+      "porque_importa": "Un diseñador de juegos puede prototipar mecánicas rápidamente con IA.",
+      "angulo": "Prototipado ultra rápido de videojuegos con IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un caso de cliente. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/next-generation-game-development",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "The next generation of game development"
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI abre oficina en Toronto",
+      "resumen": "OpenAI anunció una nueva sede en Toronto y la contratación de personal local, mostrando casos de uso de IA en inventario y finanzas en Canadá.",
+      "porque_importa": "Un profesional de datos en Uruguay que colabora con una empresa canadiense podrá contactar a la oficina local para soporte técnico.",
+      "angulo": "OpenAI se planta en Canadá, con foco en gestión de inventario",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo OpenAI en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "Opening an OpenAI Office in Canada"
+    },
+    {
+      "id": "h07",
+      "titular": "Control agente de Microduck en simulador y Jetson",
+      "resumen": "Hugging Face muestra un agente que lleva prompts a acciones en Isaac Sim y Jetson Orin Nano.",
+      "porque_importa": "Un desarrollador de robótica puede probar flujos de control sin escribir código manualmente.",
+      "angulo": "De texto a movimiento en simulaciones y hardware de borde",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta detalle de resultados y disponibilidad",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+    },
+    {
+      "id": "h06",
+      "titular": "DFlash2 acelera LFM3 en laptops y móviles",
+      "resumen": "Hugging Face anuncia que DFlash2 permite ejecutar LFM3 hasta 4.5 veces más rápido en portátiles y teléfonos.",
+      "porque_importa": "Un programador que entrena modelos en su laptop gana tiempo de cómputo.",
+      "angulo": "Velocidad de inferencia en tus dispositivos sin hardware especializado",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Hugging Face en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Hugging Face",
+            "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Datos escasos, sin pruebas de rendimiento público",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h83",
+      "titular": "Empleados de Oracle denuncian presión por IA",
+      "resumen": "Infobae reporta que trabajadores de Oracle afirman recibir críticas por expresar cansancio ante jornadas extensas impulsadas por IA.",
+      "porque_importa": "Un manager de recursos humanos tendrá que gestionar el equilibrio entre productividad IA y bienestar del equipo.",
+      "angulo": "Trabajo bajo IA: ¿Hasta dónde llega la exigencia?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 2
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/22/no-les-importa-si-mueres-en-una-llamada-empleados-de-oracle-reportan-alta-presion-laboral-por-la-ia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Basado en testimonios, sin cifras verificables",
+      "naturaleza": "opinion",
+      "titulo_original": "“No les importa si mueres en una llamada”: empleados de Oracle reportan alta presión laboral por la IA"
+    },
+    {
+      "id": "h42",
+      "titular": "Intel suministra chips IA a gigantes chinos",
+      "resumen": "ByteDance, Alibaba y Tencent habrían comprometido más de 2 millones de chips Crescent Island, valorados entre 16 000 y 22 000 millones USD.",
+      "porque_importa": "Quien compra hardware de IA en la región verá más opciones fuera del ecosistema Nvidia.",
+      "angulo": "El mercado de chips IA se diversifica más allá de Nvidia.",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos sin fuentes independientes, poco impacto directo para creativos",
+      "naturaleza": "investigacion",
+      "titulo_original": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel"
+    },
+    {
+      "id": "h17",
+      "titular": "Restricciones de IA a la criptoanálisis generan polémica",
+      "resumen": "TechCrunch informa que grandes laboratorios de IA han impuesto límites al criptoanálisis, lo que inquieta a la comunidad de criptografía de EE.UU.",
+      "porque_importa": "Un investigador de seguridad tendrá que buscar herramientas externas para romper cifrados.",
+      "angulo": "¿Quién controla la capacidad de romper cifrados en la era de la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Ruidoso, sin datos concretos de impacto",
+      "naturaleza": "otro",
+      "titulo_original": "Are we in the middle of the next crypto war?"
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI presenta el programa Voyager",
+      "resumen": "OpenAI lanzó Voyager, un programa que ofrece a empresas y centros de investigación acceso anticipado a nuevas capacidades de IA.",
+      "porque_importa": "Una startup que busca probar modelos avanzados tendrá que solicitar acceso a Voyager, lo que puede retrasar su roadmap.",
+      "angulo": "Acceso temprano, pero sin detalles concretos",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria (OpenAI) con cobertura de medios; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "OpenAI",
+            "link": "https://openai.com/index/voyager",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/22/openai-voyager-gpt-ada-acceso-empresas-seleccionadas/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos sobre lo que incluye el programa",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Introducing OpenAI Voyager"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h57",
+    "tesis": "El hecho de que Sonnet 5.6 sea ahora el modelo gratuito por defecto permite a programadores depurar código sin coste adicional, pero el anuncio no revela cuánto cuesta por token ni cuánto ha bajado el coste por tarea. Esa ausencia deja abierta la pregunta de si el ahorro es suficiente para que los desarrolladores migren sus flujos a estos modelos.",
+    "mirar": "Buscar el precio por token de Opus 5.6 y Sonnet 5.6 y el cálculo concreto del ahorro por tarea que menciona Anthropic."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h57",
+      "titulo": "Claude Opus 5.6 y Sonnet 5.6 llegan al mismo precio",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Anthropic lanzó Opus 5.6 y Sonnet 5.6.",
+          "pantalla": "Logotipo de Anthropic y los nombres de los modelos."
+        },
+        {
+          "t": "0:07",
+          "texto": "Los dos modelos usan la misma tarifa por token que sus versiones anteriores.",
+          "pantalla": "Comparación visual de precios por token."
+        },
+        {
+          "t": "0:14",
+          "texto": "Sonnet 5.6 pasa a ser el modelo gratuito por defecto.",
+          "pantalla": "Icono gratuito sobre Sonnet 5.6."
+        },
+        {
+          "t": "0:21",
+          "texto": "Opus 5.6 mejora la codificación y el razonamiento espacial.",
+          "pantalla": "Ejemplo de código y diagrama 3D."
+        },
+        {
+          "t": "0:28",
+          "texto": "Para un programador que escribe scripts, el modelo gratuito permite depurar sin costo extra.",
+          "pantalla": "Programador en pantalla, consola con salida de IA."
+        },
+        {
+          "t": "0:35",
+          "texto": "La mejora se traduce en menos tokens por tarea, según Artificial Analysis.",
+          "pantalla": "Gráfica de tokens consumidos por tarea."
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h03",
+      "titulo": "GPT‑Ada como asistente de investigación física",
+      "placas": [
+        "GPT‑Ada ayudó a modelar un universo acelerado en un preprint reciente.",
+        "El mismo modelo colaboró en una simulación en tiempo real del Modelo Estándar.",
+        "Para un físico, la IA genera hipótesis y acelera cálculos complejos.",
+        "Los resultados aparecen en dos preprints publicados en 2024.",
+        "La colaboración muestra que IA puede aportar a problemas de décadas.",
+        "Podés probar GPT‑Ada en tu propio proyecto de teoría física."
+      ]
+    },
+    "post": {
+      "nota": "h51",
+      "titulo": "Instinct lleva Alexa para compras a iMessage",
+      "texto": "Instinct integró el asistente de compras de Amazon en iMessage y RCS.\n\nAhora el chatbot sugiere productos dentro del chat, usando datos de conversaciones previas y tu presupuesto.\n\nEl community manager que vende productos puede enviar la recomendación sin abrir otra app.\n\nAún es necesario salir del chat para completar la compra.\n\nLa integración incluye anuncios, según informó The Decoder."
+    },
+    "hilo": {
+      "nota": "h31",
+      "titulo": "Los Muses de Meta ya pueden hablar entre sí",
+      "partes": [
+        "Meta anunció Muse Network, que permite a los agentes personales conectar con los de familiares y colegas.",
+        "Los Muses intercambian información en segundo plano para coordinar tareas comunes.",
+        "Si editás contenido y usás un Muse, podés delegar subtitulados a otro agente sin cambiar de herramienta.",
+        "La colaboración ocurre sin que el usuario note la interacción entre agentes."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h57",
+        "h03"
+      ],
+      "preguntas": [
+        "¿Cuánto cambió el consumo de tokens al pasar de Opus 5.5 a 5.6?",
+        "¿Qué tipo de hipótesis generó GPT‑Ada en los preprints y cómo se validaron?",
+        "¿Cómo afecta la posibilidad de que los Muses hablen entre sí a la privacidad de los datos compartidos?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 2,
+    "corregidas": 0,
+    "pendientes": [
+      {
+        "donde": "pieza:reel",
+        "tipo": "cifra",
+        "detalle": "«3» no aparece en la fuente"
+      },
+      {
+        "donde": "pieza:carrusel",
+        "tipo": "cifra",
+        "detalle": "«2024» no aparece en la fuente"
+      },
+      {
+        "donde": "pieza:carrusel",
+        "tipo": "afirmacion",
+        "detalle": "«Los resultados aparecen en dos preprints publicados en 2024.»: La fuente no indica el año de publicación de los preprints"
+      }
+    ],
+    "revision_modelo": true,
+    "revision_modelo_final": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h76",
+      "titular": "Proton lanza traductor privado sin cuenta",
+      "total": 17,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h57",
+      "titular": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6",
+      "total": 16,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder",
+        "Xataka",
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Google admite que IA reduce tráfico a sitios web",
+      "total": 16,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h74",
+      "titular": "EE. UU. aprueba control de exportación de chips IA a China",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "Devin de Cognition llega a iPhone y iPad",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h52",
+      "titular": "Moonshot Kimi K3.2 Flash iguala a Pro pero gasta más tokens",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h85",
+      "titular": "Usuarios clonan resumen anual de Strava con IA",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "GPT‑Ada ayuda a físicos con problemas de décadas",
+      "total": 14,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h80",
+      "titular": "Venden credenciales de IA con 97 % de descuento",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h51",
+      "titular": "Instinct lleva Alexa para compras a iMessage",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder",
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h81",
+      "titular": "Google lanza IA anti‑estafa en Android",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Meta permite que sus Muses conversen entre sí",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge",
+        "TechCrunch",
+        "Xataka",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h50",
+      "titular": "Anthropic filtra datos que podrían dañar a Claude",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h83",
+      "titular": "Empleados de Oracle denuncian presión por IA",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "China adapta IA a chips locales",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Intel suministra chips IA a gigantes chinos",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "OpenAI crea dos juegos en dos semanas con GPT‑Ada",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h84",
+      "titular": "Chinas usan chips Nvidia desde EE UU",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "OpenAI abre oficina en Toronto",
+      "total": 8,
+      "estado": "comunicado",
+      "naturaleza": "evento",
+      "fuentes": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Xiaomi lanza proyector Redmi con paneles LCD y 120 Hz",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Restricciones de IA a la criptoanálisis generan polémica",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Control agente de Microduck en simulador y Jetson",
+      "total": 7,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h79",
+      "titular": "Centro de datos de Anthropic sufre derrumbe",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h82",
+      "titular": "Reino Unido evalúa impuestos a la IA por riesgo fiscal",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "India pide bloquear Muse de Meta",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "OpenAI presenta el programa Voyager",
+      "total": 6,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "OpenAI",
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "DFlash2 acelera LFM3 en laptops y móviles",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "Cita de Asimov sobre ciencia y sabiduría",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Google publica método sin embeddings para descubrir temas en Shopping",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Google Research"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Google AI publica 70 tips y prompts 2026",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Google AI"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "fecha": "2026-12-25T14:13:47.648950-03:00",
+  "revisados": 52,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 11,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h20",
+      "titular": "Meta debe retirar gafas AI en Holanda",
+      "resumen": "Un tribunal holandés ordenó a Meta detener la venta de sus gafas AI y prohibió usar grabaciones para entrenar IA.",
+      "porque_importa": "Quien produce contenido audiovisual debe evitar usar esas gafas para no infringir la orden.",
+      "angulo": "¿Cómo afecta la prohibición a la captura discreta de video?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Dutch court orders Meta to stop selling its AI smart glasses immediately"
+    },
+    {
+      "id": "h42",
+      "titular": "Agentes IA fallan un tercio de tareas cotidianas",
+      "resumen": "Una prueba de Google DeepMind mostró que los asistentes AI no preguntan al usuario datos faltantes en 35 apps simuladas.",
+      "porque_importa": "Quien programa chatbots debe mejorar la gestión de información incompleta.",
+      "angulo": "Los asistentes siguen sin preguntar lo que no saben.",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/25/los-mejores-agentes-de-ia-fallan-en-cerca-de-un-tercio-de-las-tareas-cotidianas-segun-google-deepmind/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Los mejores agentes de IA fallan en cerca de un tercio de las tareas cotidianas, según Google DeepMind"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h39",
+      "titular": "Ciberataques con IA expusieron datos de 4 000 jubilados en NY",
+      "resumen": "Una biblioteca quedó tres semanas sin sistemas y datos médicos de 4 000 jubilados se filtraron, según el contralor Mark Levine.",
+      "porque_importa": "Los responsables de seguridad en salud deben reforzar defensas ante ataques impulsados por IA.",
+      "angulo": "IA en ciberataques: la vulnerabilidad de datos sensibles se vuelve noticia.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/25/un-funcionario-de-nueva-york-advirtio-que-lo-peor-esta-por-venir-tras-ciberataques-con-ia-a-hospitales-y-jubilados/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Un funcionario de Nueva York advirtió que \"lo peor está por venir\" tras ciberataques con IA a hospitales y jubilados"
+    },
+    {
+      "id": "h21",
+      "titular": "OpenAI detalla cómo tus datos guían ChatGPT",
+      "resumen": "OpenAI explica que ubicación, mensajes previos y búsquedas influyen en los resultados de ChatGPT, incluso con la memoria desactivada.",
+      "porque_importa": "Quien usa ChatGPT para investigación sabrá cómo ajustar la configuración para respuestas más neutras.",
+      "angulo": "Tus datos siguen moldeando la IA, aunque creas que no lo hacen.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "OpenAI explains how your personal data shapes what ChatGPT finds on the web"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h07",
+      "titular": "Ensayo defiende agentes poéticos de OpenAI",
+      "resumen": "TechCrunch publica una pieza que celebra agentes de IA que priorizan arte y compañerismo sobre tareas productivas.",
+      "porque_importa": "Quien usa agentes para trabajo no encontrará aquí guía práctica ni métricas.",
+      "angulo": "¿Vale la pena usar IA que prefiere poesía en vez de productividad?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos ni ejemplos verificables.",
+      "naturaleza": "opinion",
+      "titulo_original": "In defense of OpenAI’s anti-capitalist poet AI agents"
+    },
+    {
+      "id": "h37",
+      "titular": "Trabajos con MrBeast para latinoamericanos",
+      "resumen": "Se anunciaron vacantes en el canal de MrBeast, entre ellas ingeniero senior de datos y de IA.",
+      "porque_importa": "Quien busca empleo en IA puede postularse a esas posiciones remotas.",
+      "angulo": "¿Vale la pena aplicar a un canal de YouTube?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 0
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/25/como-conseguir-trabajo-con-mrbeast-desde-latinoamerica-y-ganar-hasta-307000-dolares-al-ano/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Anuncio sin detalle de salarios ni proceso.",
+      "naturaleza": "otro",
+      "titulo_original": "Cómo conseguir trabajo con MrBeast desde Latinoamérica y ganar hasta 307.000 dólares al año"
+    },
+    {
+      "id": "h32",
+      "titular": "100.000 citas falsas con IA en artículos 2025",
+      "resumen": "Un estudio de Cornell publicado en Nature estima más de 100.000 referencias inventadas con IA en papers de 2025.",
+      "porque_importa": "Quien revisa literatura académica debe sospechar de citas generadas por IA.",
+      "angulo": "La IA ya está inflando bibliografías científicas.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/25/estudio-nature-citas-inventadas-ia-articulos-cientificos-2025/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos sin metodología pública, bajo evidencia.",
+      "naturaleza": "investigacion",
+      "titulo_original": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en artículos científicos de 2025"
+    },
+    {
+      "id": "h16",
+      "titular": "Filósofo advierte que ocho personas deciden el futuro IA",
+      "resumen": "Antonio Diéguez cita un ensayo de Dario Amodei que pide frenar el desarrollo de nuevos modelos.",
+      "porque_importa": "Quien dirige proyectos de IA debe considerar la presión de pocos líderes sobre la agenda.",
+      "angulo": "¿Debería una élite decidir el ritmo de la IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayormente opinión.",
+      "naturaleza": "opinion",
+      "titulo_original": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\""
+    }
+  ],
+  "nota_dia": {
+    "nota": "h20",
+    "tesis": "La orden judicial muestra que el diseño discreto de dispositivos de captura puede violar la GDPR, obligando a creadores de contenido a replantear su uso. El anuncio no indica cómo Meta compensará a usuarios ni qué alternativas ofrecerá a los profesionales que dependían de esas gafas.",
+    "mirar": "Esperar la respuesta de Meta sobre recursos o ajustes técnicos que permitan seguir grabando sin infringir la normativa."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h20",
+      "titulo": "Meta debe retirar sus gafas AI en Holanda",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Un tribunal holandés ordenó a Meta detener la venta de sus gafas AI.",
+          "pantalla": "Imagen del logo de Meta y la corte holandesa"
+        },
+        {
+          "t": "0:07",
+          "texto": "La orden también prohíbe usar grabaciones de esas gafas para entrenar IA.",
+          "pantalla": "Captura de pantalla de la sentencia con texto resaltado"
+        },
+        {
+          "t": "0:14",
+          "texto": "Meta puede recibir multas de hasta 10 millones de euros si no cumple.",
+          "pantalla": "Icono de euro y cifra 10 M"
+        },
+        {
+          "t": "0:21",
+          "texto": "Para productores de contenido, la medida implica no usar esas gafas al grabar.",
+          "pantalla": "Cámara de video con señal de prohibido sobre gafas"
+        },
+        {
+          "t": "0:28",
+          "texto": "El riesgo era que el diseño discreto permitía filmar sin consentimiento.",
+          "pantalla": "Escena de alguien grabando a distancia sin ser visto"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "",
+      "titulo": "",
+      "placas": []
+    },
+    "post": {
+      "nota": "h42",
+      "titulo": "Agentes IA siguen sin preguntar datos faltantes",
+      "texto": "Google DeepMind probó 35 aplicaciones simuladas, entre Gmail y WhatsApp.\nLos asistentes AI no preguntan al usuario por la información que les falta en cerca de un tercio de los casos.\nPara quien programa chatbots, el dato indica que hay que reforzar la gestión de incertidumbre.\nIncluso el modelo con mejor desempeño, GPT‑6 Astra, alcanzó solo un 70 % de éxito.\nEl benchmark MultiVerse mostró que casi 30 % de los intentos fallaron."
+    },
+    "hilo": {
+      "nota": "",
+      "titulo": "",
+      "partes": []
+    },
+    "opencast": {
+      "notas": [],
+      "preguntas": [],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 1,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h39",
+      "titular": "Ciberataques con IA expusieron datos de 4 000 jubilados en NY",
+      "total": 16,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "OpenAI detalla cómo tus datos guían ChatGPT",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "IA falla al editar videos de reuniones",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h52",
+      "titular": "dbshare.town permite compartir SQLite vía AT Protocol",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "ChatGPT sube al top 5 de sitios más visitados",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "Meta debe retirar gafas AI en Holanda",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder",
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Agentes IA fallan un tercio de tareas cotidianas",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "Anthropic actualiza Claude y Sonnet sin subir precios",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Boya Ocean-2 prueba 40 kW en febrero 2024",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Google integra datos de Salesforce en Workspace con Geminiforce",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Orlando Health sufre ciberataque con herramienta de IA durante cinco días",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "Modelos de texto intentan burlar detectores IA",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Meta AI: 5 funciones para activar en gafas inteligentes",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "Altman propone agencia federal para limitar IA avanzada",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "IA acelera burofaxes en despachos",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Cloudflare reporta 3.000 % más de llamadas al CSIRT en diciembre",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "Celular plegable lanza IA para guiar poses",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "100.000 citas falsas con IA en artículos 2025",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h51",
+      "titular": "Tutorial: cómo crear y publicar plugins para Datasette",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Ensayo defiende agentes poéticos de OpenAI",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "Prompts de confianza no garantizan mejor IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Botón de cierre de ascensor inactivo 30 años en EE UU",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "Trabajos con MrBeast para latinoamericanos",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Filósofo advierte que ocho personas deciden el futuro IA",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "Síndrome del corazón festivo en Navidad",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h38",
+      "titular": "Claude permite crear widgets sin programar",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "Rodrigo Goñi menciona IA en discurso parlamentario",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "El Observador"
+      ]
+    },
+    {
+      "id": "h48",
+      "titular": "Sergio Blanco reflexiona sobre IA en teatro",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "entrevista",
+      "fuentes": [
+        "El Observador"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Crítica a la vuelta de Jensen Huang a Nvidia",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h50",
+      "titular": "Escena navideña generada por Claude",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    }
+  ]
+}

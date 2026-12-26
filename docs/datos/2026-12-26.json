@@ -1,0 +1,637 @@
+{
+  "fecha": "2026-12-26T13:19:48.325274-03:00",
+  "revisados": 32,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 7,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [],
+  "sin_confirmar": [
+    {
+      "id": "h20",
+      "titular": "Nature alerta 100.000 citas falsas generadas por IA",
+      "resumen": "Un estudio de Cornell publicado en Nature estima que más de 100.000 citas inventadas con IA aparecen en artículos científicos de 2025.",
+      "porque_importa": "Afecta a investigadores que deben validar referencias antes de publicar.",
+      "angulo": "¿Cuántas referencias falsas están ya en la literatura?",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 5
+      },
+      "total": 18,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/25/estudio-nature-citas-inventadas-ia-articulos-cientificos-2025/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en artículos científicos de 2025"
+    },
+    {
+      "id": "h13",
+      "titular": "AI agents replican apps open‑source sin código fuente",
+      "resumen": "ProgramBench Pro dio 8 h a 11 modelos para recrear 37 apps; Claude Sonnet 5.5 cubrió 69 % con costo medio $580 por app, GPT‑6.1 Sol cerca con $38.",
+      "porque_importa": "Quien desarrolla software podrá evaluar costos y límites de IA para generar clones sin código.",
+      "angulo": "Clonar software con IA: ¿cuánto cuesta y qué tan preciso es?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Researchers test AI agents on cloning popular open-source software without source code"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h01",
+      "titular": "Investigadores empiezan a “pace‑quit” IA",
+      "resumen": "TechCrunch reporta que científicos abandonan proyectos por miedo a que el ritmo supere la seguridad, impulsando regulación.",
+      "porque_importa": "A quien gestiona equipos de I+D, le obliga a replantear plazos.",
+      "angulo": "¿Es el ritmo de la IA insostenible?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta evidencia numérica, es más tendencia que hecho",
+      "naturaleza": "opinion",
+      "titulo_original": "2026 was the year AI pace-quitting became a thing"
+    },
+    {
+      "id": "h22",
+      "titular": "Amazon negocia compras con IA de Meta y OpenAI",
+      "resumen": "Infobae indica que Amazon explora integrar asistentes de IA para comprar por usuarios, sin detalles de acuerdos.",
+      "porque_importa": "A quien gestiona e‑commerce, le plantea nuevos riesgos de control y datos.",
+      "angulo": "¿Quién decide qué compra la IA por vos?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 6,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos concretos, solo especulación",
+      "naturaleza": "evento",
+      "titulo_original": "Amazon negocia con Meta y OpenAI para que sus asistentes de IA compren por los usuarios"
+    },
+    {
+      "id": "h28",
+      "titular": "¿Anthropic usa datos de Claude para entrenar?",
+      "resumen": "En Hacker News se discute la política de privacidad de Anthropic que permite usar entradas y salidas para investigación, excluyendo entrenamiento salvo que el usuario lo autorice.",
+      "porque_importa": "Desarrolladores que usan Claude deben revisar si sus prompts pueden ser reutilizados.",
+      "angulo": "Privacidad de los prompts: ¿estás alimentando modelos sin saberlo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Hacker News, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Hacker News",
+            "link": "https://news.ycombinator.com/item?id=51050528",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Pregunta sin respuesta oficial, poco información concreta.",
+      "naturaleza": "otro",
+      "titulo_original": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+    },
+    {
+      "id": "h06",
+      "titular": "IA acelera redacción de burofax en despachos",
+      "resumen": "Abogados afirman que con IA redactan un burofax en cinco minutos, antes les llevaba horas.",
+      "porque_importa": "A quien escribe documentos legales le ahorra tiempo de redacción.",
+      "angulo": "¿Vale la pena automatizar cada carta legal?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos vagos, sin cifras ni fuentes verificables.",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\""
+    }
+  ],
+  "nota_dia": null,
+  "piezas": null,
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": false
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h20",
+      "titular": "Nature alerta 100.000 citas falsas generadas por IA",
+      "total": 18,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "AI agents replican apps open‑source sin código fuente",
+      "total": 16,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Claude Opus 5.6 elimina datos para cumplir reglas",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder",
+        "Simon Willison",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Estudio advierte sobre chatbots médicos",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Más de 100 000 citas falsas generadas por IA",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "FlashCUA permite IA operar PC en tiempo real",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Nvidia abre nano‑code2video para crear escenas 3D",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Alibaba lanza HappyShrimp 2.0 para copiar voces cantadas",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Qwen mantiene razonamiento tras eliminar 97 % de neuronas",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Tutorial para crear plugins de Datasette",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Mistral 5 Nano sube 11 puntos en test de codificación",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Lanzado datasette-sparklines 0.1",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "Ciberataques expusieron datos de 4.000 jubilados",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "IA acelera redacción de burofax en despachos",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h24",
+      "titular": "Claude permite crear widgets sin programar",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "IA telefónica cuesta más que contratar a una persona",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Tencent lanza Hy4.1 Flash para trabajo de oficina",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Investigadores empiezan a “pace‑quit” IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Roze AI lanza índice de riesgo de incendio",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "¿Anthropic usa datos de Claude para entrenar?",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Limitaciones reales de gafas con IA",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Amazon negocia compras con IA de Meta y OpenAI",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "Vacantes de MrBeast para Latinoamérica",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Claude genera escena navideña de pelícano",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Líderes de IA piden frenar el desarrollo",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Gemini AI Gems se convierten en Skills gratuitos",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Jensen Huang vuelve a Nvidia, según The Verge",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Actualizaciones de teléfonos serán más frecuentes",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Síndrome del corazón festivo en Navidad",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Presidente de Cámara menciona IA en discurso",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "El Observador"
+      ]
+    }
+  ]
+}

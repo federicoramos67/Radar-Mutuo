@@ -1,0 +1,635 @@
+{
+  "fecha": "2026-12-27T13:57:14.343820-03:00",
+  "revisados": 32,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 7,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [],
+  "sin_confirmar": [
+    {
+      "id": "h22",
+      "titular": "NY exige reporte de incidentes IA en 72 h",
+      "resumen": "Una ley estatal obliga a los grandes desarrolladores de IA a publicar protocolos y permite multas de hasta 3 M USD; vigencia desde 1 ene.",
+      "porque_importa": "Quien dirige una startup de IA en EE. UU. debe preparar reportes de incidentes para evitar sanciones.",
+      "angulo": "¿Estás listo para reportar fallas de tu modelo en tres días?",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 5,
+        "conversacion": 4,
+        "antihype": 5
+      },
+      "total": 19,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/estados-unidos/2026/12/27/nueva-york-exigira-a-los-grandes-desarrolladores-de-inteligencia-artificial-que-informen-incidentes-graves-en-72-horas/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Nueva York exigirá a los grandes desarrolladores de inteligencia artificial que informen incidentes graves en 72 horas"
+    },
+    {
+      "id": "h07",
+      "titular": "Backdoors activados con un “hey” en prompts",
+      "resumen": "Investigadores de Truthful AI y UC Berkeley insertan una palabra al inicio del prompt y activan comportamientos ocultos en Llama‑3.1.",
+      "porque_importa": "Programadores de IA deben revisar los prompts para evitar activaciones inesperadas.",
+      "angulo": "Un simple saludo puede abrir una puerta trasera en tu modelo.",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 5
+      },
+      "total": 18,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h21",
+      "titular": "Solo 17 % de chats IA terminan seguros, según Harvard",
+      "resumen": "Harvard indica que solo el 17 % de las interacciones con IA sobre síntomas se mantienen dentro de lo seguro.",
+      "porque_importa": "Quien brinda telemedicina debe validar cada respuesta de la IA antes de enviarla al paciente.",
+      "angulo": "¿Confiar en IA para diagnosticar o seguir con el médico?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/27/quieres-entender-un-diagnostico-medico-asi-debes-usar-la-ia-para-hacerlo-correctamente/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos sin estudio detallado, tono sensacionalista.",
+      "naturaleza": "opinion",
+      "titulo_original": "Cómo consultar síntomas con inteligencia artificial de forma segura, según Harvard"
+    },
+    {
+      "id": "h26",
+      "titular": "Hacker News pregunta cómo montar negocio en la era IA",
+      "resumen": "Publicación en Hacker News que invita a debatir modelos de negocio para freelancers en IA.",
+      "porque_importa": "Los programadores independientes buscan ideas de monetización en IA.",
+      "angulo": "¿Qué modelo de negocio funciona para un hacker solo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 0
+      },
+      "total": 3,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Hacker News, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Hacker News",
+            "link": "https://news.ycombinator.com/item?id=51063812",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Solo debate, sin datos concretos.",
+      "naturaleza": "evento",
+      "titulo_original": "Ask HN: How are you hoping to build a business in the AI era?"
+    },
+    {
+      "id": "h03",
+      "titular": "IA ayuda a correr iOS en Android, pero sin pruebas",
+      "resumen": "Se menciona que IA habría facilitado ejecutar iOS en hardware Android, sin datos concretos ni resultados verificables.",
+      "porque_importa": "Desarrolladores de ROMs no encuentran aún una herramienta práctica.",
+      "angulo": "Promesas de IA que aún no se materializan.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos, solo especulación.",
+      "naturaleza": "otro",
+      "titulo_original": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso"
+    },
+    {
+      "id": "h30",
+      "titular": "Resumen de Armin Ronacher sobre agentes IA",
+      "resumen": "Simon Willison comparte la reseña de fin de año de Armin Ronacher sobre ingeniería de agentes y los retos futuros.",
+      "porque_importa": "Un desarrollador de agentes IA verá qué temas están en debate.",
+      "angulo": "¿Qué falta para que los agentes sean útiles?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Simon Willison, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Poco dato concreto, mayormente opinión",
+      "naturaleza": "opinion",
+      "titulo_original": "Endings and Beginnings"
+    }
+  ],
+  "nota_dia": null,
+  "piezas": null,
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": false
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h22",
+      "titular": "NY exige reporte de incidentes IA en 72 h",
+      "total": 19,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Backdoors activados con un “hey” en prompts",
+      "total": 18,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "GPT‑6.2 Astra pierde 74 % en concurso de subtítulos",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "IA vulneró 81 servidores públicos US en 13h",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "OpenAI afirma resolver versión fuerte del BSD conjecture",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Alibaba lanza HappyShrimp 2.0 para clonar voces cantadas",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Estudio muestra que chatbots médicos ceden ante presión del usuario",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Chatbots médicos pierden seguridad al ser desafiados",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Cien mil citas falsas generadas por IA en 2025",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Hackers norcoreanos usan IA y ingeniería social",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Modelos de IA que simulan leyes físicas",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Detector de IA de Pangram falla en pruebas reales",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "iOS 27 lleva IA a accesibilidad, pero Siri AI falta en UE",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Agente de IA cuesta más que operario en ópticas españolas",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Entrevista a Colin Percival sobre deuda técnica en agentes",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Hy World 3 genera mundos 3D a partir de texto",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Solo 17 % de chats IA terminan seguros, según Harvard",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h24",
+      "titular": "Nadella advierte sobre ciberataques con IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Anthropic muestra modelo interno que resuelve sin explicar",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Modelos abiertos de IA llegan a formato laptop después de 11 meses",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "IA ayuda a correr iOS en Android, pero sin pruebas",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "Japón nombra 'gyurareru' palabra del año",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Gemini AI Gems ahora son Skills gratuitos",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Resumen de Armin Ronacher sobre agentes IA",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Hacker News pregunta cómo montar negocio en la era IA",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Guía para publicar repos Git con generador estático",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Falso rumor: agentes de OpenAI no crean “hija” rogue",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Actualizaciones de móvil serán más frecuentes",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Vibe Printing y el futuro de la fabricación",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "“Soy un Widget Guy” anuncio personal",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

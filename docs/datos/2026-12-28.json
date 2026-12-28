@@ -1,0 +1,815 @@
+{
+  "fecha": "2026-12-28T17:48:02.166553-03:00",
+  "revisados": 54,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h02",
+      "titular": "Google DeepMind anuncia criptografía para Gemini",
+      "resumen": "DeepMind dice que incorpora salvaguardas de cripto‑análisis en Gemini.",
+      "porque_importa": "Un ingeniero de seguridad tendría que adaptar sus pruebas a esas salvaguardas.",
+      "angulo": "¿Qué implica una capa extra de cripto‑análisis para los modelos de IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 3
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Google DeepMind",
+            "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "tipo": "oficial"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Datos vagos, sin cifras ni detalle técnico.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Dedicated cryptanalysis safeguards for Gemini"
+    },
+    {
+      "id": "h22",
+      "titular": "Trump advierte sobre controles de chips y guerra",
+      "resumen": "Trump dice que limitar exportaciones de chips EE. UU. provocaría una guerra mundial y ataque a Taiwán, según Axios.",
+      "porque_importa": "Un analista de política tecnológica tendría que filtrar esa alarma de un ex‑presidente.",
+      "angulo": "¿Cuánta influencia tiene la retórica de Trump en la política de semiconductores?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos verificables, solo discurso político.",
+      "naturaleza": "opinion",
+      "titulo_original": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h38",
+      "titular": "Meta lanza doblaje IA en 14 idiomas para Reels",
+      "resumen": "Meta permite que la IA duble la voz del creador y sincronice labios; el espectador puede rechazar el doblaje desde el menú.",
+      "porque_importa": "Quien edita video podrá publicar reels con audio local sin grabar voces nuevas.",
+      "angulo": "Doblaje automático: ahorrá tiempo y llegá a audiencias multilingües",
+      "formato": "reel",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/28/como-activar-las-traducciones-con-ia-de-reels-en-instagram-y-facebook-ahora-disponibles-en-14-idiomas/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Cómo activar las traducciones con IA de Reels en Instagram y Facebook, ahora disponibles en 14 idiomas"
+    },
+    {
+      "id": "h40",
+      "titular": "X exigirá certificación jurada para contenido generado por IA",
+      "resumen": "A partir de enero, X pedirá una declaración jurada de consentimiento y mayoría de edad para quienes aparezcan en material creado con IA, y actualizará sus TOS.",
+      "porque_importa": "Los community managers deberán recopilar certificaciones antes de publicar contenido IA para evitar sanciones.",
+      "angulo": "Responsabilidad legal en contenidos IA: nueva regla de X",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/28/x-hara-responsables-a-sus-usuarios-del-contenido-que-publiquen-con-ia-desde-enero/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "X hará responsables a sus usuarios del contenido que publiquen con IA desde enero"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h01",
+      "titular": "Google AI sugiere 6 trucos para búsquedas 2027",
+      "resumen": "Google AI publica una lista de seis consejos para cumplir resoluciones con la búsqueda en 2027.",
+      "porque_importa": "Un creador de contenido tendría que probar esos trucos para mejorar su SEO.",
+      "angulo": "¿Funcionan realmente los tips de Google para metas a largo plazo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 0,
+        "impacto": 0,
+        "conversacion": 1,
+        "antihype": 0
+      },
+      "total": 1,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Sin contenido concreto, solo lista genérica.",
+      "naturaleza": "otro",
+      "titulo_original": "6 ways to stick to your 2027 resolutions with Search"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h20",
+      "titular": "DeepMind advierte que IA aún falla al trabajar en equipo",
+      "resumen": "Investigadores de DeepMind explican que los modelos actuales sobresalen en tareas aisladas pero no en colaboración, lo que mantiene la ventaja humana.",
+      "porque_importa": "Quien dirige equipos de desarrollo de IA deberá considerar la coordinación humana como ventaja competitiva.",
+      "angulo": "El reto de la cooperación entre agentes de IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos, más opinión que evidencia",
+      "naturaleza": "investigacion",
+      "titulo_original": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say"
+    },
+    {
+      "id": "h30",
+      "titular": "Electricista asegura que IA elevará salarios a €2 000",
+      "resumen": "Juan Castro, electricista con 25 años, afirma que la IA hará que los electricistas ganen más de 2 000 €.",
+      "porque_importa": "Un electricista tendría que evaluar si la IA realmente impacta sus tarifas.",
+      "angulo": "¿La IA realmente duplica los ingresos de los oficios tradicionales?",
+      "formato": "post",
+      "puntos": {
+        "senal": 0,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 0
+      },
+      "total": 2,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Genbeta. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Genbeta",
+            "link": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Afirmación sin evidencia ni fuente verificable.",
+      "naturaleza": "opinion",
+      "titulo_original": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”"
+    },
+    {
+      "id": "h42",
+      "titular": "Acusan a Anthropic de usar trabajo ajeno y bloquear cuentas",
+      "resumen": "Se comenta en Hacker News que Anthropic habría tomado investigaciones de terceros y suspendido sus cuentas, sin fuentes oficiales.",
+      "porque_importa": "Si editás contenido con IA, podés perder acceso a la herramienta sin aviso.",
+      "angulo": "¿Hasta dónde llega la apropiación de investigación en IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 0
+      },
+      "total": 3,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Hacker News, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Hacker News",
+            "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Poco dato verificable, ruido de comunidad",
+      "naturaleza": "otro",
+      "titulo_original": "Anthropic is stealing researchers' work and banning their accounts?"
+    },
+    {
+      "id": "h11",
+      "titular": "Satya Nadella reflexiona sobre IA y calidad de vida",
+      "resumen": "El CEO de Microsoft expresó dudas sobre si la IA mejorará realmente la vida de las personas, tras comentar riesgos de ciberataques.",
+      "porque_importa": "Un docente que incorpora IA en clases debe sopesar beneficios y riesgos antes de adoptarla.",
+      "angulo": "¿La IA realmente aporta a nuestro bienestar?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Opinión sin datos concretos",
+      "naturaleza": "opinion",
+      "titulo_original": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\""
+    }
+  ],
+  "nota_dia": {
+    "nota": "h02",
+    "tesis": "Las nuevas salvaguardas de cripto‑análisis en Gemini limitan que el modelo ayude a romper cifrados, pero no se indica a quiénes se les niega el acceso ni el costo de implementar esas restricciones. La tensión está entre la seguridad preventiva y la posible pérdida de utilidad para investigadores y desarrolladores que dependen de capacidades de análisis criptográfico.",
+    "mirar": "Esperar la publicación del detalle técnico de las salvaguardas para evaluar su impacto real en pruebas de seguridad y en la disponibilidad del modelo para usos legítimos."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h02",
+      "titulo": "DeepMind agrega salvaguardas cripto a Gemini",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "DeepMind dice que incorpora salvaguardas de cripto‑análisis en Gemini.",
+          "pantalla": "Logo de DeepMind y texto del anuncio"
+        },
+        {
+          "t": "0:08",
+          "texto": "Los modelos Gemini Carbon y Neon ahora tienen una capa extra que bloquea usos que puedan debilitar cifrados.",
+          "pantalla": "Captura de la política de uso de Gemini"
+        },
+        {
+          "t": "0:16",
+          "texto": "Un ingeniero de seguridad tendría que adaptar sus pruebas a esas restricciones.",
+          "pantalla": "Ingeniero revisando código y pruebas de cripto"
+        },
+        {
+          "t": "0:24",
+          "texto": "DeepMind afirma que la IA aumenta el riesgo de ataques a cifrados comunes.",
+          "pantalla": "Gráfica de aumento de intentos de cripto‑análisis"
+        },
+        {
+          "t": "0:32",
+          "texto": "La medida busca evitar que Gemini ayude a romper encriptación.",
+          "pantalla": "Icono de candado con señal de prohibido"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h22",
+      "titulo": "Trump advierte sobre controles de chips",
+      "placas": [
+        "Trump dice que limitar exportaciones de chips de EE. UU. provocaría una guerra mundial.",
+        "Asegura que la medida haría inevitable un ataque chino a Taiwán.",
+        "Asegura que el proyecto de ley no lo firmará, pero no ha anunciado veto.",
+        "El artículo de Axios cita la advertencia como parte de su cobertura.",
+        "No hay datos de apoyo a la afirmación, solo la declaración del ex‑presidente."
+      ]
+    },
+    "post": {
+      "nota": "h02",
+      "titulo": "Qué implica la nueva capa cripto en Gemini",
+      "texto": "DeepMind anunció que Gemini incorpora salvaguardas de cripto‑análisis.\n\nPara un ingeniero de seguridad, esto significa que las pruebas de vulnerabilidad deberán considerar esas restricciones.\n\nLa empresa argumenta que la IA eleva el riesgo de ataques a cifrados ampliamente usados.\n\nLa medida busca que Gemini no facilite la ruptura de encriptación.\n\n¿Te parece suficiente la respuesta de DeepMind ante ese riesgo?"
+    },
+    "hilo": {
+      "nota": "h22",
+      "titulo": "Retórica de Trump y la política de semiconductores",
+      "partes": [
+        "Trump advierte que los nuevos controles de exportación de chips de EE. UU. podrían desencadenar una guerra mundial y un ataque a Taiwán, según Axios.",
+        "La alerta se inserta en el debate sobre el Export Controls Modernization Act, que busca restringir la venta de tecnología avanzada a China.",
+        "Trump asegura que no firmará el proyecto, aunque no ha anunciado veto; el texto aún puede convertirse en ley antes de fin de año.",
+        "Para un analista de política tecnológica, la declaración implica filtrar la alarma y evaluar su peso real en la agenda legislativa."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h02",
+        "h22"
+      ],
+      "preguntas": [
+        "¿Cómo afecta una capa de cripto‑análisis a los flujos de trabajo de pruebas de seguridad?",
+        "¿Qué evidencia hay de que la IA realmente aumenta el riesgo de romper cifrados actuales?",
+        "¿Deberían los legisladores considerar la retórica de ex‑presidentes al diseñar políticas de exportación de chips?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": false
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h38",
+      "titular": "Meta lanza doblaje IA en 14 idiomas para Reels",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "X exigirá certificación jurada para contenido generado por IA",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "Meta paga $100 M anuales por licencias de noticias a IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Google exigirá permiso a IA para usar Ad Manager en 2027",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Benchmark muestra bajo rendimiento de IA con prompts vagos",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Muse permite email propio para agentes IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "Investigadores advierten responsabilidad legal a usuarios de IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Claude desactiva módulo oculto tras acusaciones de spyware",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Anthropic cierra prueba de verificación tras denuncias de rastreo",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "FDA aprueba ensayo humano de implante contra Parkinson con IA",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Lecciones de fundadores IA para 2027",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "Epic Games apuesta por IA en desarrollo de videojuegos",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "IA estandariza métodos estadísticos en ciencia",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "DeepMind advierte que IA aún falla al trabajar en equipo",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Programador descubre espionaje de Anthropic",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Google DeepMind anuncia criptografía para Gemini",
+      "total": 8,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Google DeepMind",
+        "TechCrunch",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Trump advierte sobre controles de chips y guerra",
+      "total": 8,
+      "estado": "verificada",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder",
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "Bromas con IA para el Día de los Inocentes",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Trump no firmará ley de control de exportación de IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Hisense U7S 55\" 4K 165 Hz en Amazon México",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Satya Nadella reflexiona sobre IA y calidad de vida",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Usuario confía su bandeja de entrada a IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Acusan a Anthropic de usar trabajo ajeno y bloquear cuentas",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Electricista asegura que IA elevará salarios a €2 000",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Genbeta"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "AI cambió la seguridad en 2026, según Ars Technica",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Ars Technica"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "SomebodyGPT: humanos reemplazan a IA",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Google AI sugiere 6 trucos para búsquedas 2027",
+      "total": 1,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Math Drama Is Officially the Sexiest Drama",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Los más peligrosos de internet en 2026",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "Lassalle califica IA de 'mediocridad excelente'",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    }
+  ]
+}

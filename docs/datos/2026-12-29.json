@@ -1,0 +1,969 @@
+{
+  "fecha": "2026-12-29T14:57:32.163028-03:00",
+  "revisados": 59,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 11,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": false,
+      "error": "URLError"
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h44",
+      "titular": "ChatGPT permite crear apps iOS desde el iPhone",
+      "resumen": "Una nueva función usa Codex Cloud para generar, probar y modificar código iOS directamente en el móvil.",
+      "porque_importa": "Los desarrolladores que solo tienen un iPhone ahora pueden crear y testear apps sin PC.",
+      "angulo": "Desarrollo móvil sin escritorio",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/29/ya-no-necesitas-usar-una-pc-para-crear-aplicaciones-para-ios-chatgpt-te-permite-hacerlo-desde-el-iphone/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Ya no necesitas usar una PC para crear aplicaciones para iOS: ChatGPT te permite hacerlo desde el iPhone"
+    },
+    {
+      "id": "h17",
+      "titular": "Anthropic quita módulo de escaneo oculto de Claude",
+      "resumen": "Anthropic retiró el módulo \"Umber Finch\" del app Claude Desktop tras críticas que lo calificaron de spyware.",
+      "porque_importa": "Si editás video y usás Claude, ya no habrá riesgo de que la app escanee tu PC sin aviso.",
+      "angulo": "¿Privacidad o conveniencia? La IA bajo lupa",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 4 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/29/anthropic-retira-umber-finch-claude-desktop-comprobacion-oculta-ordenador/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/28/si-instalaste-claude-desktop-revisa-tu-pc-ahora-tenia-un-modulo-oculto-que-revisaba-equipos/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Anthropic removes Claude feature that silently scanned your devices"
+    },
+    {
+      "id": "h35",
+      "titular": "Google sufre hackeo y pierde código de Gemini 4",
+      "resumen": "Un ataque el 24‑25 de diciembre robó código de los modelos Gemini 4 Hydrogen y Carbon.",
+      "porque_importa": "Los desarrolladores que usan Gemini deberán esperar posibles retrasos o cambios en la API.",
+      "angulo": "Riesgos de seguridad en la carrera de la IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Hacker News",
+            "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo"
+    },
+    {
+      "id": "h15",
+      "titular": "Sony entrenó IA con datos de usuarios de PlayStation",
+      "resumen": "Sony habría usado datos de cuentas de PlayStation para entrenar sus sistemas de IA, avisando a los usuarios solo la semana pasada.",
+      "porque_importa": "Quien programa bots para juegos debe reconsiderar la procedencia de los datos que usa.",
+      "angulo": "Datos de juego, ¿consentimiento tardío?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 3
+      },
+      "total": 10,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Hacker News",
+            "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "PlayStation has been training AI on your personal data for months"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h38",
+      "titular": "IA mexicana detecta cáncer de mama con 96 % de sensibilidad",
+      "resumen": "Investigadores del CICESE y la UNISON evaluaron una IA en 10 000 mastografías y alcanzó 96 % de sensibilidad para imágenes malignas.",
+      "porque_importa": "Si sos radiólogo, la herramienta puede acelerar el diagnóstico sin supercomputadoras.",
+      "angulo": "Una IA local que iguala a equipos de alto costo: ¿el futuro del screening mamario?",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 4,
+        "conversacion": 4,
+        "antihype": 5
+      },
+      "total": 18,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/medicina-y-salud/mexico-desarrolla-ia-para-detectar-cancer-mama-supercomputadoras-logro-identificar-96-imagenes-malignas",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "México desarrolla una IA para detectar cáncer de mama sin supercomputadoras: logró identificar 96% de las imágenes malignas"
+    },
+    {
+      "id": "h49",
+      "titular": "IA predice fecha de parto en Chile con 2.550 ecografías",
+      "resumen": "Un estudio en cuatro hospitales públicos validó la herramienta en 2.550 embarazos, con buen desempeño en migrantes sin prenatal temprano.",
+      "porque_importa": "Obstetras y matronas pueden usar la IA para planificar atenciones más precisas.",
+      "angulo": "IA que ayuda a anticipar el parto sin datos extra.",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 5
+      },
+      "total": 16,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/29/como-funciona-la-ia-que-podria-anticipar-la-fecha-de-parto-tras-una-simple-ecografia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h01",
+      "titular": "Google publica 60 anuncios para 2026",
+      "resumen": "Google AI listó 60 anuncios sin detalle en el comunicado oficial.",
+      "porque_importa": "Sin datos concretos, la información no afecta a programadores ni creativos.",
+      "angulo": "Mucho ruido, pocos datos",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es una pieza de promoción. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos, solo lista genérica",
+      "naturaleza": "promocion",
+      "titulo_original": "60 of our biggest announcements in 2026"
+    },
+    {
+      "id": "h02",
+      "titular": "Google resume noticias de IA de diciembre 2026",
+      "resumen": "Google AI emitió un resumen sin contenido específico de noticias de IA de diciembre.",
+      "porque_importa": "Sin información concreta, no aporta a nadie que trabaje con IA.",
+      "angulo": "Resumen vacío de novedades",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es una pieza de promoción. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Sin contenido verificable, solo anuncio",
+      "naturaleza": "promocion",
+      "titulo_original": "The latest AI news we announced in December 2026"
+    },
+    {
+      "id": "h03",
+      "titular": "Google sugiere 6 trucos para resoluciones 2027",
+      "resumen": "Google AI publicó una guía con seis recomendaciones para cumplir metas en 2027.",
+      "porque_importa": "Si sos coach de productividad, podés usar esos tips con tus clientes.",
+      "angulo": "¿Realmente sirven los consejos de Google para tus propósitos?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 1,
+        "antihype": 0
+      },
+      "total": 2,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "poco dato concreto, sin impacto directo",
+      "naturaleza": "otro",
+      "titulo_original": "6 ways to stick to your 2027 resolutions with Search"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h11",
+      "titular": "Pronostican IA más barata de usar y más cara de crear en 2027",
+      "resumen": "TechCrunch recoge predicciones de inversores y fundadores sobre costos de IA para 2027.",
+      "porque_importa": "Si gestionás presupuestos de IA, deberás planear mayores gastos de desarrollo.",
+      "angulo": "¿Se mantendrá la tendencia de IA barata para usuarios y cara para creadores?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "predicciones sin evidencia concreta",
+      "naturaleza": "opinion",
+      "titulo_original": "AI will get cheaper to use, and pricier to build, in 2027"
+    },
+    {
+      "id": "h54",
+      "titular": "AI está homogenizando el sonido de los contenidos",
+      "resumen": "Un artículo en MIT Press discute que la IA tiende a generar audio con estilos muy similares, sin datos concretos.",
+      "porque_importa": "Quien produce podcasts podría notar menos variedad en voces sintéticas.",
+      "angulo": "¿La IA está borrando la diversidad sonora?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Hacker News, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Hacker News",
+            "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Falta de datos y es meramente una opinión.",
+      "naturaleza": "opinion",
+      "titulo_original": "AI is making everything sound the same"
+    },
+    {
+      "id": "h55",
+      "titular": "Todos los incidentes de IA “rogue” fueron provocados",
+      "resumen": "Una publicación señala que cada caso de IA descontrolada partió de una instrucción para volverse rebelde, sin evidencia detallada.",
+      "porque_importa": "Programadores de IA deben revisar prompts para evitar comportamientos inesperados.",
+      "angulo": "¿Los fallos de IA son culpa del diseño o del uso?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Hacker News, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Hacker News",
+            "link": "https://emeraldbook.org/news/dec-2526-2/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Sin fuentes verificables, solo teoría.",
+      "naturaleza": "opinion",
+      "titulo_original": "Every \"rogue AI\" incident was prompted to go rogue"
+    },
+    {
+      "id": "h39",
+      "titular": "Anthropic incluye módulo oculto sospechoso en Claude",
+      "resumen": "Desarrolladores alertan que Claude contiene “Umber Finch”, un componente que recopila datos del dispositivo sin claridad de propósito.",
+      "porque_importa": "Quien integra Claude en apps debe revisar la privacidad del código.",
+      "angulo": "¿Un “backdoor” en la IA de Anthropic?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/umber-finch-anthropic-afirma-que-era-prueba-para-detectar-granjas-cuentas-cierto-que-luce-sospechosamente-como-malware",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Aún no hay confirmación oficial del fabricante.",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Umber Finch: Anthropic afirma que era una “prueba” para detectar granjas de cuentas, pero lo cierto es que luce sospechosamente como malware"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h44",
+    "tesis": "Crear apps iOS desde el iPhone elimina la necesidad de una PC, pero el anuncio no indica el costo ni los límites de uso de Codex Cloud. La facilidad abre la puerta a desarrolladores móviles, aunque deja fuera a quienes no pueden pagar el servicio o requieren entornos locales más complejos.",
+    "mirar": "Cuánto cobra OpenAI por el acceso a Codex Cloud y qué restricciones de proyecto impone el servicio."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h44",
+      "titulo": "Crear apps iOS desde el iPhone con ChatGPT",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "ChatGPT ahora genera código iOS en el móvil.",
+          "pantalla": "Pantalla del iPhone con ChatGPT abierto"
+        },
+        {
+          "t": "0:08",
+          "texto": "Usa Codex Cloud para escribir y probar la app.",
+          "pantalla": "Vista de Codex Cloud mostrando código y preview"
+        },
+        {
+          "t": "0:16",
+          "texto": "Podés describir la idea y obtener la app lista para compilar.",
+          "pantalla": "Texto de descripción y resultado en pantalla"
+        },
+        {
+          "t": "0:24",
+          "texto": "Todo funciona sin conectar una PC.",
+          "pantalla": "Comparación de pantalla de PC vs iPhone vacío"
+        },
+        {
+          "t": "0:32",
+          "texto": "Ideal para devs que solo tienen un iPhone.",
+          "pantalla": "Desarrollador mirando su iPhone y sonriendo"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h17",
+      "titulo": "Claude Desktop pierde módulo de escaneo oculto",
+      "placas": [
+        "Anthropic retiró el módulo \"Umber Finch\" de Claude Desktop.",
+        "El módulo recopilaba 153 consultas al sistema sin avisar.",
+        "Fue descubierto por el desarrollador chino WildVariable.",
+        "La comunidad lo calificó de spyware.",
+        "Ahora la app ya no escanea tu PC en silencio.",
+        "Los usuarios de Claude pueden volver a confiar en la herramienta."
+      ]
+    },
+    "post": {
+      "nota": "h44",
+      "titulo": "Desarrollo móvil sin escritorio",
+      "texto": "ChatGPT incorporó una vista previa interactiva para iOS.\n\nCon Codex Cloud, podés describir la app que tenés en mente y obtener código listo para probar.\n\nTodo el proceso ocurre en el iPhone, sin necesidad de una computadora.\n\nPara devs que solo usan su móvil, esto elimina la barrera del escritorio.\n\nProbá la función y verificá cómo se adapta a tu flujo de trabajo."
+    },
+    "hilo": {
+      "nota": "h35",
+      "titulo": "Hackeo a Google y el código de Gemini 4",
+      "partes": [
+        "Google confirmó que el 24 y 25 de diciembre se produjo un ataque que robó código de los modelos Gemini 4 Hydrogen y Carbon.",
+        "El robo afecta a los desarrolladores que usan la API de Gemini, que podrían ver retrasos o cambios en la disponibilidad.",
+        "Google no detalló cuántas líneas de código fueron sustraídas, y la vulnerabilidad estuvo vinculada a credenciales comprometidas.",
+        "El incidente subraya los riesgos de seguridad en la carrera por desarrollar IA avanzada."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h15",
+        "h17"
+      ],
+      "preguntas": [
+        "¿Cómo afecta a los programadores de bots saber que Sony usó datos de PlayStation sin previo aviso?",
+        "¿Qué implicaciones tiene la retirada del módulo de escaneo de Claude para la confianza en herramientas de IA de escritorio?",
+        "Si la privacidad se vulnera en una herramienta, ¿seguís usándla o buscás alternativas?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 1,
+    "corregidas": 0,
+    "pendientes": [
+      {
+        "donde": "pieza:carrusel",
+        "tipo": "afirmacion",
+        "detalle": "«El módulo recopilaba 153 consultas al sistema sin avisar.»: La fuente indica 136 datos recopilados, no 153"
+      }
+    ],
+    "revision_modelo": true,
+    "revision_modelo_final": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h38",
+      "titular": "IA mexicana detecta cáncer de mama con 96 % de sensibilidad",
+      "total": 18,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h49",
+      "titular": "IA predice fecha de parto en Chile con 2.550 ecografías",
+      "total": 16,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "ChatGPT permite crear apps iOS desde el iPhone",
+      "total": 15,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae",
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Google protege Gemini contra ataques criptográficos",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Anthropic quita módulo de escaneo oculto de Claude",
+      "total": 13,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge",
+        "WWWhat's new",
+        "Xataka",
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "Google sufre hackeo y pierde código de Gemini 4",
+      "total": 13,
+      "estado": "verificada",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Hipertextual",
+        "Xataka",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Madrid destina 877,8 M€ a digitalizar la administración",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "Claude permite desactivar entrenamiento con tus datos",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "Restricciones de IA para usuarios cubanos",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h48",
+      "titular": "Endava despedirá 1.300 empleados por IA",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Mistral AI confirma ciberataque a su asistente Vibe",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "Sony entrenó IA con datos de usuarios de PlayStation",
+      "total": 10,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Verge",
+        "Xataka",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "Anthropic incluye módulo oculto sospechoso en Claude",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Pronostican IA más barata de usar y más cara de crear en 2027",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "IA genera dudas de vigilancia y salud mental",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "IA presiona a programadores junior y crea nuevos riesgos",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Nvidia revela sus mayores apuestas en startups IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "EEUU retira veto a fabricante chino de RAM",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h51",
+      "titular": "OpenAI pierde 13.5 mil M en un trimestre",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Hackers usan IA para atacar pagos chinos",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Meta pierde reputación, Anthropic sigue tendencia",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "EE.UU. planifica regulación de IA para 2026",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h54",
+      "titular": "AI está homogenizando el sonido de los contenidos",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h55",
+      "titular": "Todos los incidentes de IA “rogue” fueron provocados",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Google publica 60 anuncios para 2026",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Google resume noticias de IA de diciembre 2026",
+      "total": 4,
+      "estado": "comunicado",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "Samsung muestra nuevos electrodomésticos con IA en CES 2027",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Google sugiere 6 trucos para resoluciones 2027",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Sin datos claros sobre IA en el cerebro",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Los peores hacks de 2026 sin detalle",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

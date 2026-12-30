@@ -1,0 +1,921 @@
+{
+  "fecha": "2026-12-30T14:39:44.082295-03:00",
+  "revisados": 70,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h44",
+      "titular": "Google sufre hackeo y roban código de Gemini 4",
+      "resumen": "Google confirmó que el 24 y 25 de diciembre se llevó a cabo un ataque que robó código de los modelos Gemini 4 Hydrogen y Carbon.",
+      "porque_importa": "Si programás IA, el robo muestra vulnerabilidades que deberías revisar en tu propio pipeline.",
+      "angulo": "¿Cuán seguros están los modelos de IA de los gigantes tech?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 6 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Hipertextual",
+            "link": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "El Observador",
+            "link": "https://www.elobservador.com.uy/ciencia-y-tecnologia/google-sufre-ciberataque-navidad-robaron-codigo-modelos-ia-gemini-n6068696",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/google-confirmo-que-hackers-obtuvieron-copias-codigo-gemini-ciberataque",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "evento",
+      "titulo_original": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo"
+    },
+    {
+      "id": "h28",
+      "titular": "PlayStation actualiza política y permite entrenar IA con datos de usuarios",
+      "resumen": "El 26 de diciembre Sony envió un correo anunciando una actualización que incluye el uso de datos de juego para entrenar IA, sin opción clara de exclusión.",
+      "porque_importa": "Si gestionás comunidades de gamers, necesitás informar a los usuarios sobre el nuevo uso de sus datos.",
+      "angulo": "Privacidad vs IA: la nueva letra pequeña de PlayStation",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/videojuegos/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-aviso-llego-tres-meses-tarde",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no"
+    },
+    {
+      "id": "h50",
+      "titular": "Jefe de IA de Meta se disculpó por comentario polémico",
+      "resumen": "Alexandr Wang pidió disculpas tras decir “Somos unos retrasados” en un debate privado.",
+      "porque_importa": "Los comunicadores de marcas deben vigilar el tono interno porque puede escalar a público.",
+      "angulo": "Cuando el lenguaje interno sale a la luz, ¿quién paga la cuenta?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 1,
+        "conversacion": 4,
+        "antihype": 3
+      },
+      "total": 11,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 5 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/30/somos-unos-retrasados-el-jefe-de-ia-de-meta-desata-una-polemica-y-pide-disculpas/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Bajo datos verificables, mayormente opinión",
+      "naturaleza": "promocion",
+      "titulo_original": "“Somos unos retrasados”: el jefe de IA de Meta desata una polémica y pide disculpas"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h33",
+      "titular": "Anthropic retiene datos de Claude 30 días pese a ZDR",
+      "resumen": "Claude Opus 5.6 guarda prompts y respuestas 30 días aunque el cliente tenga acuerdo de Zero Data Retention.",
+      "porque_importa": "Un responsable de compliance podrá evaluar si usar Claude compromete la política de datos de su empresa.",
+      "angulo": "Guardado de datos vs. seguridad contra jailbreaks: el dilema de Anthropic",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6"
+    },
+    {
+      "id": "h22",
+      "titular": "España puja por gigafábrica de IA en Tarragona",
+      "resumen": "Xataka informa que el consorcio presentó la propuesta para la gigafábrica de IA de la UE el 29‑dic, a un día del cierre.",
+      "porque_importa": "Quien gestiona infraestructura tecnológica verá una posible nueva sede de recursos de cómputo en la región.",
+      "angulo": "Tarragona podría albergar la mayor fábrica europea de IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h01",
+      "titular": "Google AI publica 60 anuncios para 2026",
+      "resumen": "Google AI listó 60 anuncios sin detalle en el comunicado.",
+      "porque_importa": "Sin datos concretos, la lista no afecta directamente a profesionales de IA.",
+      "angulo": "Una lista larga, pero ¿qué hay de nuevo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 1,
+        "antihype": 0
+      },
+      "total": 2,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta de contenido concreto",
+      "naturaleza": "otro",
+      "titulo_original": "60 of our biggest announcements in 2026"
+    },
+    {
+      "id": "h02",
+      "titular": "Google AI resume noticias de diciembre 2026",
+      "resumen": "Google AI publicó un resumen sin contenido específico.",
+      "porque_importa": "Sin información concreta, no genera cambios para programadores o creativos.",
+      "angulo": "Resumen sin sustancia: ¿qué se perdió?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 1,
+        "antihype": 0
+      },
+      "total": 2,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo Google AI en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "Google AI",
+            "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Sin datos verificables",
+      "naturaleza": "otro",
+      "titulo_original": "The latest AI news we announced in December 2026"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h45",
+      "titular": "Satya Nadella cuestiona el impacto real de la IA",
+      "resumen": "Xataka México reproduce un ensayo de Nadella en X donde duda si la IA mejorará la vida de la gente.",
+      "porque_importa": "Directores de producto deberán sopesar expectativas frente a dudas de líderes tecnológicos.",
+      "angulo": "El CEO de Microsoft se muestra escéptico sobre la IA",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/robotica-e-ia/satya-nadella-duda-impacto-real-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Sin datos, solo reflexión personal",
+      "naturaleza": "opinion",
+      "titulo_original": "Satya Nadella duda del impacto real de la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\""
+    },
+    {
+      "id": "h54",
+      "titular": "Nadella advierte que IA no garantiza sociedad mejor",
+      "resumen": "Satya Nadella dijo que el valor de la IA debe medirse en empleo, educación y servicios esenciales, no solo en capacidad técnica.",
+      "porque_importa": "Quien lidera proyectos de IA deberá justificar impactos sociales, no solo métricas de rendimiento.",
+      "angulo": "Más allá del hype, ¿qué métricas realmente importan?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/30/microsoft-advierte-que-crear-una-ia-mas-inteligente-no-garantiza-una-sociedad-mejor/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Declaración sin datos ni ejemplos concretos.",
+      "naturaleza": "opinion",
+      "titulo_original": "Microsoft advierte que crear una IA más inteligente no garantiza una sociedad mejor"
+    },
+    {
+      "id": "h65",
+      "titular": "Se sospecha robo de pesos de modelo de Google",
+      "resumen": "Helen Toner comenta que Google debería aclarar si sus pesos fueron sustraídos, algo sin confirmar.",
+      "porque_importa": "Un investigador de IA necesita saber si los pesos están seguros para usar en proyectos internos.",
+      "angulo": "¿Qué implica un posible robo de pesos para la industria?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Simon Willison, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Simon Willison",
+            "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Falta evidencia concreta, es mera especulación",
+      "naturaleza": "opinion",
+      "titulo_original": "Quoting Helen Toner"
+    },
+    {
+      "id": "h19",
+      "titular": "Claude lanza suite tipo Google Docs",
+      "resumen": "Claude incorpora una herramienta de edición de documentos integrada al chatbot, según The Verge.",
+      "porque_importa": "Quien redacta informes con IA ahora puede hacerlo sin cambiar de aplicación.",
+      "angulo": "Una oficina de IA que combina chat y texto en un solo espacio.",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Verge. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco detalle y sin datos concretos de uso.",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Claude’s office suite is a logical step toward workplace slopification"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h44",
+    "tesis": "El robo del código de Gemini 4 muestra que incluso los gigantes de la IA tienen brechas operativas que pueden comprometer la confidencialidad del modelo. Esa vulnerabilidad obliga a los desarrolladores a revisar sus propias cadenas de suministro y controles de acceso, más allá de confiar en la reputación del proveedor.",
+    "mirar": "Falta saber si Google ha cuantificado el impacto del robo ni qué medidas inmediatas está implementando para mitigar riesgos en sus pipelines."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h44",
+      "titulo": "Google sufre hackeo y roban código de Gemini 4",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Google confirmó que el 24 y 25 de diciembre se produjo un ataque cibernético.",
+          "pantalla": "Logo de Google y calendario navideño"
+        },
+        {
+          "t": "0:07",
+          "texto": "Los intrusos sustrajeron código de los modelos Gemini 4 Hydrogen y Carbon.",
+          "pantalla": "Fragmentos de código con etiqueta Gemini 4"
+        },
+        {
+          "t": "0:14",
+          "texto": "Si programás IA, el robo muestra vulnerabilidades en tu pipeline.",
+          "pantalla": "Desarrollador revisando dependencias en su IDE"
+        },
+        {
+          "t": "0:21",
+          "texto": "Revisá permisos y credenciales de acceso en tus repositorios.",
+          "pantalla": "Checklist de seguridad con marcas de verificación"
+        },
+        {
+          "t": "0:28",
+          "texto": "Actualizá políticas de gestión de secretos y auditá logs regularmente.",
+          "pantalla": "Panel de auditoría mostrando eventos de acceso"
+        },
+        {
+          "t": "0:35",
+          "texto": "Mantener la cadena de suministro segura es clave para evitar incidentes similares.",
+          "pantalla": "Cierre con mensaje “Seguridad primero” sobre fondo de código"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h28",
+      "titulo": "PlayStation permite entrenar IA con datos de usuarios",
+      "placas": [
+        "Sony envió un correo el 26 de diciembre anunciando la nueva política.",
+        "Los cambios entran en vigor el 29 de septiembre 2026 sin opción de exclusión.",
+        "Se usarán datos de juego para entrenar modelos de IA.",
+        "No hay un botón para decir “no” al uso de esos datos.",
+        "Si gestionás comunidades de gamers, necesitás informar a los usuarios.",
+        "Revisá la política y considerá comunicar la implicancia a tu audiencia."
+      ]
+    },
+    "post": {
+      "nota": "h50",
+      "titulo": "El jefe de IA de Meta se disculpó por un comentario polémico",
+      "texto": "Alexandr Wang, director de Meta Superintelligence Labs, pidió disculpas tras decir “Somos unos retrasados” en un debate privado.\n\nEl comentario surgió en una conversación interna donde buscaban ideas provocadoras.\n\nPara los comunicadores de marcas, el caso muestra que el tono interno puede escalar y afectar la reputación externa.\n\nRevisá los protocolos de revisión de discurso interno y establecé filtros antes de que los mensajes circulen fuera del equipo."
+    },
+    "hilo": {
+      "nota": "h44",
+      "titulo": "¿Cuán seguros están los modelos de IA de los gigantes tech?",
+      "partes": [
+        "Google informó que el 24 y 25 de diciembre se hackearon y robaron código de Gemini 4 Hydrogen y Carbon.",
+        "El incidente evidencia brechas en la gestión de credenciales y en la cadena de suministro de software.",
+        "Para los desarrolladores, la lección es reforzar el control de acceso y auditar continuamente los repositorios.",
+        "¿Qué medidas implementás en tu flujo de trabajo para proteger el código de IA?"
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h44",
+        "h28"
+      ],
+      "preguntas": [
+        "¿Qué vulnerabilidades creés que fueron explotadas en el hackeo a Google?",
+        "¿Cómo afecta la falta de opción de exclusión a la confianza de los usuarios de PlayStation?",
+        "¿Qué protocolos internos deberías establecer para evitar que comentarios internos dañen la imagen de la marca?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": false
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h33",
+      "titular": "Anthropic retiene datos de Claude 30 días pese a ZDR",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "España puja por gigafábrica de IA en Tarragona",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h59",
+      "titular": "Decreto 500 regula IA en la administración pública",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "El Observador"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Corea del Sur permite colgar a agentes de IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h55",
+      "titular": "Gemini podrá responder sin internet",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h58",
+      "titular": "OpenAI lanza IA para detectar fallas en routers",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Google elimina función Camera Coach de Pixel",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h24",
+      "titular": "SpaceX solicita permiso para Lunarlink de 605 satélites",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "Ciberataque a la DGT paraliza matrículas en España",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "Google sufre hackeo y roban código de Gemini 4",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Hipertextual",
+        "El Observador",
+        "The Verge",
+        "The Decoder",
+        "WWWhat's new",
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "PlayStation actualiza política y permite entrenar IA con datos de usuarios",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka",
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "SpaceX entrenó Grok con respuestas de Claude tras corte de acceso",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h50",
+      "titular": "Jefe de IA de Meta se disculpó por comentario polémico",
+      "total": 11,
+      "estado": "verificada",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Infobae",
+        "Xataka",
+        "The Decoder",
+        "TechCrunch",
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h52",
+      "titular": "Oracle destina 15.700 M$ a chips de OpenAI",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h56",
+      "titular": "IA avanzada funciona offline con 16 GB de RAM",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "CEO de IA citados ante Congreso EE.UU.",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h53",
+      "titular": "Google retira Camera Coach de Pixel 10 y 11",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "ByteDance lanza SeedWorld, modelo de mundos 4D",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Alibaba presenta Qwen‑Image‑3.5 para edición masiva",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h57",
+      "titular": "IA y automatización para recortar gasto público en Colombia",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "Satya Nadella cuestiona el impacto real de la IA",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "Claude lanza suite tipo Google Docs",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h09",
+      "titular": "Cómo desactivar los pop‑ups de Gemini en Docs",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h66",
+      "titular": "Jarvis: controla Bambu Studio con voz usando Skydive",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h54",
+      "titular": "Nadella advierte que IA no garantiza sociedad mejor",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h65",
+      "titular": "Se sospecha robo de pesos de modelo de Google",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "Samsung lanza Galaxy Z Fold 8 con IA integrada",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Hipertextual"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Google AI publica 60 anuncios para 2026",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Google AI resume noticias de diciembre 2026",
+      "total": 2,
+      "estado": "comunicado",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Google AI"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "AI agents y la nueva amenaza a la privacidad online",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

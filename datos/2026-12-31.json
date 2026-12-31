@@ -1,0 +1,949 @@
+{
+  "fecha": "2026-12-31T14:52:34.443224-03:00",
+  "revisados": 38,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 11,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": false,
+      "error": "URLError"
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h02",
+      "titular": "Riesgos de seguridad al usar asistentes de código IA",
+      "resumen": "Un estudio de arXiv advierte que programadores pueden perder juicio crítico al delegar en asistentes de IA, aumentando vulnerabilidades en el código.",
+      "porque_importa": "Quien usa copilotos de código deberá reforzar revisiones y pruebas de seguridad.",
+      "angulo": "¿Estás confiando demasiado en tu asistente de programación?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: arXiv. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "arXiv",
+            "link": "https://arxiv.org/abs/2612.49152v1",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Threat Protection Configuration for AI-Assisted Programming"
+    },
+    {
+      "id": "h24",
+      "titular": "SpaceX usó Claude para mejorar Grok",
+      "resumen": "El New York Times informó que ingenieros de SpaceX emplearon Claude durante más de un año en el desarrollo de Grok; Musk minimizó la disputa con Anthropic.",
+      "porque_importa": "Si programás modelos de lenguaje, sabés que una IA externa puede acelerar la iteración de tu propio modelo.",
+      "angulo": "¿Cuánta IA externa se necesita para pulir tu propio modelo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/31/spacex-claude-entrenar-grok-destilacion-new-york-times-musk/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Hacker News",
+            "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "The New York Times: ingenieros de SpaceX usaron Claude más de un año para mejorar Grok, y Musk le resta importancia"
+    },
+    {
+      "id": "h01",
+      "titular": "AnthroVLA propone inteligencia corporal completa en robots",
+      "resumen": "Un paper de arXiv describe AnthroVLA, un enfoque para lograr inteligencia de cuerpo entero en humanoides, mejorando fluidez y coordinación.",
+      "porque_importa": "Quien programa robots humanoides podrá explorar nuevas arquitecturas de control más naturales.",
+      "angulo": "Robots que se mueven como humanos, ¿está cerca la WBI?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 4
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Fuente primaria: arXiv. Es un investigacion con datos concretos.",
+        "fuentes": [
+          {
+            "nombre": "arXiv",
+            "link": "https://arxiv.org/abs/2612.49157v1",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h21",
+      "titular": "Vulnerabilidad crítica en glibc permite root sin contraseña",
+      "resumen": "Investigadores hallaron una falla en la biblioteca glibc de Linux que otorga privilegios de root a usuarios locales sin contraseña.",
+      "porque_importa": "Quien administra servidores Linux deberá aplicar parche o mitigación inmediata.",
+      "angulo": "Una falla de 26 años vuelve a poner en riesgo sistemas Linux actuales.",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 13,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka México. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka México",
+            "link": "https://www.xataka.com.mx/seguridad/error-hace-26-anos-ia-como-protagonista-asi-ha-sido-diciembre-pesadilla-para-seguridad-linux",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Un error de hace 26 años y la IA como protagonista: así ha sido el diciembre de pesadilla para la seguridad de Linux"
+    },
+    {
+      "id": "h26",
+      "titular": "Google aporta 25% de capacidad de chips de IA",
+      "resumen": "Según Epoch AI, Google cubre una cuarta parte del suministro de chips de IA; Nvidia pierde cuota frente a Amazon, AMD y Huawei, que crecen más rápido.",
+      "porque_importa": "Si desarrollás modelos en la nube, la disponibilidad de chips de Google puede influir en costos y tiempos de entrenamiento.",
+      "angulo": "El mercado de chips de IA se diversifica: ¿qué proveedor elegís para tu próximo proyecto?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/31/google-ya-aporta-una-cuarta-parte-de-la-capacidad-de-los-chips-de-ia-y-nvidia-retrocede-aunque-sigue-al-frente/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Google ya aporta una cuarta parte de la capacidad de los chips de IA y Nvidia retrocede, aunque sigue al frente"
+    }
+  ],
+  "comunicados": [
+    {
+      "id": "h03",
+      "titular": "Prototipos limitan ediciones de IA",
+      "resumen": "Investigadores proponen almacenar puntos de referencia en el espacio de representación del modelo para evitar que editar un hecho altere respuestas no relacionadas.",
+      "porque_importa": "Si editás prompts, podés usar estos prototipos para que cambios no rompan otras salidas del modelo.",
+      "angulo": "¿Podrá un “punto de control” salvar la consistencia de tus modelos?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo arXiv en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "arXiv",
+            "link": "https://arxiv.org/abs/2612.49148v1",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Steering and certified editing with nearest prototypes"
+    },
+    {
+      "id": "h06",
+      "titular": "Olvido selectivo en modelos con pesos compartidos",
+      "resumen": "Se muestra que modelos de lenguaje con capas repetidas pueden recuperar hechos “olvidados” al variar el número de bucles de inferencia.",
+      "porque_importa": "Quien entrena LLMs podrá usar bucles para controlar qué información se mantiene o se suprime en tiempo de ejecución.",
+      "angulo": "¿Podés “des‑olvidar” datos con solo cambiar la cantidad de loops?",
+      "formato": "post",
+      "puntos": {
+        "senal": 3,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo arXiv en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "arXiv",
+            "link": "https://arxiv.org/abs/2612.49111v1",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models"
+    },
+    {
+      "id": "h04",
+      "titular": "Compresión de escenas 3D para 5G",
+      "resumen": "Estudio evalúa técnicas de compresión de streaming de escenas 3D basadas en Gaussian Splatting sobre redes 5G/B5G.",
+      "porque_importa": "Quien transmite contenido inmersivo necesita saber qué método reduce ancho de banda sin perder calidad.",
+      "angulo": "¿Cuál es la mejor forma de llevar hologramas a la red móvil?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo arXiv en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "arXiv",
+            "link": "https://arxiv.org/abs/2612.49141v1",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Falta datos concretos de rendimiento, es solo evaluación preliminar",
+      "naturaleza": "investigacion",
+      "titulo_original": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks"
+    },
+    {
+      "id": "h05",
+      "titular": "Privacidad diferencial en inferencia distribuida",
+      "resumen": "Los autores analizan pruebas de hipótesis y estimación de medias bajo privacidad diferencial en centros que no pueden compartir datos.",
+      "porque_importa": "Programadores de IA que manejan datos sensibles pueden aplicar estos esquemas para cumplir regulaciones.",
+      "angulo": "Privacidad en la IA: ¿Cómo trabajar sin centralizar datos?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 1,
+        "conversacion": 1,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "comunicado",
+        "motivo": "Lo dijo arXiv en su propio blog y es un anuncio sin datos verificables. No se detectó cobertura de medios en las fuentes consultadas.",
+        "fuentes": [
+          {
+            "nombre": "arXiv",
+            "link": "https://arxiv.org/abs/2612.49124v1",
+            "tipo": "oficial"
+          }
+        ]
+      },
+      "descarte": "Demasiado teórico, sin ejemplos aplicables inmediatos",
+      "naturaleza": "investigacion",
+      "titulo_original": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions"
+    }
+  ],
+  "descartados": [
+    {
+      "id": "h19",
+      "titular": "OpenAI afirma haber probado la conjetura de Beal",
+      "resumen": "OpenAI comunicó que habría demostrado el problema matemático de Beal, que otorga un premio de un millón de dólares, sin publicar evidencia verificable.",
+      "porque_importa": "Los investigadores de matemáticas podrían considerar una nueva pista, pero falta corroboración.",
+      "angulo": "¿Podrá una IA resolver problemas millonarios sin revisión humana?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 0
+      },
+      "total": 3,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Genbeta. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Genbeta",
+            "link": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Afirmación sin evidencia, poco útil para la práctica",
+      "naturaleza": "promocion",
+      "titulo_original": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares"
+    },
+    {
+      "id": "h11",
+      "titular": "IA y el mapa energético español",
+      "resumen": "Se describe que el norte de España posee recursos renovables que podrían alimentar centros de datos, mientras la inversión se concentra en Madrid y Aragón.",
+      "porque_importa": "Quien planifica la ubicación de data centers necesita datos claros sobre energía disponible.",
+      "angulo": "El potencial energético del norte versus la concentración de inversión en el centro del país.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Información general sin datos concretos ni impacto directo",
+      "naturaleza": "opinion",
+      "titulo_original": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos"
+    },
+    {
+      "id": "h27",
+      "titular": "Líderes que transforman la salud en Colombia",
+      "resumen": "Una lista de 11 figuras que combinan IA y salud en Colombia, desde hospitales universitarios hasta startups de salud mental.",
+      "porque_importa": "Quien dirige proyectos de salud digital puede buscar referentes locales.",
+      "angulo": "Conoce a los profesionales que están integrando IA en la atención médica colombiana.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2026/12/30/top-12-de-lideres-que-estan-transformando-la-salud-en-colombia-con-tecnologia/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Lista genérica, escaso valor práctico para la mayoría de lectores",
+      "naturaleza": "otro",
+      "titulo_original": "Top 11 de líderes que están transformando la salud en Colombia con tecnología"
+    },
+    {
+      "id": "h22",
+      "titular": "Alibaba presenta Qwen‑Image‑3.5",
+      "resumen": "Alibaba afirma que su modelo permite más de 100 ediciones sin degradar la imagen, sin métricas públicas y solo en su nube.",
+      "porque_importa": "Diseñadores que usan generación de imágenes podrían probar la herramienta, pero sin garantía de calidad.",
+      "angulo": "¿Realmente 100 ediciones sin pérdida?",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 7,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Promesa sin pruebas ni acceso abierto",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h24",
+    "tesis": "El hecho de que SpaceX haya usado Claude durante más de un año para entrenar Grok muestra que los equipos de desarrollo de IA están dispuestos a integrar modelos externos para acelerar sus propios ciclos de mejora. La ausencia de datos sobre costos, rendimiento comparativo y quiénes quedan excluidos del proceso sugiere una dependencia que aún no está cuantificada.",
+    "mirar": "Obtener información sobre el impacto en la velocidad de iteración y los recursos invertidos en la colaboración entre Claude y Grok será clave para evaluar si este modelo de cooperación se vuelve replicable en otras compañías."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h02",
+      "titulo": "Riesgos de seguridad al usar asistentes de código IA",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Un estudio de arXiv advierte que programadores pueden perder juicio crítico al delegar en asistentes de IA.",
+          "pantalla": "Texto sobre fondo oscuro con logo de arXiv"
+        },
+        {
+          "t": "0:08",
+          "texto": "Al confiar demasiado, aumentás la probabilidad de introducir vulnerabilidades.",
+          "pantalla": "Animación de código con errores resaltados"
+        },
+        {
+          "t": "0:16",
+          "texto": "Quien usa copilotos de código debe reforzar revisiones y pruebas de seguridad.",
+          "pantalla": "Programador revisando pull request"
+        },
+        {
+          "t": "0:24",
+          "texto": "La sobredependencia también afecta el aprendizaje a largo plazo.",
+          "pantalla": "Gráfica comparando tiempo de estudio vs uso de IA"
+        },
+        {
+          "t": "0:32",
+          "texto": "¿Estás delegando demasiado en tu asistente de programación?",
+          "pantalla": "Pregunta en pantalla con fondo neutro"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h24",
+      "titulo": "SpaceX usó Claude para mejorar Grok",
+      "placas": [
+        "Ingenieros de SpaceX emplearon Claude durante más de un año para entrenar Grok, según informó el New York Times.",
+        "Musk minimizó la disputa con Anthropic y dijo que la situación se resolvió rápido.",
+        "El uso de Claude permitió a SpaceX entrenar a Grok durante más de un año.",
+        "Para programadores de modelos, la lección es que herramientas externas pueden acelerar el desarrollo, pero también generan dependencia.",
+        "La noticia apareció en Wwwhatsnew.com y Xataka, citando a Natalia Polo.",
+        "¿Cuánta IA externa necesitás para pulir tu propio modelo?"
+      ]
+    },
+    "post": {
+      "nota": "h01",
+      "titulo": "AnthroVLA propone inteligencia corporal completa en robots",
+      "texto": "Un paper de arXiv presenta AnthroVLA, un enfoque para dotar a humanoides de inteligencia de cuerpo entero.\n\nEl objetivo es lograr movimientos suaves y coordinados, como los humanos, sin pausas bruscas.\n\nQuien programa robots humanoides podrá explorar arquitecturas de control más naturales.\n\n¿Estás listo para trabajar con robots que se mueven como personas?"
+    },
+    "hilo": {
+      "nota": "h02",
+      "titulo": "¿Confiás demasiado en tu asistente de código?",
+      "partes": [
+        "El estudio de arXiv muestra que la sobredependencia en IA reduce la atención y el juicio al escribir código.",
+        "Esto aumenta el riesgo de vulnerabilidades que pasan desapercibidas en revisiones rápidas.",
+        "Programadores deben reforzar pruebas de seguridad y no delegar decisiones críticas a la IA.",
+        "Mantener el hábito de revisar manualmente el código protege la calidad y el aprendizaje a largo plazo."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h01",
+        "h24"
+      ],
+      "preguntas": [
+        "¿Qué riesgos veís al confiar en IA externa para entrenar modelos propios?",
+        "¿Cómo afecta la falta de juicio crítico al escribir código con asistentes de IA?",
+        "¿Qué cambios implementarías en tu flujo de trabajo para equilibrar IA y revisión humana?"
+      ],
+      "nota": null
+    }
+  },
+  "fidelidad": {
+    "detectadas": 3,
+    "corregidas": 0,
+    "pendientes": [
+      {
+        "donde": "reel:beats[1]",
+        "tipo": "afirmacion",
+        "detalle": "«Al confiar demasiado, aumentás la probabilidad de introducir vulnerabilidades.»: No está respaldado por la fuente h02"
+      },
+      {
+        "donde": "reel:beats[3]",
+        "tipo": "afirmacion",
+        "detalle": "«La sobredependencia también afecta el aprendizaje a largo plazo.»: No está respaldado por la fuente h02"
+      },
+      {
+        "donde": "carrusel:placas[3]",
+        "tipo": "afirmacion",
+        "detalle": "«Para programadores de modelos, la lección es que herramientas externas pueden acelerar el desarrollo, pero también gener»: No está respaldado por la fuente h24"
+      },
+      {
+        "donde": "post:texto",
+        "tipo": "afirmacion",
+        "detalle": "«Quien programa robots humanoides podrá explorar arquitecturas de control más naturales.»: No está respaldado por la fuente h01"
+      }
+    ],
+    "revision_modelo": true,
+    "revision_modelo_final": true
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h02",
+      "titular": "Riesgos de seguridad al usar asistentes de código IA",
+      "total": 15,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "arXiv"
+      ]
+    },
+    {
+      "id": "h24",
+      "titular": "SpaceX usó Claude para mejorar Grok",
+      "total": 13,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "WWWhat's new",
+        "Xataka",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "Vulnerabilidad crítica en glibc permite root sin contraseña",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h26",
+      "titular": "Google aporta 25% de capacidad de chips de IA",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "AnthroVLA propone inteligencia corporal completa en robots",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "arXiv"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Academia de Sri Lanka entrena IA para generar odio en UK",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "California prohíbe IA sin etiquetado de imágenes",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "España propone gigafactoría europea de IA",
+      "total": 9,
+      "estado": "verificada",
+      "naturaleza": "evento",
+      "fuentes": [
+        "WWWhat's new",
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Juez niega reincorporar a ex‑empleados de Meta",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "IA detecta 90 % de cáncer colorrectal en heces",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h03",
+      "titular": "Prototipos limitan ediciones de IA",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "arXiv"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Olvido selectivo en modelos con pesos compartidos",
+      "total": 9,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "arXiv"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Claude integra suite de oficina",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Detectan posible planeta enano más allá de Neptuno",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "Anthropic evita hackeo similar a Gemini 4",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "Alibaba presenta Qwen‑Image‑3.5",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "NIH investiga sospechas de fraude detectadas por IA",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Demanda colectiva contra Claude Desktop por privacidad",
+      "total": 7,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Código de Windows 3.1 reaparece tras 34 años",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Cómo eliminar pop‑ups de Gemini en Docs",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "IA y el mapa energético español",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Líderes que transforman la salud en Colombia",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Compresión de escenas 3D para 5G",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "arXiv"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Privacidad diferencial en inferencia distribuida",
+      "total": 5,
+      "estado": "comunicado",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "arXiv"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "Anthropic cambió Umber Finch por Glistening Summit",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "OpenAI afirma haber probado la conjetura de Beal",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Genbeta"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "Enfermera advierte sobre IA en notas médicas",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "CEO de Microsoft IA lanza predicciones para 2027",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "Ensayo sobre un futuro de IA no solicitado",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "WIRED 2026 News Quiz sin contenido",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Wired"
+      ]
+    }
+  ]
+}

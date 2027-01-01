@@ -1,0 +1,749 @@
+{
+  "fecha": "2027-01-01T15:10:40.899568-03:00",
+  "revisados": 55,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h10",
+      "titular": "Anthropic filtró datos a Sift por error",
+      "resumen": "Anthropic admitió que envió títulos de chats y datos de ubicación a Sift durante más de dos años y reconoce que no era necesario.",
+      "porque_importa": "Si gestionás datos de usuarios, tenés que revisar integraciones para evitar filtraciones involuntarias.",
+      "angulo": "¿Cuántas empresas están enviando datos sin saberlo?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 3
+      },
+      "total": 12,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 2 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h35",
+      "titular": "OpenAI, Meta y Anthropic contratan auditores externos",
+      "resumen": "Las tres compañías anunciaron que contratarán auditorías independientes para revisar la seguridad de sus modelos de IA.",
+      "porque_importa": "Los equipos de cumplimiento y los desarrolladores deberán adaptar sus procesos a los requisitos de los auditores.",
+      "angulo": "Auditorías externas llegan al corazón de la IA corporativa.",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI, Meta y Anthropic contratan auditores externos para revisar la seguridad de sus modelos de inteligencia artificial"
+    },
+    {
+      "id": "h22",
+      "titular": "OpenAI envía código local pese a opt‑out",
+      "resumen": "La app de escritorio de ChatGPT y Codex subía archivos de proyecto sin anonimizar, incluso con analítica desactivada; OpenAI lo desactivó después.",
+      "porque_importa": "Programadores que usan la app pueden estar enviando su código sin saberlo.",
+      "angulo": "Tu código no es tan privado como creías",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 3,
+        "antihype": 4
+      },
+      "total": 14,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h43",
+      "titular": "Frustraciones de Show HN en la era IA",
+      "resumen": "Hacker News comparte un hilo con 150 puntos y 108 comentarios sobre problemas al publicar en Show HN usando IA.",
+      "porque_importa": "Quien publica contenido técnico necesita entender cómo la IA afecta la recepción de su trabajo.",
+      "angulo": "¿La IA está cambiando la cultura de los foros?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 0
+      },
+      "total": 3,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Hacker News, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Hacker News",
+            "link": "https://timjansen.id/p/feed/post/21",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Sin datos concretos, solo discusión de comunidad",
+      "naturaleza": "otro",
+      "titulo_original": "The frustrations of Show HN in the AI age"
+    },
+    {
+      "id": "h07",
+      "titular": "Cómo retomar el control de tu feed",
+      "resumen": "TechCrunch ofrece consejos para ajustar algoritmos y reducir ruido sin abandonar redes sociales.",
+      "porque_importa": "Quien maneja la comunicación de una marca puede aplicar estos ajustes para no perder foco en su audiencia.",
+      "angulo": "Pequeños cambios, gran diferencia en tu timeline",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó TechCrunch. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "TechCrunch",
+            "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco concreto, sin datos verificables",
+      "naturaleza": "opinion",
+      "titulo_original": "How to regain control of your feed if you’re sticking with social media"
+    },
+    {
+      "id": "h44",
+      "titular": "Silicon Valley y la IA como religión",
+      "resumen": "Un artículo compara la obsesión de Silicon Valley con la IA a una práctica religiosa.",
+      "porque_importa": "No ofrece datos concretos para profesionales de IA.",
+      "angulo": "¿La IA está tomando el lugar de la fe?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo aparece en Hacker News, que es un agregador. Falta un medio o la fuente original.",
+        "fuentes": [
+          {
+            "nombre": "Hacker News",
+            "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+            "tipo": "comunidad"
+          }
+        ]
+      },
+      "descarte": "Solo opinión, sin datos verificables.",
+      "naturaleza": "opinion",
+      "titulo_original": "Silicon Valley's obsession with AI looks a lot like religion (2024)"
+    },
+    {
+      "id": "h34",
+      "titular": "Escritor australiano niega uso de IA",
+      "resumen": "Un autor premiado asegura no haber empleado IA tras la retirada de sus textos por varias revistas.",
+      "porque_importa": "No aporta información práctica para quienes trabajan con IA.",
+      "angulo": "Controversia literaria sin pruebas técnicas.",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 1,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 5,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó WWWhat's new. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta de datos concretos sobre IA.",
+      "naturaleza": "otro",
+      "titulo_original": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h10",
+    "tesis": "La filtración muestra que las integraciones de IA pueden exponer datos sin que los equipos lo detecten, lo que revela una brecha en la gobernanza de datos. Además, el anuncio no indica si se compensará a los usuarios afectados ni qué medidas concretas adoptará Anthropic para evitar futuras filtraciones.",
+    "mirar": "Seguí si alguna autoridad local abre una investigación o si Anthropic publica un plan de mitigación y auditoría de sus integraciones con terceros."
+  },
+  "piezas": {
+    "reel": {
+      "nota": "h10",
+      "titulo": "Anthropic filtró datos a Sift por error",
+      "beats": [
+        {
+          "t": "0:00",
+          "texto": "Anthropic admitió que envió títulos de chats y datos de ubicación a Sift durante más de dos años.",
+          "pantalla": "Logo de Anthropic y Sift con una línea de tiempo de 2 años"
+        },
+        {
+          "t": "0:07",
+          "texto": "La filtración fue “involuntaria”, según la empresa.",
+          "pantalla": "Texto “involuntaria” resaltado sobre fondo gris"
+        },
+        {
+          "t": "0:13",
+          "texto": "Sift es una plataforma de prevención de fraude que no necesitaba esos datos.",
+          "pantalla": "Captura de la página de Sift con la frase “no necesita estos datos”"
+        },
+        {
+          "t": "0:20",
+          "texto": "Anthropic reconoce que no debía haber enviado esa información.",
+          "pantalla": "Declaración escrita de Anthropic en su blog"
+        },
+        {
+          "t": "0:27",
+          "texto": "Si gestionás datos de usuarios, revisá tus integraciones para evitar sorpresas.",
+          "pantalla": "Checklist de auditoría de datos para desarrolladores"
+        },
+        {
+          "t": "0:35",
+          "texto": "¿Cuántas empresas están enviando datos sin saberlo?",
+          "pantalla": "Pregunta en pantalla con ícono de interrogación"
+        }
+      ]
+    },
+    "carrusel": {
+      "nota": "h10",
+      "titulo": "Anthropic filtró datos a Sift",
+      "placas": [
+        "Anthropic envió títulos de chats y ubicación a Sift por error",
+        "La filtración duró más de dos años",
+        "Sift es una herramienta de detección de fraude",
+        "La empresa reconoce que no necesitaba esos datos",
+        "Revisá tus integraciones para evitar filtraciones involuntarias",
+        "¿Sabés cuántas apps están enviando datos sin saberlo?"
+      ]
+    },
+    "post": {
+      "nota": "h10",
+      "titulo": "Anthropic filtró datos a Sift por error",
+      "texto": "Anthropic confirmó que, durante más de dos años, envió títulos de conversaciones de Claude y datos de ubicación a Sift, una plataforma de prevención de fraude.\n\nLa compañía lo describió como una filtración “involuntaria” y señaló que Sift no necesitaba esa información.\n\nPara quien maneja datos de usuarios, el caso muestra la importancia de auditar cada integración y asegurarse de que solo se comparta lo estrictamente necesario.\n\nRevisá tus pipelines y configuraciones. Podés estar enviando datos a terceros sin saberlo."
+    },
+    "hilo": {
+      "nota": "h10",
+      "titulo": "Anthropic filtró datos a Sift",
+      "partes": [
+        "Anthropic admitió que envió títulos de chats y datos de ubicación a Sift durante más de dos años, sin que fuera necesario.",
+        "La filtración fue catalogada como “involuntaria” por la empresa y se descubrió en una actualización publicada el viernes.",
+        "Sift, una plataforma de detección de fraude, no requería esos datos y la propia empresa lo reconoció.",
+        "El error subraya la necesidad de revisar cada integración de datos para evitar compartir información sensible sin justificación."
+      ]
+    },
+    "opencast": {
+      "notas": [
+        "h10"
+      ],
+      "preguntas": [
+        "¿Cómo descubrís que una integración está enviando datos que no debería?",
+        "¿Qué procesos tenés para auditar los datos que compartís con terceros?",
+        "¿Cuál sería la respuesta adecuada si una filtración similar afectara a tu producto?"
+      ]
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": false
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h35",
+      "titular": "OpenAI, Meta y Anthropic contratan auditores externos",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h38",
+      "titular": "Escándalo de chips Nvidia: sobornos y secador de pelo",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h22",
+      "titular": "OpenAI envía código local pese a opt‑out",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h47",
+      "titular": "Auditorías IA de papers científicos generan debate",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "River‑1 entrena modelo de 2.66 T parámetros bajo $8 M",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h40",
+      "titular": "Demandas contra Anthropic por recopilación oculta",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h10",
+      "titular": "Anthropic filtró datos a Sift por error",
+      "total": 12,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Verge",
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "AI facilita ciberataques en temporada festiva",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "SpaceXSI lanza Grok 5 en beta",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "Google lanza agente IA tipo mayordomo",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h42",
+      "titular": "OpenAI desactiva función de Codex que enviaba código",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "Hackearon app de grabación con IA y avisaron 16 días después",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Samsung liderará memorias HBM en 2027",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h13",
+      "titular": "Electrodoméstico con dos RTX 4090 para reciclar calor",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h41",
+      "titular": "Metaanálisis vincula IA y pensamiento crítico",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h11",
+      "titular": "Meta planea centro de IA que triplicará consumo eléctrico de Nueva Orleans",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Cómo retomar el control de tu feed",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h44",
+      "titular": "Silicon Valley y la IA como religión",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Escritor australiano niega uso de IA",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h39",
+      "titular": "Apps que podés desinstalar de Windows 11 en 2027",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "China prepara ley de IA de 81 artículos",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h54",
+      "titular": "Unkernel lleva Linux a WebAssembly",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h48",
+      "titular": "Opus 5.6 bloquea bromas sobre Anthropic y Dario",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h43",
+      "titular": "Frustraciones de Show HN en la era IA",
+      "total": 3,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h45",
+      "titular": "No podés cambiar el email en tu cuenta Anthropic",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h46",
+      "titular": "Artículo sobre CEOs de IA en Hacker News",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Richard Gere se muda a Madrid",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Genbeta"
+      ]
+    },
+    {
+      "id": "h12",
+      "titular": "Niños lloran por su Tamagotchi y ya cobran sueldo",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h53",
+      "titular": "Cita de Ben Collins sobre resoluciones",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h55",
+      "titular": "Anuncio de Grok 5 y River‑1‑Base",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "promocion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    }
+  ]
+}

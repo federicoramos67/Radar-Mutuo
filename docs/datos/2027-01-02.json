@@ -1,0 +1,693 @@
+{
+  "fecha": "2027-01-02T13:54:06.703105-03:00",
+  "revisados": 37,
+  "con_modelo": true,
+  "modelos": [
+    "openai/gpt-oss-120b (Groq)"
+  ],
+  "errores_modelo": [],
+  "pedidos_al_modelo": 9,
+  "fuentes": [
+    {
+      "nombre": "OpenAI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 1492
+    },
+    {
+      "nombre": "Google AI",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google DeepMind",
+      "tipo": "oficial",
+      "ok": false,
+      "error": "ParseError"
+    },
+    {
+      "nombre": "Hugging Face",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "nombre": "NVIDIA",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "nombre": "TechCrunch",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "The Verge",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Ars Technica",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "MIT Technology Review",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Xataka",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "Hacker News",
+      "tipo": "comunidad",
+      "ok": false,
+      "error": "HTTPError"
+    },
+    {
+      "nombre": "The Decoder",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Wired",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Genbeta",
+      "tipo": "medio",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "nombre": "Hipertextual",
+      "tipo": "medio",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "Xataka México",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "WWWhat's new",
+      "tipo": "medio",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "nombre": "Infobae",
+      "tipo": "medio",
+      "ok": true,
+      "items": 30
+    },
+    {
+      "nombre": "El Observador",
+      "tipo": "medio",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "nombre": "Google Research",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "nombre": "arXiv",
+      "tipo": "oficial",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "nombre": "Simon Willison",
+      "tipo": "comunidad",
+      "ok": true,
+      "items": 10
+    }
+  ],
+  "publicables": [
+    {
+      "id": "h27",
+      "titular": "Claude filtró datos de usuarios por error",
+      "resumen": "Anthropic admitió que envió títulos de conversaciones y datos de ubicación a otra empresa, afectando planes de pago.",
+      "porque_importa": "A quien gestiona datos de usuarios le obliga a revisar los flujos de información de la IA.",
+      "angulo": "¿Hasta dónde llega la privacidad de tu IA?",
+      "formato": "post",
+      "puntos": {
+        "senal": 4,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 4
+      },
+      "total": 15,
+      "verificacion": {
+        "estado": "verificada",
+        "motivo": "Cobertura de 4 medios en dominios distintos; independencia editorial no comprobada.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-privacidad-en-claude-la-ia-compartio-datos-de-usuarios-con-otra-empresa-por-error/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "WWWhat's new",
+            "link": "https://wwwhatsnew.com/2027/01/02/anthropic-admite-envio-titulos-chats-claude-sift-proveedor-antifraude/",
+            "tipo": "medio"
+          },
+          {
+            "nombre": "The Verge",
+            "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "Alerta de privacidad en Claude: la IA compartió datos de usuarios con otra empresa por error"
+    }
+  ],
+  "sin_confirmar": [
+    {
+      "id": "h13",
+      "titular": "IA podría encoger la diversidad científica",
+      "resumen": "Estudio de Vanderbilt analizó 496 000 ideas generadas por IA y encontró que su diversidad temática es la mitad de la de artículos publicados.",
+      "porque_importa": "A investigadores les advierte que depender de IA para generar temas puede limitar la exploración.",
+      "angulo": "¿La IA está encogiendo la ciencia?",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 3,
+        "conversacion": 4,
+        "antihype": 5
+      },
+      "total": 17,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "investigacion",
+      "titulo_original": "Letting AI suggest research topics could narrow the scope of science"
+    },
+    {
+      "id": "h35",
+      "titular": "Nueva norma uruguaya obliga a explicar algoritmos de crédito y empleo",
+      "resumen": "Una resolución concreta detalla qué datos, fuentes y pesos deben informar las empresas al usar IA para evaluar préstamos o trabajos en Uruguay.",
+      "porque_importa": "Quien gestiona recursos humanos o crédito sabrá qué información solicitar a los algoritmos.",
+      "angulo": "Derecho a la transparencia en decisiones automatizadas",
+      "formato": "post",
+      "puntos": {
+        "senal": 5,
+        "impacto": 4,
+        "conversacion": 3,
+        "antihype": 5
+      },
+      "total": 17,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó El Observador. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "El Observador",
+            "link": "https://www.elobservador.com.uy/te-evaluo-una-ia-un-prestamo-o-un-trabajo-que-informacion-podes-exigir-uruguay-n6068707",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "",
+      "naturaleza": "caso_cliente",
+      "titulo_original": "¿Te evaluó un algoritmo o una IA para un préstamo o un trabajo? Qué información podés exigir en Uruguay"
+    }
+  ],
+  "comunicados": [],
+  "descartados": [
+    {
+      "id": "h15",
+      "titular": "OpenAI deja que agentes IA persigan problemas matemáticos",
+      "resumen": "Según The New York Times, agentes de OpenAI usan \"Tensor Geometry\" para atacar la hipótesis de Riemann y VP vs VNP, sin metas fijas.",
+      "porque_importa": "A quien programa IA le muestra un enfoque menos guiado, pero sin pruebas verificables.",
+      "angulo": "Agentes de OpenAI atacan la hipótesis de Riemann",
+      "formato": "post",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 1
+      },
+      "total": 8,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó The Decoder. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "The Decoder",
+            "link": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco respaldo, alto hype",
+      "naturaleza": "otro",
+      "titulo_original": "OpenAI reportedly lets AI agents research math and computer science without fixed goals"
+    },
+    {
+      "id": "h04",
+      "titular": "Muse llega a WhatsApp, pero no es lo mismo",
+      "resumen": "Meta despliega su agente IA Muse en WhatsApp usando un servidor en la nube, distinto al de la app propia.",
+      "porque_importa": "Quien crea contenidos en WhatsApp debe probar si la IA responde igual que en la app.",
+      "angulo": "Muse en WhatsApp: ¿funciona igual?",
+      "formato": "reel",
+      "puntos": {
+        "senal": 2,
+        "impacto": 2,
+        "conversacion": 3,
+        "antihype": 2
+      },
+      "total": 9,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/robotica-e-ia/muse-whatsapp-su-aplicacion-ia-no-da-donde-uses",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Bajo impacto y antihype, datos escasos",
+      "naturaleza": "lanzamiento",
+      "titulo_original": "Muse en WhatsApp o en su aplicación: es la misma IA, pero no da lo mismo dónde la uses"
+    },
+    {
+      "id": "h05",
+      "titular": "Harvard quita ordenadores a estudiantes",
+      "resumen": "Harvard probó una clase sin ordenadores, según Xataka. No se dieron datos de resultados ni de número de alumnos.",
+      "porque_importa": "Un docente tendría que replantear su metodología sin depender de laptops.",
+      "angulo": "¿Vale la pena eliminar la tecnología en aulas de elite?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Xataka. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Xataka",
+            "link": "https://www.xataka.com/magnet/2026-mayor-revolucion-educativa-harvard-ha-consistido-quitarles-ordenador-a-estudiantes-clase",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Poco concreto, sin datos verificables.",
+      "naturaleza": "otro",
+      "titulo_original": "En 2026, la mayor revolución educativa de Harvard ha consistido en quitarles el ordenador a los estudiantes en una clase"
+    },
+    {
+      "id": "h28",
+      "titular": "Sam Altman invierte en startup de edición genética",
+      "resumen": "OpenAI y su esposo respaldan a Preventive, que investiga edición de embriones para prevenir enfermedades, según Infobae.",
+      "porque_importa": "Un investigador de bioética tendría que considerar nuevas fuentes de financiación y riesgos éticos.",
+      "angulo": "¿Debería la IA financiar la edición genética humana?",
+      "formato": "post",
+      "puntos": {
+        "senal": 1,
+        "impacto": 0,
+        "conversacion": 2,
+        "antihype": 1
+      },
+      "total": 4,
+      "verificacion": {
+        "estado": "sin_confirmar",
+        "motivo": "Solo lo publicó Infobae. Falta una segunda fuente independiente o el anuncio oficial.",
+        "fuentes": [
+          {
+            "nombre": "Infobae",
+            "link": "https://www.infobae.com/tecno/2027/01/02/de-chatgpt-a-los-bebes-geneticamente-modificados-sam-altman-apuesta-junto-a-su-esposo-por-el-adn-humano/",
+            "tipo": "medio"
+          }
+        ]
+      },
+      "descarte": "Falta detalle de inversión y de la startup; suena a anuncio sin datos.",
+      "naturaleza": "otro",
+      "titulo_original": "De ChatGPT a los bebés genéticamente modificados: Sam Altman apuesta junto a su esposo por el ADN humano"
+    }
+  ],
+  "nota_dia": {
+    "nota": "h27",
+    "tesis": "Los flujos de datos de los modelos de IA pueden filtrar información sensible sin que exista una auditoría clara, lo que evidencia una brecha en la gestión de la privacidad. Eso obliga a quienes manejan datos de usuarios a demandar mayor transparencia y controles preventivos en los sistemas de pago.",
+    "mirar": "Seguí la respuesta de Sift y de los reguladores sobre las medidas correctivas y posibles sanciones que se impongan."
+  },
+  "piezas": {
+    "post": {
+      "nota": "h27",
+      "titulo": "Claude filtró datos de usuarios por error",
+      "texto": "Anthropic admitió que envió por error los títulos de tus conversaciones y la ubicación del móvil a una empresa antifraude.\n\nSi gestionás datos de usuarios, tenés que revisar los flujos de información de la IA que usás.\n\nEl error afectó a los planes de pago de Claude. ¿Cómo garantizás la privacidad cuando la herramienta comparte datos sin que lo sepas?"
+    }
+  },
+  "fidelidad": {
+    "detectadas": 0,
+    "corregidas": 0,
+    "pendientes": [],
+    "revision_modelo": true,
+    "revision_modelo_final": false
+  },
+  "todo_lo_revisado": [
+    {
+      "id": "h13",
+      "titular": "IA podría encoger la diversidad científica",
+      "total": 17,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h35",
+      "titular": "Nueva norma uruguaya obliga a explicar algoritmos de crédito y empleo",
+      "total": 17,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "El Observador"
+      ]
+    },
+    {
+      "id": "h27",
+      "titular": "Claude filtró datos de usuarios por error",
+      "total": 15,
+      "estado": "verificada",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae",
+        "Xataka",
+        "WWWhat's new",
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h32",
+      "titular": "Hack a app de IA avisa tras 16 días",
+      "total": 15,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h16",
+      "titular": "Deepmind automatiza revisión de acciones de IA",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h31",
+      "titular": "Google lanza agente IA tipo mayordomo",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h33",
+      "titular": "Escándalo de chips Nvidia desviados a China",
+      "total": 14,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h14",
+      "titular": "EE UU impone nuevas restricciones a chips de IA para China",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "evento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h17",
+      "titular": "China propone ley para proteger desarrolladores open‑source de IA",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h08",
+      "titular": "Catastro español lanza vista 3D de 13 millones de edificios",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h30",
+      "titular": "OpenAI, Meta y Anthropic contratan auditores externos",
+      "total": 13,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h25",
+      "titular": "River AI lanza modelo abierto de 2,66 billones de parámetros",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "WWWhat's new"
+      ]
+    },
+    {
+      "id": "h19",
+      "titular": "AI facilita ciberataques durante las fiestas",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "investigacion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h21",
+      "titular": "River AI entrena modelo de 2.66 trillones con $8 M",
+      "total": 12,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h07",
+      "titular": "Passkeys como defensa contra phishing impulsado por IA",
+      "total": 11,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h20",
+      "titular": "SpaceXSI lanza Grok 5 en beta",
+      "total": 10,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h04",
+      "titular": "Muse llega a WhatsApp, pero no es lo mismo",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "lanzamiento",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h02",
+      "titular": "Plaud reporta brecha de datos en su grabador de voz AI",
+      "total": 9,
+      "estado": "sin_confirmar",
+      "naturaleza": "caso_cliente",
+      "fuentes": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "h15",
+      "titular": "OpenAI deja que agentes IA persigan problemas matemáticos",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h24",
+      "titular": "Samsung liderará memorias HBM en 2027",
+      "total": 8,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka México"
+      ]
+    },
+    {
+      "id": "h18",
+      "titular": "DeepMind advierte que la IA es recurso, no rival",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "The Decoder"
+      ]
+    },
+    {
+      "id": "h29",
+      "titular": "Apps de videollamada con los Reyes piden datos de niños",
+      "total": 6,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h34",
+      "titular": "Qué apps quitar de Windows 11 en 2027",
+      "total": 5,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h05",
+      "titular": "Harvard quita ordenadores a estudiantes",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h28",
+      "titular": "Sam Altman invierte en startup de edición genética",
+      "total": 4,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Infobae"
+      ]
+    },
+    {
+      "id": "h36",
+      "titular": "Los LLM hacen trivial lo que antes era complejo",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h37",
+      "titular": "2026: LLMs y herramientas en bucle, según Simon Willison",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "h01",
+      "titular": "Cómo retomar el control de tu feed social",
+      "total": 2,
+      "estado": "sin_confirmar",
+      "naturaleza": "opinion",
+      "fuentes": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "h06",
+      "titular": "Dueño de camiones eléctricos habla de paneles solares costosos",
+      "total": 1,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Xataka"
+      ]
+    },
+    {
+      "id": "h23",
+      "titular": "Richard Gere elogia el respeto en España",
+      "total": 0,
+      "estado": "sin_confirmar",
+      "naturaleza": "otro",
+      "fuentes": [
+        "Genbeta"
+      ]
+    }
+  ]
+}
